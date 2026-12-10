@@ -28,6 +28,40 @@
     try { const u = new URL(href); if (code && !u.searchParams.has("ref")) u.searchParams.set("ref", code); return u.href; } catch (_) { return href; }
   };
   const mainSource = () => ((A.support && A.support.sources) || [])[0];
+  // What the reader saves with a source's code: "20% off", or "" when the source gives no discount.
+  const pct = (s) => (s && s.code && s.discount ? `${s.discount}% off` : "");
+  const forOff = (s) => (pct(s) ? ` for ${pct(s)} your order` : "");
+
+  /* Aggregate visit counts (site.analytics in data.js): cookieless, nothing that identifies a reader, off while
+   * the script URL is blank. The queue stub lets events fire before the script arrives. */
+  const AN = A.site.analytics || {};
+  if (AN.script) {
+    window.plausible = window.plausible || function () { (window.plausible.q = window.plausible.q || []).push(arguments); };
+    window.plausible.init = window.plausible.init || function (o) { window.plausible.o = o || {}; };
+    window.plausible.init();
+    const tag = document.createElement("script");
+    tag.async = true;
+    tag.src = AN.script;
+    if (AN.domain) tag.dataset.domain = AN.domain;
+    document.head.appendChild(tag);
+  }
+  const track = (name, props) => { if (AN.script && window.plausible) { try { window.plausible(name, { props }); } catch (_) {} } };
+  // Which surface a click came from, so the counts say which shop prompts actually earn.
+  const SURFACES = [[".notice", "notice strip"], [".sbar", "scroll bar"], [".side-support", "side card"], [".band.aff", "list row"],
+    [".gilt-band", "home band"], [".support-sheet", "entry band"], [".buy-mini", "buy mini"], [".buy", "entry buy block"],
+    [".cmp-links", "compare"], [".person", "support page"], [".ticker", "ticker"], [".foot", "footer"], ["#search, .search", "search"]];
+  const surfaceOf = (el) => (SURFACES.find(([sel]) => { try { return el.closest(sel); } catch (_) { return false; } }) || [0, "other"])[1];
+  const pageSlug = () => (document.body.dataset.page === "entry" ? new URLSearchParams(location.search).get("slug") || "" : "");
+  if (AN.script) {
+    const onClick = (ev) => {
+      const a = ev.target.closest && ev.target.closest('a[rel~="sponsored"]');
+      if (a) { let host = ""; try { host = new URL(a.href).hostname; } catch (_) {} track("Affiliate click", { surface: surfaceOf(a), compound: pageSlug(), source: host }); return; }
+      const c = ev.target.closest && ev.target.closest(".code-btn");
+      if (c) track("Code copied", { surface: surfaceOf(c), compound: pageSlug() });
+    };
+    document.addEventListener("click", onClick, true);
+    document.addEventListener("auxclick", (ev) => ev.button === 1 && onClick(ev), true);
+  }
   // A compound's product links from js/buy.js, each with its source and the referral code added. Banned compounds get none.
   const buyFor = (e) => {
     if (!e || String(e.status).toLowerCase() === "banned") return [];
@@ -60,9 +94,9 @@
     const s = mainSource();
     if (!s) return "";
     return `<aside class="side-support" aria-label="Support the codex">
-        <p><b>Keep the codex free.</b> Use code <b class="code">${esc(s.code)}</b> at ${esc(s.name)}.</p>
+        <p><b>Keep the codex free.</b> Use code <b class="code">${esc(s.code)}</b> at ${esc(s.name)}${forOff(s)}.</p>
         <a class="button ink" href="${esc(withRef(s.href, s.code))}" target="_blank" rel="noopener sponsored">Shop ${esc(s.name)}</a>
-        <p class="fine">Affiliate link: the codex earns a commission at no extra cost to you.</p>
+        <p class="fine">Affiliate link: ${pct(s) ? `you get ${pct(s)} your order` : "no extra cost to you"}, and the codex earns a commission.</p>
       </aside>`;
   }
   // One clearly labelled affiliate row for banded lists.
@@ -71,7 +105,7 @@
     if (!s) return "";
     return `<a class="band aff" href="${esc(withRef(s.href, s.code))}" target="_blank" rel="noopener sponsored">
         <span class="st aff-tag">Affiliate</span>
-        <span class="band-text"><span class="band-name">${esc(s.name)}: code ${esc(s.code)}</span><span class="band-note">${esc(s.blurb || "")} The codex earns a commission.</span></span>
+        <span class="band-text"><span class="band-name">${esc(s.name)}: code ${esc(s.code)}${pct(s) ? `, ${pct(s)}` : ""}</span><span class="band-note">${esc(s.blurb || "")} The codex earns a commission.</span></span>
         <span class="aff-go">Shop →</span>
       </a>`;
   }
@@ -86,14 +120,14 @@
     const e = page === "entry" ? bySlug(new URLSearchParams(location.search).get("slug")) : null;
     const hit = listedAt(e);
     const text = hit
-      ? `${esc(s.name)} lists ${esc(e.name)}. Use code <b>${esc(s.code)}</b>.`
-      : `Support the codex: code <b>${esc(s.code)}</b> at ${esc(s.name)}.`;
+      ? `${esc(s.name)} lists ${esc(e.name)}. Use code <b>${esc(s.code)}</b>${pct(s) ? ` for ${pct(s)}` : ""}.`
+      : `Support the codex: code <b>${esc(s.code)}</b> at ${esc(s.name)}${forOff(s)}.`;
     const bar = document.createElement("div");
     bar.className = "sbar";
     bar.setAttribute("role", "region");
     bar.setAttribute("aria-label", "Support the codex");
     // The disclosure stays at every width; phones get the short form.
-    bar.innerHTML = `<p>${text} <span class="fine"><span class="long">Affiliate; no extra cost to you.</span><span class="short">Affiliate link.</span></span></p>
+    bar.innerHTML = `<p>${text} <span class="fine"><span class="long">Affiliate${pct(s) ? "" : "; no extra cost to you"}.</span><span class="short">Affiliate link.</span></span></p>
       <a class="button ink" href="${esc(withRef(s.href, s.code))}" target="_blank" rel="noopener sponsored">Shop</a>
       <button class="sbar-x" type="button" aria-label="Hide for this visit">${icons.close}</button>`;
     document.body.appendChild(bar);
@@ -115,6 +149,25 @@
     });
   }
 
+  /* The newsletter sign-up (site.newsletter): nothing at all until a provider's form action or sign-up page is set.
+   * The form posts straight to the provider in a new tab; the codex never sees or stores the address. */
+  function newsletterBlock() {
+    const N = A.site.newsletter || {};
+    if (!N.action && !N.href) return "";
+    const body = N.action
+      ? `<form class="nl-form" action="${esc(N.action)}" method="post" target="_blank">
+          <label class="sr-only" for="nl-email">Email address</label>
+          <input id="nl-email" type="email" name="${esc(N.emailName || "email")}" required autocomplete="email" placeholder="you@example.com">
+          ${Object.entries(N.hidden || {}).map(([k, v]) => `<input type="hidden" name="${esc(k)}" value="${esc(v)}">`).join("")}
+          <button class="button ink" type="submit">${esc(N.button || "Subscribe")}</button>
+        </form>`
+      : `<a class="button ink" href="${esc(N.href)}" target="_blank" rel="noopener">${esc(N.button || "Subscribe")}</a>`;
+    return `<section class="foot-news" aria-labelledby="foot-news-h">
+        <div><h2 id="foot-news-h">${esc(N.title)}</h2><p class="muted">${esc(N.text)}</p></div>
+        ${body}
+      </section>`;
+  }
+
   // The gold support band: large on the home page, compact at the end of every entry.
   function supportBand(compact) {
     const s = mainSource();
@@ -125,13 +178,13 @@
         ${s.code ? `<button class="code-btn on-gilt" type="button" data-code="${esc(s.code)}">Copy code <b>${esc(s.code)}</b></button>` : ""}
       </div>`;
     if (compact) return `<div class="support-sheet">
-        <div><h3>Keep the codex free</h3><p>Use code <b>${esc(s.code)}</b> at ${esc(s.name)}. It costs you nothing extra, and the codex earns a commission. A listing is not an endorsement.</p></div>
+        <div><h3>Keep the codex free</h3><p>Use code <b>${esc(s.code)}</b> at ${esc(s.name)}${forOff(s)}. ${pct(s) ? "You save, and" : "It costs you nothing extra, and"} the codex earns a commission. A listing is not an endorsement.</p></div>
         ${actions}
       </div>`;
     return `<div class="gilt-band">
         <div class="gilt-copy">
           <h2 class="statement big" data-reveal>Keep the codex free.</h2>
-          <p class="small-lines" data-reveal style="--i:1">Every entry here is free to read, with no account and no ads. If it has been useful, use code <b>${esc(s.code)}</b> at ${esc(s.name)}: it costs you nothing extra and keeps new entries coming.</p>
+          <p class="small-lines" data-reveal style="--i:1">Every entry here is free to read, with no account and no ads. If it has been useful, use code <b>${esc(s.code)}</b> at ${esc(s.name)}: ${pct(s) ? `it takes ${pct(s)} your order` : "it costs you nothing extra"} and keeps new entries coming.</p>
           <div data-reveal style="--i:2">${actions}</div>
           <p class="fine" data-reveal style="--i:3">${esc(A.support.disclosure)} <a href="support.html">See every source</a>.</p>
         </div>
@@ -268,7 +321,7 @@
         </div>
       </div>${(() => {
         const s = mainSource();
-        return s && s.code ? `<div class="notice"><span><span class="long">Support the codex with code <b>${esc(s.code)}</b> at ${esc(s.name)}. <span class="muted">No extra cost to you; the codex earns a commission.</span></span><span class="short">Code <b>${esc(s.code)}</b> at ${esc(s.name)} supports the codex. <span class="muted">Affiliate.</span></span></span><a class="go link" href="${esc(withRef(s.href, s.code))}" target="_blank" rel="noopener sponsored">Shop →</a></div>` : "";
+        return s && s.code ? `<div class="notice"><span><span class="long">${pct(s) ? `Code <b>${esc(s.code)}</b> takes ${pct(s)} your order at ${esc(s.name)} and supports the codex.` : `Support the codex with code <b>${esc(s.code)}</b> at ${esc(s.name)}, at no extra cost to you.`} <span class="muted">The codex earns a commission.</span></span><span class="short">Code <b>${esc(s.code)}</b>${pct(s) ? `: ${pct(s)}` : ""} at ${esc(s.name)}. <span class="muted">Affiliate.</span></span></span><a class="go link" href="${esc(withRef(s.href, s.code))}" target="_blank" rel="noopener sponsored">Shop →</a></div>` : "";
       })()}`;
 
     const footer = $("#site-footer");
@@ -287,7 +340,14 @@
           <div><h2>Elsewhere</h2><ul class="plain"><li><a class="link" href="coaching.html">Work with me</a></li><li><a class="link" href="support.html">Support me</a></li><li><a class="link" href="about.html#contact">Request an entry</a></li><li><a class="link" href="about.html#contact">Report an error</a></li></ul></div>
         </div>
       </div>
-      <p class="foot-disclaimer">${esc(S.disclaimer)}</p>
+${newsletterBlock("footer")}
+      <section class="foot-disclaimer" aria-labelledby="foot-legal-h">
+        <h2 id="foot-legal-h">Not medical advice</h2>
+        <p>${esc(S.disclaimer)}</p>
+        ${(S.legal || []).map((l) => `<p>${esc(l)}</p>`).join("")}
+        ${(() => { const s = mainSource(); return s && s.code ? `<p>Some links are affiliate links. Atlas Codex earns a commission on purchases made with code ${esc(s.code)} at ${esc(s.name)}. A listing is not an endorsement of any product. <a class="link" href="support.html">Every source</a>.</p>` : ""; })()}
+        <p>${esc(AN.script ? AN.note : AN.offNote || "")}</p>
+      </section>
       <p class="foot-credits muted">Structure drawings from <a href="https://pubchem.ncbi.nlm.nih.gov/">PubChem</a>, US National Library of Medicine, public domain.</p>
       <div class="foot-legal muted"><span>© ${new Date().getFullYear()} ${esc(S.title)} · <span class="nums">${A.entries.length}</span> entries</span><a class="link" href="#top">Back to top</a></div>`;
 
@@ -310,6 +370,7 @@
       ev.currentTarget.setAttribute("aria-expanded", open);
       ev.currentTarget.textContent = open ? "Close" : "Menu";
     });
+    $$(".nl-form", footer).forEach((f) => f.addEventListener("submit", () => track("Newsletter signup", { surface: "footer" })));
     $$("[data-act]", footer).forEach((b) => b.addEventListener("click", () => (b.dataset.act === "ask" ? openAsk() : openSearch())));
     document.addEventListener("keydown", (e) => {
       const typing = /input|textarea|select/i.test(document.activeElement.tagName);
@@ -1084,6 +1145,7 @@
               <a class="button" href="${esc(s.href)}" target="_blank" rel="noopener sponsored">Shop ${esc(s.name)}</a>
               ${s.code ? `<button class="code-btn" type="button" data-code="${esc(s.code)}">Copy code <b>${esc(s.code)}</b></button>` : ""}
             </div>
+            ${pct(s) ? `<p class="known">Code <b>${esc(s.code)}</b> takes ${pct(s)} your order.</p>` : ""}
             ${tags("Attributes", s.attributes)}
             ${tags("What they sell", s.sells)}
             ${s.popular && s.popular.length ? `<div class="tag-group"><h3>Listed by the source, with the codex entry</h3><div class="chips">${s.popular.map((p) => p.slug && bySlug(p.slug) ? `<a class="chip go" href="entry.html?slug=${encodeURIComponent(p.slug)}">${esc(p.name)}</a>` : `<span class="chip">${esc(p.name)}</span>`).join("")}</div></div>` : ""}
@@ -1275,7 +1337,7 @@
     const hit = !items.length && listedAt(e);
     if (hit) {
       return `<div class="buy" data-rise style="--i:2">
-        <span class="buy-title">Listed at ${esc(hit.name)}. Code <b>${esc(hit.code)}</b>. The codex earns a commission.</span>
+        <span class="buy-title">Listed at ${esc(hit.name)}. Code <b>${esc(hit.code)}</b>${pct(hit) ? ` for ${pct(hit)}` : ""}. The codex earns a commission.</span>
         <a class="buy-btn" href="${esc(withRef(hit.href, hit.code))}" target="_blank" rel="noopener sponsored">
           <span class="buy-logo" style="${hit.logoBg ? `background:${esc(hit.logoBg)}` : ""}">${hit.logo ? `<img src="${esc(hit.logo)}" alt="">` : esc(hit.name.slice(0, 2).toUpperCase())}</span>
           <span>Shop ${esc(e.name)} at ${esc(hit.name)}</span>
@@ -1287,12 +1349,12 @@
       if (!s) return `<div class="buy" data-rise style="--i:2"><span class="buy-title">Buy from</span><span class="buy-none">No current listing</span></div>`;
       return `<div class="buy" data-rise style="--i:2">
         <span class="buy-title">${String(e.status).toLowerCase() === "banned" ? "Banned for human use. No source is linked for this compound." : "No product listing for this compound."}</span>
-        <a class="buy-support" href="${esc(withRef(s.href, s.code))}" target="_blank" rel="noopener sponsored"><strong>Support the codex at ${esc(s.name)}</strong><span>Use code <b>${esc(s.code)}</b>. The codex earns a commission.</span></a>
+        <a class="buy-support" href="${esc(withRef(s.href, s.code))}" target="_blank" rel="noopener sponsored"><strong>Support the codex at ${esc(s.name)}</strong><span>Use code <b>${esc(s.code)}</b>${forOff(s)}. The codex earns a commission.</span></a>
       </div>`;
     }
     const codes = [...new Set(items.map((b) => b.src.code).filter(Boolean))];
     return `<div class="buy" data-rise style="--i:2">
-      <span class="buy-title">Buy from${codes.length ? `, code <b>${codes.map(esc).join(", ")}</b>. The codex earns a commission${items.some((b) => !b.src.code) ? ` on coded links only` : ""}` : ". These links earn the codex nothing"}.</span>
+      <span class="buy-title">Buy from${codes.length ? `, code <b>${codes.map(esc).join(", ")}</b>${(() => { const d = [...new Set(items.map((b) => pct(b.src)).filter(Boolean))]; return d.length === 1 ? ` for ${d[0]}` : ""; })()}. The codex earns a commission${items.some((b) => !b.src.code) ? ` on coded links only` : ""}` : ". These links earn the codex nothing"}.</span>
       ${items.map((b) => `
         <a class="buy-btn" href="${esc(b.href)}" target="_blank" rel="noopener${b.src.code ? " sponsored" : ""}">
           <span class="buy-logo" style="${b.src.logoBg ? `background:${esc(b.src.logoBg)}` : ""}">${b.src.logo ? `<img src="${esc(b.src.logo)}" alt="">` : esc(b.src.name.slice(0, 2).toUpperCase())}</span>

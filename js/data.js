@@ -79,8 +79,35 @@ window.ATLAS = {
       "cerebroprotein-hydrolysate": "Outside the US", "thymosin-alpha-1": "Outside the US and EU",
       "ghk-cu": "As a cosmetic", "ahk-cu": "As a cosmetic", "snap-8": "As a cosmetic", topilutamide: "As a cosmetic, Czechia"
     },
+    /* Visit counts (owner's decision, 2026-12-10). The promise is "no tracking of you": no account, no cookies,
+     * nothing that identifies a reader, but the codex does count visits and affiliate clicks in aggregate, so it
+     * can tell which pages and which shop buttons earn. Built for Plausible, which is cookieless. Off while
+     * `script` is blank. To turn it on, create the site in Plausible and paste the script URL it gives you
+     * (https://plausible.io/js/pa-….js, or the older https://plausible.io/js/script.js together with `domain`).
+     * Events sent: "Affiliate click" { surface, compound, source }, "Code copied" { surface, compound },
+     * "Newsletter signup" { surface }. Pageviews are counted automatically. */
+    analytics: {
+      script: "",
+      domain: "",
+      note: "No accounts, no cookies, and no tracking of you. Visits and link clicks are counted in aggregate, with nothing that identifies you.",
+      offNote: "No accounts, no cookies, and no tracking of you."
+    },
+    /* Newsletter / update list (owner's decision, 2026-12-10: to be opened later). Hidden while both `action`
+     * and `href` are blank. Most providers (Buttondown, Kit, Beehiiv, MailerLite) give an embed form: paste its
+     * form `action` URL here, set `emailName` to the name of its email field, and copy any hidden inputs it
+     * carries into `hidden`. A provider with only a hosted sign-up page goes in `href` instead. The codex
+     * never stores the address itself: the form posts straight to the provider. */
+    newsletter: {
+      action: "",
+      emailName: "email",
+      hidden: {},
+      href: "",
+      title: "New entries and evidence updates",
+      text: "An occasional email when an entry is added or the record behind one changes. No spam, unsubscribe any time.",
+      button: "Subscribe"
+    },
     /* One-to-one coaching (owner's decision, 2026-12-09). The codex itself never collects anything:
-     * the site promises no account and no analytics, and it is static besides, so the application and
+     * the site promises no account and no tracking of you, and it is static besides, so the application and
      * the monthly membership live on an outside platform and every surface here only links out.
      * applyHref is blank until that platform is live. While it is blank, the panels print `pending`
      * instead of a button, because a dead action is worse than a stated date. Setting the href is the
@@ -99,11 +126,18 @@ window.ATLAS = {
     },
     disclaimer:
       "Atlas Codex is an educational reference. Nothing here is medical advice, and nothing here is an endorsement of using any compound. Talk to a licensed clinician before making health decisions.",
+    // The legal block printed in every footer under "Not medical advice", after the disclaimer above.
+    // The affiliate and privacy lines are added from support.sources and analytics, so they stay true.
+    legal: [
+      "Many compounds here are not approved for human use, and some are prescription-only, controlled or banned where you live. Products sold for research are not sold for human consumption. Check the law where you are.",
+      "Written for adults 18 and over.",
+      "Information can be incomplete or out of date. Use it at your own risk; Atlas Codex accepts no liability for decisions made from it."
+    ],
     ticker: [
       "New: Retatrutide entry updated with phase 2 data",
       "Guide: How to read a clinical trial phase",
       "{count} entries, every claim graded by evidence",
-      { text: "Support: Use code ATLAS at halfnattys.is →", href: "https://halfnattys.is/?ref=ATLAS" }
+      { text: "Support: Use code ATLAS for 20% off at halfnattys.is →", href: "https://halfnattys.is/?ref=ATLAS" }
     ],
     tickerLink: { label: "Guides →", href: "codex.html?cat=guides" },
     headerButtons: [
@@ -185,13 +219,14 @@ window.ATLAS = {
    *   sells:      gray tags under "what they sell"
    *   logoBg:     background color behind the logo (default light gray)
    *   popular:    [{ name, slug }]; items with a slug link to that codex entry
+   *   discount:   optional percent off the reader gets with the code (a number, e.g. 20); printed beside the code.
    *   code:       the referral code. A source without one is not an affiliate: it stays off this page and its
    *               product links carry no commission note. The first source is the one promoted site-wide.
    */
   support: {
     eyebrow: "Trusted sources",
     title: "Support me",
-    intro: "Using my code at the source below supports Atlas Codex at no extra cost to you. Thank you for keeping the archive running.",
+    intro: "My code takes 20% off your order at the source below, and every order made with it supports Atlas Codex. Thank you for keeping the archive running.",
     disclosure: "Atlas Codex earns a commission on purchases made with these codes. A listing here is not an endorsement of any product, and nothing on this page is medical advice.",
     sources: [
       {
@@ -199,6 +234,7 @@ window.ATLAS = {
         name: "Half Nattys",
         href: "https://halfnattys.is/?ref=ATLAS",
         code: "ATLAS",
+        discount: 20,
         logo: "img/halfnattys.png",
         logoBg: "#000",
         blurb: "Research-market products across peptides, capsules, sprays and topicals. The source says it publishes a COA library; the codex has not checked it.",

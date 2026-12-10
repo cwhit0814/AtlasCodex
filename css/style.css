@@ -431,7 +431,14 @@ p + p { margin-top: 0.85em; }
 .foot-cols { grid-column: 7 / 13; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); font-size: var(--step-small); }
 .foot-cols h2 { font-family: var(--font-text); font-weight: 600; font-size: var(--step-small); margin-bottom: .6rem; }
 .foot-cols ul { display: flex; flex-direction: column; gap: .4rem; }
-.foot-disclaimer { margin-top: 3rem; max-width: 62ch; font-size: var(--step-small); }
+.foot-disclaimer { margin-top: 3rem; max-width: 68ch; font-size: var(--step-small); display: flex; flex-direction: column; gap: .55rem; }
+.foot-disclaimer h2 { font-family: var(--font-text); font-weight: 600; font-size: var(--step-small); }
+.foot-disclaimer a { text-underline-offset: .18em; }
+.foot-news { margin-top: 3rem; display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem var(--gutter); padding-top: 1.5rem; border-top: 1px solid color-mix(in srgb, var(--paper-ink) 18%, transparent); }
+.foot-news h2 { font-family: var(--font-display); font-weight: 600; font-size: var(--step-lead); line-height: 1.15; }
+.foot-news p { max-width: 52ch; margin-top: .35rem; font-size: var(--step-small); }
+.nl-form { display: flex; gap: .5rem; flex-wrap: wrap; }
+.nl-form input { min-width: 16rem; min-height: 2.75rem; padding: .5rem .8rem; font: inherit; color: var(--paper-ink); background: transparent; border: 1px solid color-mix(in srgb, var(--paper-ink) 40%, transparent); }
 .foot-credits { margin-top: 1.5rem; font-size: var(--step-small); max-width: 75ch; }
 .foot-credits a { text-underline-offset: .18em; }
 .foot-legal { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-top: 2.5rem; font-size: var(--step-small); }
@@ -1137,7 +1144,7 @@ button.cmp-sw:focus-visible { outline-color: var(--ink-a); outline-offset: 2px; 
   body { background: #fff; color: #000; font-size: 11pt; }
   #site-header, .skip, .ask-fab, .ask-panel, .sbar, .overlay, .buy, .buy-mini, .toc, #support, .support-sheet, .coach-sheet:not(#coaching-apply), .gilt-band, #support-band, .rate-bar, .record-actions, .plate-link, .ornament { display: none !important; }
   .foot { background: #fff; color: #000; padding: 1rem 0 0; }
-  .foot-name, .foot-row, .foot-legal, .foot-credits { display: none; }
+  .foot-name, .foot-row, .foot-legal, .foot-credits, .foot-news { display: none; }
   .js [data-reveal], .js [data-rise], .js .lines [data-line] { opacity: 1 !important; transform: none !important; animation: none !important; }
   .spread { grid-template-columns: 1fr; }
   .entry-sec > .side { position: static; }
