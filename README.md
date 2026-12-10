@@ -10,7 +10,7 @@ An open reference library of peptides and research compounds, built as a static,
 - `stack.html?id=…`: one stack, laid out like a compound entry: the parts as a formula plate, the theory, a ledger of each part's evidence summed to one grade for the pair (never higher than what the pair has been shown to do), the record, dosing only where a trial gave the combination, what to watch, references, and more stacks for the same use. Compound pages list the stacks they appear in
 - Use cases (`js/uses.js`): healing and recovery, muscle building, fat loss and the rest, each a curated list of entry slugs. They filter the codex and the stacks, and appear on each entry. A use case says what a compound is studied or used for, not that it works. On the codex and the stacks the use-case and field tabs are multi-select toggles: an entry shows if it matches any picked field and any picked use case, a second click releases a tab, and the picks live in the URL (`?use=fatloss,muscle&cat=aas`)
 - `archive.html`: chronological archive grouped by month
-- `entry.html?slug=…`: compound page with these sections:
+- `compound/<slug>/` (and `guide/<slug>/` for guides): compound page, written by `tools/build.js` from `entry.html`. The old `entry.html?slug=…` address forwards here. Sections:
   - names and origin, and structure (with a PubChem structure image)
   - an **On this page** list of the sections, in the side zone under the facts
   - **profile**: editorial 1–5 scores; red rows are ones where higher is worse. A low risk score on a thin human record is drawn without colour and labelled. Visitors can add their own scores, which are saved in their browser
@@ -49,7 +49,9 @@ Site settings and the original entries live in `js/data.js`. Compounds added in 
 
 Every page loads its scripts through `js/load.js`, which holds the one ordered list. A new data file goes there, not into each HTML page.
 
-Before committing a content change, run `node tools/check.js`. It loads the data the way the pages do and fails on anything that would break a page: a reference id that doesn't exist, a slug with no entry, a trial without `meta`, a date not in `YYYY-MM-DD` form.
+After changing any entry, run `node tools/build.js`. It writes a static page for every entry (`compound/<slug>/` and `guide/<slug>/`) with that entry's own title, description, preview tags, structured data and a plain-text copy of the entry for search engines, plus `robots.txt` and, once `site.url` is set in `js/data.js`, `sitemap.xml` and canonical addresses. The browser still draws the full entry from the data files; `entry.html?slug=…` forwards to the new address. Commit what it writes.
+
+Before committing a content change, run `node tools/check.js`. It also fails when the static pages are out of date. It loads the data the way the pages do and fails on anything that would break a page: a reference id that doesn't exist, a slug with no entry, a trial without `meta`, a date not in `YYYY-MM-DD` form.
 
 ## Running locally
 

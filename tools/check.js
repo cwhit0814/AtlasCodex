@@ -121,3 +121,6 @@ for (const [what, re, truth] of [
 
 if (out.length) { console.error(out.join("\n") + `\n\n${out.length} problem(s).`); process.exit(1); }
 console.log(`OK: ${A.entries.length} entries, ${Object.keys(A.references).length} references, ${A.stacks.items.length} stacks.`);
+
+// The static entry pages and sitemap (tools/build.js) must match the data they were written from.
+try { require("child_process").execFileSync(process.execPath, [path.join(__dirname, "build.js"), "--check"], { stdio: "inherit" }); } catch (_) { process.exit(1); }

@@ -16,6 +16,9 @@
 window.ATLAS = {
   site: {
     title: "Atlas Codex",
+    // The address the site is served from, e.g. "https://atlascodex.com/". tools/build.js needs it for canonical
+    // addresses and the sitemap, and writes neither while it is blank.
+    url: "",
     wordmark: ["ATLAS", "CODEX"],
     heroTitle: "The Atlas Codex",
     heroLines: ["Every compound worth knowing, cited and graded.", "Mechanisms, trials, risks, and what the evidence actually says."],

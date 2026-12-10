@@ -364,7 +364,7 @@
         <tr><th scope="row">Fingerprint similarity</th><td class="nums">${r.tanimoto.toFixed(2)} <span class="soft">on a scale from 0 to 1 (Tanimoto, Morgan radius 2)</span></td></tr>
       </table>
       <p class="cmp-caveat">A shared structure is not a shared effect. One methyl group separates compounds with different risks, and drugs with almost nothing in common can act on the same target. Read each entry before drawing a conclusion.</p>
-      <p class="cmp-links"><a class="link go" href="entry.html?slug=${encodeURIComponent(state.a)}">Read ${esc(nA)} →</a><a class="link go" href="entry.html?slug=${encodeURIComponent(state.b)}">Read ${esc(nB)} →</a></p>
+      <p class="cmp-links"><a class="link go" href="${esc(A.entryUrl(bySlug(state.a)))}">Read ${esc(nA)} →</a><a class="link go" href="${esc(A.entryUrl(bySlug(state.b)))}">Read ${esc(nB)} →</a></p>
       ${buyHtml()}
       <p class="cmp-credit">Shared skeletons and fingerprints are computed in your browser with <a class="link-plain" href="https://www.rdkit.org/" target="_blank" rel="noopener">RDKit</a>, an open-source chemistry toolkit. Structures come from PubChem.</p>`;
   }

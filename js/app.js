@@ -11,7 +11,23 @@
   const byName = (a, b) => a.name.localeCompare(b.name, "en", { numeric: true, sensitivity: "base" });
   const bySlug = (s) => A.entries.find((e) => e.slug === s);
   const fmtDate = (d) => new Date(d + "T00:00:00").toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" });
-  const entryUrl = (e) => "entry.html?slug=" + encodeURIComponent(e.slug);
+  // Every entry has its own static page, written by tools/build.js: compound/<slug>/ or guide/<slug>/.
+  const entryUrl = (e) => (e.type === "compound" ? "compound/" : "guide/") + encodeURIComponent(e.slug) + "/";
+  A.entryUrl = entryUrl;
+  // The entry this page shows: a static page names it on <body data-slug>; entry.html takes it from ?slug=.
+  const currentSlug = () => document.body.dataset.slug || new URLSearchParams(location.search).get("slug") || "";
+  /* Static entry pages sit two folders down and carry <base href="../../">, so every relative link and script
+   * still resolves from the site root. A bare "#section" link would resolve against the base too and jump to
+   * the home page, so in-page links are kept on this page here. */
+  if (document.querySelector("base[href]")) {
+    document.addEventListener("click", (ev) => {
+      const a = ev.target.closest && ev.target.closest('a[href^="#"]');
+      if (!a || ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+      ev.preventDefault();
+      const id = decodeURIComponent(a.getAttribute("href").slice(1));
+      if (id) location.hash = id; else history.replaceState(null, "", location.pathname + location.search);
+    });
+  }
   const plateUrl = (name, size = 300) => `https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/${encodeURIComponent(name)}/PNG?image_size=${size}x${size}`;
   const compounds = () => A.entries.filter((e) => e.type === "compound");
   const hasRct = (e) => (e.trials || []).some((t) => t.evidence === "human rct");
@@ -51,7 +67,7 @@
     [".gilt-band", "home band"], [".support-sheet", "entry band"], [".buy-mini", "buy mini"], [".buy", "entry buy block"],
     [".cmp-links", "compare"], [".person", "support page"], [".ticker", "ticker"], [".foot", "footer"], ["#search, .search", "search"]];
   const surfaceOf = (el) => (SURFACES.find(([sel]) => { try { return el.closest(sel); } catch (_) { return false; } }) || [0, "other"])[1];
-  const pageSlug = () => (document.body.dataset.page === "entry" ? new URLSearchParams(location.search).get("slug") || "" : "");
+  const pageSlug = () => (document.body.dataset.page === "entry" ? currentSlug() : "");
   if (AN.script) {
     const onClick = (ev) => {
       const a = ev.target.closest && ev.target.closest('a[rel~="sponsored"]');
@@ -117,7 +133,7 @@
     let off = false;
     try { off = sessionStorage.getItem("atlas-bar-off") === "1"; } catch (_) {}
     if (off) return;
-    const e = page === "entry" ? bySlug(new URLSearchParams(location.search).get("slug")) : null;
+    const e = page === "entry" ? bySlug(currentSlug()) : null;
     const hit = listedAt(e);
     const text = hit
       ? `${esc(s.name)} lists ${esc(e.name)}. Use code <b>${esc(s.code)}</b>${pct(s) ? ` for ${pct(s)}` : ""}.`
@@ -751,8 +767,10 @@ ${newsletterBlock("footer")}
     },
 
     entry() {
-      const slug = new URLSearchParams(location.search).get("slug") || "";
+      const slug = currentSlug();
       const e = bySlug(slug);
+      // entry.html?slug=… is the old address: send the reader (and search engines) on to the entry's own page.
+      if (e && !document.body.dataset.slug && /^https?:/.test(location.protocol)) { location.replace(entryUrl(e) + location.hash); return; }
       const host = $("#entry");
       if (!e) {
         document.title = `Entry not found · ${A.site.title}`;
@@ -770,7 +788,8 @@ ${newsletterBlock("footer")}
         $("#nf-search").addEventListener("click", () => openSearch(terms.join(" ")));
         return;
       }
-      document.title = `${e.name} · ${A.site.title}`;
+      // Same title tools/build.js writes into the static page, so search engines see one title either way.
+      document.title = e.type === "compound" ? `${e.name}: risks, evidence and dosing record · ${A.site.title}` : `${e.name} · ${A.site.title}`;
       const md = $('meta[name="description"]');
       if (md && e.summary) md.setAttribute("content", strip(e.summary));
       const isCompound = e.type === "compound";
@@ -1028,7 +1047,7 @@ ${newsletterBlock("footer")}
       if (A.site.coaching) out.push(sec("coaching", "Coaching", "", coachingSheet(), false));
       if (mainSource()) out.push(sec("support", "Support", "", supportBand(true), false));
       // The record: dates, a citation to copy, a printable copy to take to a clinician, and the way to report an error.
-      const here = /^https?:/.test(location.protocol) ? `${location.origin}${location.pathname}?slug=${encodeURIComponent(e.slug)}` : "";
+      const here = /^https?:/.test(location.protocol) ? new URL(entryUrl(e), document.baseURI).href : "";
       const cite = `Atlas Codex. “${e.name}.” Last updated ${fmtDate(e.updated)}.${here ? " " + here : ""}`;
       out.push(sec("record", "Record", "", `<p class="updated nums">Added ${fmtDate(e.added)}. Last updated ${fmtDate(e.updated)}.</p>
         <p class="cite">${esc(cite)}</p>
@@ -1148,7 +1167,7 @@ ${newsletterBlock("footer")}
             ${pct(s) ? `<p class="known">Code <b>${esc(s.code)}</b> takes ${pct(s)} your order.</p>` : ""}
             ${tags("Attributes", s.attributes)}
             ${tags("What they sell", s.sells)}
-            ${s.popular && s.popular.length ? `<div class="tag-group"><h3>Listed by the source, with the codex entry</h3><div class="chips">${s.popular.map((p) => p.slug && bySlug(p.slug) ? `<a class="chip go" href="entry.html?slug=${encodeURIComponent(p.slug)}">${esc(p.name)}</a>` : `<span class="chip">${esc(p.name)}</span>`).join("")}</div></div>` : ""}
+            ${s.popular && s.popular.length ? `<div class="tag-group"><h3>Listed by the source, with the codex entry</h3><div class="chips">${s.popular.map((p) => p.slug && bySlug(p.slug) ? `<a class="chip go" href="${esc(entryUrl(bySlug(p.slug)))}">${esc(p.name)}</a>` : `<span class="chip">${esc(p.name)}</span>`).join("")}</div></div>` : ""}
           </div>
         </article>`).join("");
       $$(".code-btn").forEach(copyCode);
@@ -1197,7 +1216,7 @@ ${newsletterBlock("footer")}
         ${selectBox("group-filter", "Filter by how far the record goes", `<option value="all">Any record</option>` + STK.groups.map((g) => `<option value="${g.id}">${esc(g.name)}</option>`).join(""))}
         ${selectBox("stack-sort", "Sort", `<option value="group">By record, A to Z</option><option value="name">A to Z</option><option value="updated">Recently updated</option>`)}
         <p class="count nums" id="stack-count" aria-live="polite"></p>
-        <p class="filter-note"><a class="link go" href="entry.html?slug=why-compounds-get-combined">Why compounds get combined</a></p>
+        <p class="filter-note"><a class="link go" href="guide/why-compounds-get-combined/">Why compounds get combined</a></p>
         ${supportCard()}`;
       const q = $("#stack-q");
       q.value = state.q;
