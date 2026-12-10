@@ -1096,9 +1096,10 @@ button.cmp-sw:focus-visible { outline-color: var(--ink-a); outline-offset: 2px; 
 
 /* ---------- print: an entry to take to a clinician ---------- */
 @media print {
-  /* --accent-ink and --gilt-ink go with --accent: print turns the accent black, and anything set
-     in the accent's own ink would otherwise print near-black on it. */
-  :root, :root[data-theme] { --bg: #fff; --surface: #fff; --surface-2: #fff; --ink: #000; --muted: #333; --accent: #000; --accent-ink: #fff; --gilt: #000; --gilt-ink: #fff; --rule: #999; --table-line: #999; }
+  /* --accent-hover, --accent-ink and --gilt-ink all go with --accent: print turns the accent black, so
+     ink set in the accent's own colour would print near-black on it, and a hover background left at the
+     screen amber would print the accent's white ink on amber. Add any new accent token to this line. */
+  :root, :root[data-theme] { --bg: #fff; --surface: #fff; --surface-2: #fff; --ink: #000; --muted: #333; --accent: #000; --accent-hover: #000; --accent-ink: #fff; --gilt: #000; --gilt-ink: #fff; --rule: #999; --table-line: #999; }
   body { background: #fff; color: #000; font-size: 11pt; }
   #site-header, .skip, .ask-fab, .ask-panel, .sbar, .overlay, .buy, .buy-mini, .toc, #support, .support-sheet, .gilt-band, #support-band, .rate-bar, .record-actions, .plate-link, .ornament { display: none !important; }
   .foot { background: #fff; color: #000; padding: 1rem 0 0; }
