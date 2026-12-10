@@ -1,108 +1,196 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-10-15T02:21:14.112Z",
+  "generatedAt": "2026-12-10T03:49:01.000Z",
   "title": "Design System: Atlas Codex",
   "extensions": {
     "colorMeta": {
-      "lamp-gold": {
+      "amber": {
         "role": "primary",
-        "displayName": "Lamp Gold",
-        "canonical": "#c89a5b"
+        "displayName": "Amber",
+        "canonical": "#f0a02a",
+        "tonalRamp": [
+          "#17120a",
+          "#7e4a00",
+          "#8a5a06",
+          "#9c5c00",
+          "#e8c893",
+          "#f0a02a",
+          "#f7b14b"
+        ]
       },
-      "paper-field": {
+      "rule": {
         "role": "secondary",
-        "displayName": "Paper Field",
-        "canonical": "#eee8d2"
+        "displayName": "Rule",
+        "canonical": "#2a2e36"
       },
-      "gilt-field": {
+      "plate": {
         "role": "secondary",
-        "displayName": "Gilt Field",
-        "canonical": "#b8874f"
+        "displayName": "Plate",
+        "canonical": "#f3f3ef",
+        "tonalRamp": [
+          "#17181d",
+          "#4a4d52",
+          "#8a5a06",
+          "#e8c893",
+          "#e7e7e1",
+          "#f3f3ef"
+        ]
       },
       "laurel": {
         "role": "tertiary",
         "displayName": "Laurel",
-        "canonical": "#9fc48f"
+        "canonical": "#6fcf97"
       },
       "verdigris": {
         "role": "tertiary",
         "displayName": "Verdigris",
-        "canonical": "#7ab3a4"
+        "canonical": "#67b9c4"
       },
-      "amber": {
+      "signal": {
         "role": "tertiary",
-        "displayName": "Amber",
-        "canonical": "#deae5f"
+        "displayName": "Signal",
+        "canonical": "#e0ac5e"
       },
-      "crimson": {
+      "alarm": {
         "role": "tertiary",
-        "displayName": "Crimson",
-        "canonical": "#e27e8a"
+        "displayName": "Alarm",
+        "canonical": "#ef8b8b"
       },
-      "ink-ground": {
+      "ground": {
         "role": "neutral",
-        "displayName": "Ink Ground",
-        "canonical": "#17181d",
+        "displayName": "Ground",
+        "canonical": "#101114",
         "tonalRamp": [
-          "#17181d",
-          "#1f2027",
-          "#282a32",
-          "#3a3c45",
-          "#6b6556",
-          "#9b927d",
-          "#c4bba5",
-          "#eee8d2"
+          "#101114",
+          "#17191d",
+          "#1d2026",
+          "#2a2e36",
+          "#585d66",
+          "#969ba5",
+          "#dcdcd6",
+          "#f6f6f4"
         ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "#17191d"
+      },
+      "surface-raised": {
+        "role": "neutral",
+        "displayName": "Surface Raised",
+        "canonical": "#1d2026"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#e8eaed"
+      },
+      "soft-ink": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#969ba5"
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "Page titles and the home statement; two lines at most."
+        "purpose": "Page titles and the home statement. Two lines at most."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Section claims and featured entry names."
+        "purpose": "Section claims."
       },
       "lead": {
         "displayName": "Lead",
-        "purpose": "Side-zone titles, statements, ledes."
+        "purpose": "Side-zone titles and statements."
+      },
+      "reading": {
+        "displayName": "Reading",
+        "purpose": "The surfaces read end to end, and entry ledes."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Everything read."
+        "purpose": "Everything else read. Measure 45-75 characters."
       },
-      "small": {
-        "displayName": "Small",
-        "purpose": "Notes and filters; the floor."
+      "label": {
+        "displayName": "Label",
+        "purpose": "The labels that name a section, in the text face: entry section heads, the lede's sub-heads, On this page, Warning signs."
+      },
+      "micro": {
+        "displayName": "Micro",
+        "purpose": "Evidence and status words, trial metadata. Mono, and the type floor."
       },
       "figure": {
         "displayName": "Figure",
-        "purpose": "The live figure on the home page."
+        "purpose": "The readings in the entry key strip. Mono, tabular lining figures."
+      },
+      "ledger": {
+        "displayName": "Ledger",
+        "purpose": "The single live figure on the home page."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "ATLAS in ink, CODEX in amber. Tracked capitals."
       }
     },
     "shadows": [
       {
         "name": "overlay",
-        "value": "0 30px 80px rgba(0,0,0,.45)",
-        "purpose": "Search dialog and ask panel only."
+        "value": "0 30px 80px rgba(0, 0, 0, .45)",
+        "purpose": "The only shadow in the system, and only on the two things that truly float: the search dialog and the ask panel. Everything else is divided by a 1px rule."
       }
     ],
     "motion": [
       {
-        "name": "masked-line",
-        "value": "translateY(105%) to none, 900ms cubic-bezier(0.22,1,0.36,1), 110ms per line",
-        "purpose": "Headlines rise from their baselines on load."
+        "name": "ease-out",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Entrances and presses."
       },
       {
-        "name": "reveal",
-        "value": "opacity 0 and translateY(24px) to rest, 700-900ms, 75ms stagger",
-        "purpose": "The parts of each section enter once."
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.76, 0, 0.24, 1)",
+        "purpose": "Loops and two-way moves."
       },
       {
-        "name": "drift",
-        "value": "scale 1.04 to 1.16, 26s alternate",
-        "purpose": "The one moving picture: the library engraving in the masthead."
+        "name": "ease-soft",
+        "value": "cubic-bezier(0.33, 1, 0.68, 1)",
+        "purpose": "Panels and sheets opening."
+      },
+      {
+        "name": "t-press",
+        "value": "140ms",
+        "purpose": "Press feedback: a control scales to 97%."
+      },
+      {
+        "name": "t-hover",
+        "value": "180ms",
+        "purpose": "Hover and colour transitions."
+      },
+      {
+        "name": "key-open",
+        "value": "clip-path inset(0 100% 0 0) to inset(0), 520ms ease-out, 70ms per cell",
+        "purpose": "The one authored moment: the entry key strip wipes open cell by cell."
+      },
+      {
+        "name": "line-up",
+        "value": "translateY(105%) to none, 900ms ease-out, 110ms per line",
+        "purpose": "Display headlines rise from their baselines on load."
+      },
+      {
+        "name": "rise",
+        "value": "opacity 0 and translateY to none, 45ms per index",
+        "purpose": "Everything else settles in opacity without drifting."
+      },
+      {
+        "name": "swap",
+        "value": "opacity .2 to 1 with translateY(.06em), on change",
+        "purpose": "The live figure when it is recounted for a new field."
+      },
+      {
+        "name": "cmp-feed",
+        "value": "translateX(-100%) to translateX(260%), 1.3s ease-in-out infinite",
+        "purpose": "The indeterminate loading bar while the compare page's matching engine loads. The one infinite animation, and off under reduced motion."
       }
     ],
     "breakpoints": [
@@ -113,6 +201,10 @@
       {
         "name": "narrow",
         "value": "40rem"
+      },
+      {
+        "name": "phone",
+        "value": "30rem"
       }
     ]
   },
@@ -121,89 +213,137 @@
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Gold fill, square, the one action.",
-      "html": "<button class=\"ds-button\">Search the codex</button>",
-      "css": ".ds-button{display:inline-flex;align-items:center;min-height:3rem;padding:0 1.4rem;border:0;border-radius:0;background:var(--accent);color:var(--accent-ink);font:600 1.125rem 'Source Serif 4', Georgia, serif;cursor:pointer;transition:transform 140ms cubic-bezier(.22,1,.36,1),background-color 180ms}.ds-button:hover{background:var(--accent-hover)}.ds-button:active{transform:scale(.97)}.ds-button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}"
+      "description": "The one action on a surface: amber fill, square, 48px tall. Presses to 97%.",
+      "html": "<button class=\"ds-btn\">Search the codex</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: .6em; min-height: 3rem; padding: 0 1.4rem; border: 0; border-radius: 0; background: var(--accent); color: var(--accent-ink); font-family: var(--font-text); font-size: var(--step-body); font-weight: 600; white-space: nowrap; cursor: pointer; transition: transform var(--t-press) var(--ease-out), background-color var(--t-hover) ease; } .ds-btn:hover { background: var(--accent-hover); } .ds-btn:active { transform: scale(0.97); } .ds-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }"
     },
     {
       "name": "Quiet Button",
       "kind": "button",
       "refersTo": "button-quiet",
-      "description": "Raised surface, full ink.",
-      "html": "<button class=\"ds-quiet\">Open the full codex</button>",
-      "css": ".ds-quiet{min-height:3rem;padding:0 1.4rem;border:0;border-radius:0;background:var(--surface-2);color:var(--ink);font:600 1.125rem 'Source Serif 4', Georgia, serif;cursor:pointer}.ds-quiet:hover{background:var(--surface)}.ds-quiet:focus-visible{outline:2px solid var(--accent);outline-offset:3px}"
+      "description": "The secondary action beside the primary. Raised-surface fill, full ink. It never takes the accent hover, because light text on the lighter amber reads at about 2:1.",
+      "html": "<button class=\"ds-btn-quiet\">Open the full codex</button>",
+      "css": ".ds-btn-quiet { display: inline-flex; align-items: center; justify-content: center; gap: .6em; min-height: 3rem; padding: 0 1.4rem; border: 0; border-radius: 0; background: var(--surface-2); color: var(--ink); font-family: var(--font-text); font-size: var(--step-body); font-weight: 600; white-space: nowrap; cursor: pointer; transition: transform var(--t-press) var(--ease-out), background-color var(--t-hover) ease; } .ds-btn-quiet:hover { background: var(--surface); } .ds-btn-quiet:active { transform: scale(0.97); } .ds-btn-quiet:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }"
+    },
+    {
+      "name": "Filter Tab",
+      "kind": "chip",
+      "refersTo": "tab-selected",
+      "description": "The filter toggle on the codex, archive and stacks. Several can be pressed at once, and the count sits beside the name in mono tabular figures. Selected takes the amber fill, the same as every other selected control on the site.",
+      "html": "<div class=\"ds-tabs\"><button class=\"ds-tab\" aria-pressed=\"true\"><b>Peptides</b><span class=\"ds-n\">64</span></button><button class=\"ds-tab\" aria-pressed=\"false\"><b>Nootropics</b><span class=\"ds-n\">31</span></button></div>",
+      "css": ".ds-tabs { display: flex; flex-direction: column; gap: 6px; } .ds-tab { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; width: 100%; min-height: 2.75rem; padding: .45rem .8rem; text-align: left; border-radius: 0; background: var(--surface); border: 1px solid var(--rule); color: var(--ink); font-family: var(--font-text); font-size: var(--step-small); line-height: 1.25; cursor: pointer; transition: background-color var(--t-hover) ease, transform var(--t-press) var(--ease-out); } .ds-tab b { font-weight: 500; } .ds-n { color: var(--muted); font-family: var(--font-mono); font-variant-numeric: tabular-nums; } .ds-tab:hover:not([aria-pressed=\"true\"]) { background: var(--surface-2); } .ds-tab:active { transform: scale(0.98); } .ds-tab[aria-pressed=\"true\"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); } .ds-tab[aria-pressed=\"true\"] .ds-n { color: inherit; opacity: .75; } .ds-tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }"
     },
     {
       "name": "Band",
-      "kind": "custom",
+      "kind": "card",
       "refersTo": "band",
-      "description": "The list row: status, name and note, alternating tone.",
-      "html": "<a class=\"ds-band\" href=\"#\"><span class=\"ds-st\">Research only</span><span><b>BPC-157</b><small>Synthetic pentadecapeptide</small></span></a>",
-      "css": ".ds-band{display:grid;grid-template-columns:9.5rem 1fr;gap:1.25rem;align-items:center;min-height:4.75rem;padding:.7rem 1.25rem;background:var(--surface);color:var(--ink);text-decoration:none;font-family:'Source Serif 4', Georgia, serif}.ds-band:hover{background:color-mix(in srgb,var(--accent) 16%,var(--surface))}.ds-band b{display:block;font-weight:600}.ds-band small{display:block;font-size:1rem}.ds-st{justify-self:start;padding:.12rem .5rem;font-weight:600;color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,transparent)}"
-    },
-    {
-      "name": "Tab",
-      "kind": "chip",
-      "refersTo": "tab-selected",
-      "description": "Filled block; the selected tab inverts.",
-      "html": "<button class=\"ds-tab\" aria-selected=\"true\">Metabolic 15</button> <button class=\"ds-tab\">Repair 6</button>",
-      "css": ".ds-tab{min-height:3rem;padding:.55rem .8rem;border:0;border-radius:0;background:var(--surface);color:var(--ink);font:600 1rem 'Source Serif 4', Georgia, serif;cursor:pointer}.ds-tab[aria-selected=true]{background:var(--ink);color:var(--bg)}.ds-tab:hover{background:var(--surface-2)}"
+      "description": "The list unit on every index: a full-width row divided from the next by a rule, the status word at a fixed column start, the name with a one-line note, and the structure thumbnail on its light plate. Hover tints the row with the accent at 16%.",
+      "html": "<div class=\"ds-bands\"><a class=\"ds-band\" href=\"#\"><span class=\"ds-ev ds-t-good\">Human RCT</span><span><b class=\"ds-band-name\">Semaglutide</b><span class=\"ds-band-note\">GLP-1 agonist with large cardiovascular outcome trials.</span></span></a><a class=\"ds-band\" href=\"#\"><span class=\"ds-ev ds-t-bad\">Research only</span><span><b class=\"ds-band-name\">BPC-157</b><span class=\"ds-band-note\">No randomized human trial on record.</span></span></a></div>",
+      "css": ".ds-bands { display: flex; flex-direction: column; gap: 4px; } .ds-band { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 1.25rem; align-items: center; min-height: 3.75rem; padding: .55rem 1.1rem; border-radius: 0; background: var(--surface); color: var(--ink); text-decoration: none; font-family: var(--font-text); transition: background-color var(--t-hover) ease; } .ds-band + .ds-band { border-top: 1px solid var(--rule); } .ds-band-name { display: block; font-weight: 600; font-size: var(--step-body); line-height: 1.25; } .ds-band-note { display: block; font-size: var(--step-small); line-height: 1.4; margin-top: .15rem; } .ds-band:hover { background: color-mix(in srgb, var(--accent) 16%, var(--surface)); } .ds-ev { justify-self: start; } .ds-ev { display: inline-block; padding: .05rem .4rem; border-radius: 0; font-family: var(--font-mono); font-size: var(--step-micro); font-weight: 500; line-height: 1.5; white-space: nowrap; color: var(--muted); background: transparent; border: 1px solid var(--rule); } .ds-t-good { border-color: color-mix(in srgb, var(--good) 40%, var(--bg)); } .ds-t-bad { border-color: color-mix(in srgb, var(--bad) 40%, var(--bg)); } .ds-band:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }"
     },
     {
       "name": "Field",
       "kind": "input",
       "refersTo": "field",
-      "description": "Surface fill, no border, gold focus.",
-      "html": "<input class=\"ds-field\" placeholder=\"Filter by name, alias or tag\">",
-      "css": ".ds-field{min-height:3rem;padding:.7rem .9rem;border:0;border-radius:0;background:var(--surface);color:var(--ink);font:1.0625rem 'Source Serif 4', Georgia, serif}.ds-field:focus{outline:2px solid var(--accent);outline-offset:3px}"
+      "description": "Every text input and select: no border, panel fill, square, 48px tall, and at least 16px so a phone does not zoom on focus.",
+      "html": "<input class=\"ds-field\" type=\"search\" placeholder=\"Search 244 compounds\">",
+      "css": ".ds-field { width: 100%; min-height: 3rem; padding: 0.7rem 0.9rem; border: 0; border-radius: 0; background: var(--surface); color: var(--ink); font-family: var(--font-text); font-size: max(1rem, var(--step-body)); } .ds-field::placeholder { color: var(--muted); opacity: 1; } .ds-field:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }"
+    },
+    {
+      "name": "Evidence Grade",
+      "kind": "chip",
+      "description": "Evidence and status as outlined words in sentence case, mono at 12px. The fill is dropped and the meaning colour moves to the border at a 40% mix against the ground. Banned is the one solid stamp, because it warns rather than reads.",
+      "html": "<p class=\"ds-grades\"><span class=\"ds-ev ds-t-good\">Human RCT</span><span class=\"ds-ev ds-t-obs\">Human obs</span><span class=\"ds-ev ds-t-weak\">Animal</span><span class=\"ds-ev ds-t-bad\">Research only</span><span class=\"ds-ev ds-banned\">Banned</span></p>",
+      "css": ".ds-grades { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; } .ds-ev { display: inline-block; padding: .05rem .4rem; border-radius: 0; font-family: var(--font-mono); font-size: var(--step-micro); font-weight: 500; line-height: 1.5; white-space: nowrap; color: var(--muted); background: transparent; border: 1px solid var(--rule); } .ds-t-good { border-color: color-mix(in srgb, var(--good) 40%, var(--bg)); } .ds-t-obs { border-color: color-mix(in srgb, var(--obs) 40%, var(--bg)); } .ds-t-weak { border-color: color-mix(in srgb, var(--weak) 40%, var(--bg)); } .ds-t-bad { border-color: color-mix(in srgb, var(--bad) 40%, var(--bg)); } .ds-banned { background: var(--bad); border-color: var(--bad); color: var(--bg); }"
+    },
+    {
+      "name": "Entry Key Strip",
+      "kind": "custom",
+      "description": "The signature component, and the one authored moment: the readings that close an entry's head, divided by hairlines and wiping open cell by cell. Values are mono tabular figures, and each value takes the slack so every label sits on one line across the strip. A strip is suppressed below three readings and no cell is ever empty.",
+      "html": "<div class=\"ds-keys\"><div class=\"ds-key\" style=\"--k:0\"><b>4</b><span>Controlled trials on file</span></div><div class=\"ds-key\" style=\"--k:1\"><b>22</b><span>References</span></div><div class=\"ds-key\" style=\"--k:2\"><b>~165 h</b><span>Half-life</span></div><div class=\"ds-key\" style=\"--k:3\"><b>Subcutaneous</b><span>Route</span></div><div class=\"ds-key\" style=\"--k:4\"><b>9 Dec 2026</b><span>Last reviewed</span></div></div>",
+      "css": ".ds-keys { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); border-top: 1px solid var(--rule); } .ds-key { display: flex; flex-direction: column; padding: 0.8rem 1rem 0.9rem; border-right: 1px solid var(--rule); clip-path: inset(0 100% 0 0); animation: ds-key-open 520ms var(--ease-out) forwards; animation-delay: calc(var(--k, 0) * 70ms + 120ms); } .ds-key:last-child { border-right: 0; } .ds-key b { flex: 1; display: block; font-family: var(--font-mono); font-size: var(--step-figure); font-weight: 500; line-height: 1.2; letter-spacing: -0.01em; font-variant-numeric: tabular-nums lining-nums; color: var(--ink); } .ds-key span { display: block; margin-top: 0.2rem; font-family: var(--font-text); font-size: var(--step-small); color: var(--muted); line-height: 1.3; } @keyframes ds-key-open { to { clip-path: inset(0); } } @media (prefers-reduced-motion: reduce) { .ds-key { clip-path: none; animation: none; } }"
+    },
+    {
+      "name": "Wordmark",
+      "kind": "nav",
+      "description": "The mark, and the one place the accent sits on a word rather than on an action: ATLAS in ink, CODEX in amber, tracked capitals in the text face.",
+      "html": "<a class=\"ds-wordmark\" href=\"#\">Atlas <span>Codex</span></a>",
+      "css": ".ds-wordmark { display: inline-block; font-family: var(--font-display); font-weight: 600; font-size: 1.3rem; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; white-space: nowrap; color: var(--ink); padding-block: .55rem; } .ds-wordmark span { color: var(--accent); } .ds-wordmark:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }"
     }
   ],
   "narrative": {
-    "northStar": "The Printed Annual",
-    "overview": "Atlas Codex is laid out like a well-edited printed report: a masthead plate, a tight oversized title, text held to one strict column line, and colour used in solid blocks the way a two-colour print job would. Everything hangs from one vertical line at 42% of the viewport.",
+    "northStar": "The Instrument",
+    "overview": "Atlas Codex is a panel of readings. People arrive at it deciding something, usually with lab results in mind and two other sources open, so the site answers with measurement before it answers with prose: figures first, every claim carrying its grade beside it, surfaces divided by a hairline rather than by a step of tone, and one amber accent held back for the single action.\n\nEverything hangs from one vertical line at 42% of the viewport. Headings start on it, body text hangs from it, and the zone to its left carries labels, notes, figures, filters and the structure plate. On a phone the line collapses to the left margin and side notes move inline above their content.\n\nThe brand carries the atmosphere instead of pictures: the ATLAS CODEX wordmark with CODEX in amber, the compass rose beside the home statement, and IBM Plex Sans over IBM Plex Mono. The only pictures are PubChem structure drawings and the creator portraits on Credits, where they carry information. This world replaced \"The Printed Annual\", a Cormorant Garamond and EB Garamond setting on an ink ground with antique gold, parchment fields, a laid-paper texture and gold drop caps: a better-looking world and a worse-fitting one, because six of the ten pages are filter panels, tables and records, and a display serif over a filter rail was fighting its own content.",
     "keyCharacteristics": [
       "One axis at 42% of the viewport, reused on every page",
-      "Ink ground, parchment ink, one gold action colour; parchment and gilt as whole field colours",
-      "Young Serif for display, Source Serif 4 for everything read; no monospace anywhere",
-      "Surfaces separated by 4px gaps and steps of tone, never by lines or shadows (tables excepted)",
+      "One dark ground, one amber accent, four meaning colours for evidence and risk",
+      "IBM Plex Sans for everything read, IBM Plex Mono for measurement",
+      "Surfaces separated by 1px rules, never by tone steps or shadows",
       "Square corners everywhere",
-      "Evidence and status written as words on a tint of their meaning colour"
+      "Evidence and status written as outlined words, never as a fill",
+      "Density set by what a surface is for, not by one number for the whole site"
     ],
     "rules": [
       {
         "name": "The Full Ink Rule",
-        "body": "Running text is set in the full ink. The soft ink is for notes, captions and secondary labels, never for paragraphs a visitor came to read.",
-        "section": "colors"
+        "section": "colors",
+        "body": "Running text is set in the full ink. The soft ink is for notes, captions and secondary labels, never for paragraphs a visitor came to read."
       },
       {
         "name": "The Meaning Colour Rule",
-        "body": "Laurel, verdigris, amber and crimson carry evidence, status and risk and nothing else.",
-        "section": "colors"
+        "section": "colors",
+        "body": "Laurel, verdigris, signal and alarm carry evidence, status and risk and nothing else."
+      },
+      {
+        "name": "The One Field Rule",
+        "section": "colors",
+        "body": "The accent is an edge, a word or a button, never a field. The support surfaces that used to be slabs of gold are panels with an amber border and an amber button; a block of accent the size of a filter rail shouts over the thing the reader came to use."
       },
       {
         "name": "The Two Line Rule",
-        "body": "Every heading fits in two lines at every width. Cut words before shrinking type.",
-        "section": "typography"
+        "section": "typography",
+        "body": "Every heading fits in two lines at every width. Cut words before shrinking type."
       },
       {
-        "name": "The No Costume Rule",
-        "body": "No monospace, no tiny tracked capitals, no eyebrow labels above headings, no index numbers. Data uses tabular lining figures in the text face.",
-        "section": "typography"
+        "name": "The Measurement Rule",
+        "section": "typography",
+        "body": "Mono is the voice of measurement and nothing else: amounts, counts, half-lives, dates, filter counts, trial metadata, the readings in the entry key strip, and the evidence and status words, which are a fixed vocabulary rather than prose. Labels and headings are set in the text face. Everything numeric is set in tabular lining figures so a column of amounts lines up on the decimal. This replaced \"The No Costume Rule\", which forbade monospace outright and belonged to the annual: mono for data is the system, mono for atmosphere is the costume."
+      },
+      {
+        "name": "No Tracked Micro-Labels",
+        "section": "typography",
+        "body": "A label that comes off mono goes to the text face at full size and weight, never to small tracked capitals. Tracked small sans above a section is the eyebrow pattern, and it is a worse answer than the mono it replaced."
+      },
+      {
+        "name": "The Readings Rule",
+        "section": "components",
+        "body": "The entry key strip prints only values that read as a figure at a glance; the cutoff is 32 characters. Testosterone's half-life names four esters, so it has no half-life cell and the figure stays in the pharmacokinetics table. A strip is suppressed below three readings. No cell is ever truncated and no cell is ever empty."
+      },
+      {
+        "name": "The Leading Source Rule",
+        "section": "components",
+        "body": "The first reported-dosing block carries the accent hairline on its left edge and every block after it stays plain, so the primary source is identifiable before a word is read. It is the one coloured edge on the surface, and it is 1px."
+      },
+      {
+        "name": "One Authored Moment",
+        "section": "elevation",
+        "body": "The entry key strip wipes open cell by cell. Everything else settles in opacity without drifting, because a panel of figures that floats upward reads as a slide rather than an instrument."
       }
     ],
     "dos": [
       "Do start every heading on the axis and hang the content from it.",
-      "Do separate surfaces with a 4px gap or a tone step.",
-      "Do set every paragraph in the full ink at 16px or more.",
-      "Do use real pictures of the codex's world (structure plates, archival engravings) and credit each one in the footer.",
+      "Do separate surfaces with a 1px rule.",
+      "Do set every paragraph in the full ink, at 15.5px on a worked surface and 17px on one that is read end to end.",
+      "Do keep the commission disclosure next to every affiliate link and code.",
       "Do give every entrance a reduced-motion fallback that keeps the content visible."
     ],
     "donts": [
-      "Don't use monospace, eyebrow labels, tracked micro capitals, index numbers, hairline rules outside tables, gradients, glows or resting shadows.",
+      "Don't use mono for prose, eyebrow labels, tracked micro capitals, index numbers, gradients, glows or resting shadows.",
       "Don't round a corner.",
-      "Don't use the meaning colours for decoration.",
+      "Don't use the meaning colours for decoration, and don't let the accent become a field.",
       "Don't let a heading run to three lines.",
-      "Don't let the Buy from block or shop buttons outweigh the evidence on a compound page."
+      "Don't add decorative pictures; the brand marks carry the atmosphere.",
+      "Don't word any support surface as a recommendation of a compound or product."
     ]
   }
 }

@@ -13,6 +13,10 @@ colors:
   amber-ink: "#17120a"
   plate: "#f3f3ef"
   plate-ink: "#17181d"
+  plate-raised: "#e7e7e1"
+  plate-soft-ink: "#4a4d52"
+  plate-amber: "#8a5a06"
+  plate-amber-soft: "#e8c893"
   laurel: "#6fcf97"
   verdigris: "#67b9c4"
   signal: "#e0ac5e"
@@ -25,6 +29,15 @@ colors:
   light-soft-ink: "#585d66"
   light-amber: "#9c5c00"
   light-amber-ink: "#fffdf8"
+  light-amber-hover: "#7e4a00"
+  light-laurel: "#1f6b43"
+  light-verdigris: "#1b5c66"
+  light-signal: "#7a4e07"
+  light-alarm: "#9c2d2d"
+  print-paper: "#ffffff"
+  print-ink: "#000000"
+  print-soft-ink: "#333333"
+  print-rule: "#999999"
 typography:
   display:
     fontFamily: "IBM Plex Sans, system-ui, sans-serif"
@@ -85,7 +98,8 @@ spacing:
   band-gap: "4px"
   margin: "clamp(1.25rem, 3.3vw, 3rem)"
   gutter: "clamp(1rem, 2vw, 2rem)"
-  section: "clamp(4rem, 7vw, 7rem)"
+  section: "clamp(3rem, 5vw, 5rem)"
+  axis: "calc(42vw - clamp(1.25rem, 3.3vw, 3rem))"
 components:
   button-primary:
     backgroundColor: "{colors.amber}"
@@ -104,8 +118,8 @@ components:
     rounded: "{rounded.none}"
     padding: "11px 20px"
   tab-selected:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.ground}"
+    backgroundColor: "{colors.amber}"
+    textColor: "{colors.amber-ink}"
     rounded: "{rounded.none}"
   field:
     backgroundColor: "{colors.surface}"
@@ -153,7 +167,7 @@ One token set across the site, two settings, because a page read end to end and 
 - **Worked surfaces** (entry, codex, archive, compare, stacks, stack) keep the panel density: body at 15.5px, tight padding, hairline rows.
 - **Read surfaces** (about, credits, support) take body at 17px, leading 1.6 and a 68ch measure. They opt in by `body[data-page]` at the end of `css/style.css`.
 
-The entry page is the densest surface and the only one with components of its own, in `css/entry-instrument.css`: the key strip of readings that closes its head, the paired rail that sets the structure plate beside the facts, its section labels in mono, and the dosing blocks whose first source carries the accent edge. Nothing in that file is a visual world; it tightens the shared ramp rather than redefining it.
+The entry page is the densest surface and the only one with components of its own, in `css/entry-instrument.css`: the key strip of readings that closes its head, the paired rail that sets the structure plate beside the facts, its section labels in the text face, and the dosing blocks whose first source carries the accent edge. Nothing in that file is a visual world; it tightens the shared ramp rather than redefining it.
 
 ### Named Rules
 **The Readings Rule.** The entry key strip prints only values that read as a figure at a glance; the cutoff is 32 characters. Testosterone's half-life names four esters, so it has no half-life cell and the figure stays in the pharmacokinetics table. A strip is suppressed below three readings. No cell is ever truncated and no cell is ever empty.
@@ -171,7 +185,7 @@ One accent on one dark ground, with four meaning colours kept for evidence, stat
 
 ### Secondary
 - **Rule** (`rule`): the hairline that divides every surface from the next. It does the work tone steps used to do, and it is always 1px.
-- **Plate** (`plate`): the one light material, the ground a structure drawing is multiplied onto. It stays light in both themes, because the PubChem line art is black on transparent and vanishes on a dark field.
+- **Plate** (`plate`): the one light material, the ground a structure drawing is multiplied onto. It stays light in both themes, because the PubChem line art is black on transparent and vanishes on a dark field. Because it is its own material it carries its own four tones rather than the page's: a raised step (`plate-raised`), its ink and soft ink (`plate-ink`, `plate-soft-ink`), and a deepened accent with a soft band tint for the scale on the compare plate (`plate-amber`, `plate-amber-soft`).
 
 ### Tertiary
 - **Laurel** (`laurel`): human RCT, established, approved.
@@ -179,10 +193,13 @@ One accent on one dark ground, with four meaning colours kept for evidence, stat
 - **Signal** (`signal`): animal, in vitro, anecdotal, contested; investigational, supplement; editor's notes and warning signs.
 - **Alarm** (`alarm`): research only, never approved, high risk, and profile rows where higher is worse. Banned is the one solid stamp.
 
+All four deepen in the light theme (`light-laurel`, `light-verdigris`, `light-signal`, `light-alarm`): the dark-ground values are tuned to sit on #101114 and do not reach 4.5:1 on a light one.
+
 ### Neutral
 - **Ground**, **Surface**, **Surface Raised** (`ground`, `surface`, `surface-raised`): the page and its two panel tones. Panels sit on the ground behind a rule; they no longer alternate.
 - **Ink** (`ink`): all running text.
 - **Soft Ink** (`soft-ink`): secondary notes only. Checked at 6.2:1 on the panel tone and 6.5:1 on the ground.
+- **Paper** (`print-paper`, `print-ink`, `print-soft-ink`, `print-rule`): the print stylesheet's own four. Print turns the accent black and the ground white, so every themed token is redeclared for paper rather than inherited; a token left out of that block resolves to its screen value on paper, which is how the accent's hover once printed amber under white ink.
 
 ### Named Rules
 **The Full Ink Rule.** Running text is set in the full ink. The soft ink is for notes, captions and secondary labels, never for paragraphs a visitor came to read.

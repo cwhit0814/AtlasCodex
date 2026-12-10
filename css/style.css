@@ -1,9 +1,11 @@
-/* Atlas Codex: "The printed annual", set in the house faces.
-   A two-colour print job on screen: ink ground, parchment ink, antique gold for the one action.
-   Everything hangs from one vertical line at 42% of the viewport: headings start on it, text hangs
-   from it, and the zone to its left carries side notes, figures and filters. Surfaces are separated
-   by steps of tone, never by lines; whole sections change field colour like a printed spread.
-   Colours come from the brand mark (ink #17181d, parchment #eee8d2, gold #b8874f). */
+/* Atlas Codex: "The instrument", set in IBM Plex Sans over IBM Plex Mono.
+   A panel of readings: one dark ground, one amber accent held back for the single action, and four
+   meaning colours that carry evidence and risk and nothing else. Everything hangs from one vertical
+   line at 42% of the viewport: headings start on it, text hangs from it, and the zone to its left
+   carries labels, notes, figures, filters and the structure plate. Surfaces are divided by a 1px
+   rule, never by a step of tone and never by a shadow, and corners are square everywhere.
+   This file is the implementation of DESIGN.md: the palette, the type ramp and the named rules live
+   there, along with the world this replaced, "The printed annual". */
 
 :root, :root[data-theme="dark"] {
   --bg: #101114;
