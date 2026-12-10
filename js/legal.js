@@ -15,7 +15,7 @@
  * Same sourcing rules as the rest of the codex. Law changes, so legalChecked records when the rows were last checked.
  */
 (function (A) {
-  A.legalChecked = "2026-10-21";
+  A.legalChecked = "2026-12-09";
   A.legal = {
     "1-3-dmaa": [
       {
@@ -42,7 +42,7 @@
         "status": "Banned (Schedule 10)",
         "text": "Listed in Schedule 10 of the Poisons Standard, which bans its sale, supply and use.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -90,7 +90,7 @@
         "status": "Banned (Schedule 10)",
         "text": "Listed in Schedule 10 of the Poisons Standard, which bans its sale, supply and use.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -190,7 +190,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -366,7 +366,7 @@
         "status": "Schedule 4, except low-copper or 5% or less preparations",
         "text": "Copper compounds for human use are Schedule 4, except internal-use products with 5 mg or less of copper per daily dose and other preparations with 5% or less copper compounds. The entry names copper compounds in general, not copper peptides.",
         "refs": [
-          1400
+          3600
         ]
       }
     ],
@@ -463,7 +463,7 @@
         "status": "Schedule 3 inhaler; otherwise Schedule 4",
         "text": "Salbutamol in standard-dose inhalers is pharmacist-only (Schedule 3); other forms are prescription only (Schedule 4).",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -580,7 +580,7 @@
         "status": "Controlled drug (Schedule 8)",
         "text": "Listed in Schedule 8 of the Poisons Standard: prescription only, with strict controls on storage, prescribing and supply.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -667,7 +667,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -744,7 +744,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -840,7 +840,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -909,7 +909,7 @@
         "status": "Schedule 4 (prescription only), under the entry for selective androgen receptor modulators",
         "text": "Not named in the Poisons Standard, but covered by its Schedule 4 entry for selective androgen receptor modulators, which is also listed in Appendix D, clause 5, so possession without authority is illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -976,7 +976,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed by name in Schedule 4 of the Poisons Standard, which also covers racetams as a group.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -1016,7 +1016,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -1152,7 +1152,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -1367,7 +1367,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -1541,7 +1541,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -1598,7 +1598,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -1658,7 +1658,7 @@
         "status": "Schedule 4 above 600 mg a day; lower-dose products not scheduled",
         "text": "Caffeine for internal therapeutic use is Schedule 4 unless the product is labelled with a maximum daily dose of 600 mg or less (and, if undivided, is under 5% caffeine); products inside those limits are not scheduled.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -1782,7 +1782,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -1859,7 +1859,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -1908,7 +1908,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -1994,7 +1994,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -2181,7 +2181,7 @@
         "status": "Schedule 3 for quitting smoking; otherwise Schedule 4",
         "text": "Oral preparations of 9 mg a day or less to help adults quit smoking are pharmacist-only (Schedule 3); other forms are prescription only.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -2229,7 +2229,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -2297,7 +2297,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -2384,7 +2384,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -2466,7 +2466,7 @@
         "status": "Banned for human use (Schedule 10)",
         "text": "Schedule 10 of the Poisons Standard bans 2,4-dinitrophenol for human use.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -2554,7 +2554,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -2660,7 +2660,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -2835,7 +2835,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -2986,7 +2986,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -3063,7 +3063,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -3158,7 +3158,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -3294,7 +3294,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -3492,7 +3492,7 @@
         "status": "Schedule 4, except low-copper or 5% or less preparations",
         "text": "Copper compounds for human use are Schedule 4, except internal-use products with 5 mg or less of copper per daily dose and other preparations with 5% or less copper compounds. The entry names copper compounds in general, not copper peptides.",
         "refs": [
-          1400
+          3600
         ]
       }
     ],
@@ -3523,7 +3523,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -3601,7 +3601,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -3649,7 +3649,7 @@
         "status": "Prescription only for injection (Schedule 4)",
         "text": "Schedule 4 of the Poisons Standard covers glutathione for parenteral use only.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -3729,7 +3729,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -3835,7 +3835,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -3893,7 +3893,7 @@
         "status": "Banned (Schedule 10)",
         "text": "Listed in Schedule 10 of the Poisons Standard, which bans its sale, supply and use.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -3971,7 +3971,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -4059,7 +4059,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -4145,7 +4145,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -4252,7 +4252,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -4331,7 +4331,7 @@
         "status": "Schedule 4 (prescription only), under the entry for insulin-like growth factors",
         "text": "Not named in the Poisons Standard, but covered by its Schedule 4 entry for insulin-like growth factors, which is also listed in Appendix D, clause 5, so possession without authority is illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -4389,7 +4389,7 @@
         "status": "Schedule 4 (prescription only), under the entry for insulin-like growth factors",
         "text": "Not named in the Poisons Standard, but covered by its Schedule 4 entry for insulin-like growth factors, which is also listed in Appendix D, clause 5, so possession without authority is illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -4457,7 +4457,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -4595,7 +4595,7 @@
         "status": "Schedule 2 for skin use; otherwise Schedule 4",
         "text": "Skin preparations are pharmacy medicines (Schedule 2), 1% scalp and tinea pedis products are unscheduled, and other forms are prescription only.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -4822,7 +4822,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -4909,7 +4909,7 @@
         "status": "Schedule 4 (prescription only), under the entry for selective androgen receptor modulators",
         "text": "Not named in the Poisons Standard, but covered by its Schedule 4 entry for selective androgen receptor modulators, which is also listed in Appendix D, clause 5, so possession without authority is illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -4997,7 +4997,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -5085,7 +5085,7 @@
         "status": "Controlled drug (Schedule 8)",
         "text": "Listed in Schedule 8 of the Poisons Standard: prescription only, with strict controls on storage, prescribing and supply.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -5195,7 +5195,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -5312,7 +5312,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -5361,7 +5361,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -5438,7 +5438,7 @@
         "status": "Schedule 4; Schedule 3 for limited packs",
         "text": "Prescription only, except small packs of 2 mg modified-release tablets for adults 55+ with insomnia and 5 mg jet-lag packs, which are pharmacist-only (Schedule 3).",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -5545,7 +5545,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -5621,7 +5621,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -5688,7 +5688,7 @@
         "status": "Schedule 4 for injection; other human forms not listed",
         "text": "Methylene blue in preparations for injection is Schedule 4. The other entries for methylene blue (Schedules 5 and 7) apply to veterinary use.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -5759,7 +5759,7 @@
         "status": "Controlled drug (Schedule 8)",
         "text": "Listed in Schedule 8 of the Poisons Standard: prescription only, with strict controls on storage, prescribing and supply.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -5828,7 +5828,7 @@
         "status": "Schedule 4 (prescription only), under the entry for insulin-like growth factors",
         "text": "Not named in the Poisons Standard, but covered by its Schedule 4 entry for insulin-like growth factors, which is also listed in Appendix D, clause 5, so possession without authority is illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -5914,7 +5914,7 @@
         "status": "Schedule 2 (5% or less, topical); otherwise Schedule 4",
         "text": "Skin preparations with 5% or less are pharmacy medicines (Schedule 2); all other forms, including tablets, are prescription only.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -5999,7 +5999,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -6058,7 +6058,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -6107,7 +6107,7 @@
         "status": "Schedule 4 (prescription only), under the entry for growth hormone secretagogues",
         "text": "Not named in the Poisons Standard, but covered by its Schedule 4 entry for growth hormone secretagogues, which is also listed in Appendix D, clause 5, so possession without authority is illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -6146,7 +6146,7 @@
         "status": "Schedule 4 (prescription only), under the entry for growth hormone releasing hormones",
         "text": "Not named in the Poisons Standard, but covered by its Schedule 4 entry for growth hormone releasing hormones, which is also listed in Appendix D, clause 5, so possession without authority is illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -6223,7 +6223,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -6369,7 +6369,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -6436,7 +6436,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -6513,7 +6513,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -6610,7 +6610,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed by name in Schedule 4 of the Poisons Standard, which also covers racetams as a group.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -6736,7 +6736,7 @@
         "status": "Schedule 4, except registered quit-smoking products and pharmacist-only vaping goods",
         "text": "Nicotine in preparations for human use is Schedule 4. Exceptions are gum, lozenges, patches and similar registered quit aids, and therapeutic vaping goods for smoking cessation supplied by a pharmacist (Schedule 3). Nicotine outside these entries is a Schedule 7 dangerous poison, apart from tobacco for smoking.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -6863,7 +6863,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed by name in Schedule 4 of the Poisons Standard, which also covers racetams as a group.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -6941,7 +6941,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -7049,7 +7049,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -7117,7 +7117,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed by name in Schedule 4 of the Poisons Standard, which also covers racetams as a group.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -7174,7 +7174,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -7262,7 +7262,7 @@
         "status": "Prohibited substance (Schedule 9)",
         "text": "Listed in Schedule 9 of the Poisons Standard, which limits it to approved research and teaching.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -7310,7 +7310,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed by name in Schedule 4 of the Poisons Standard, which also covers racetams as a group.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -7417,7 +7417,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed by name in Schedule 4 of the Poisons Standard, which also covers racetams as a group.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -7493,7 +7493,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -7612,7 +7612,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -7670,7 +7670,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed by name in Schedule 4 of the Poisons Standard, which also covers racetams as a group.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -7719,7 +7719,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -7828,7 +7828,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -7933,7 +7933,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -8044,7 +8044,7 @@
         "status": "Schedule 4 (prescription only), under the entry for selective androgen receptor modulators",
         "text": "Not named in the Poisons Standard, but covered by its Schedule 4 entry for selective androgen receptor modulators, which is also listed in Appendix D, clause 5, so possession without authority is illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -8131,7 +8131,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -8299,7 +8299,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -8466,7 +8466,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -8573,7 +8573,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -8659,7 +8659,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -8756,7 +8756,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -8856,7 +8856,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -8984,7 +8984,7 @@
         "status": "Schedule 4 (prescription only), under the entry for anabolic steroidal agents",
         "text": "Not named in the Poisons Standard, but covered by its Schedule 4 entry for anabolic steroidal agents, which is also listed in Appendix D, clause 5, so possession without authority is illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -9091,7 +9091,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -9168,7 +9168,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -9306,7 +9306,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -9402,7 +9402,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -9488,7 +9488,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -9556,7 +9556,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -9624,7 +9624,7 @@
         "status": "Schedule 4 (prescription only), under the entry for growth hormone releasing hormones",
         "text": "Not named in the Poisons Standard, but covered by its Schedule 4 entry for growth hormone releasing hormones, which is also listed in Appendix D, clause 5, so possession without authority is illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -9742,7 +9742,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -9910,7 +9910,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -10083,7 +10083,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -10169,7 +10169,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -10237,7 +10237,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -10276,7 +10276,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -10402,7 +10402,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -10469,7 +10469,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -10509,7 +10509,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -10607,7 +10607,7 @@
         "status": "Schedule 4; illegal to possess without a prescription",
         "text": "Listed in Schedule 4 of the Poisons Standard and in Appendix D, clause 5, which makes possession without authority illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -10675,7 +10675,7 @@
         "status": "Schedule 4 (prescription only), under the entry for selective androgen receptor modulators",
         "text": "Not named in the Poisons Standard, but covered by its Schedule 4 entry for selective androgen receptor modulators, which is also listed in Appendix D, clause 5, so possession without authority is illegal.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
@@ -10733,7 +10733,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          1400
+          3600
         ]
       },
       {
