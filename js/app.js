@@ -139,6 +139,30 @@
       </div>`;
   }
 
+  /* The author's own ask, set against the affiliate surfaces rather than with them: a reading, not an
+   * advertisement. It keeps the plain panel and a quiet action, because the amber is already spent on
+   * the one action a page has, and a second gold button in the same column would make the coaching
+   * read as a third shop prompt. With no destination set yet it prints the standing line instead of a
+   * dead button; see site.coaching in js/data.js. */
+  function coachingSheet() {
+    const c = A.site.coaching;
+    if (!c) return "";
+    const action = c.applyHref
+      ? `<a class="button quiet" href="${esc(c.applyHref)}">${esc(c.applyLabel)}</a>`
+      : `<p class="coach-pending">${esc(c.pending)} <a class="link go" href="${esc(c.href)}">Read what it is &rarr;</a></p>`;
+    return `<div class="sheet coach-sheet">
+        <dl class="coach-spec">
+          <dt>One to one</dt><dd>30 to 60 minutes, scheduled against the slots I have open.</dd>
+          <dt>Protocol and bloodwork review</dt><dd>Your numbers, read the way the codex reads a study.</dd>
+          <dt>A private community</dt><dd>Membership opens it.</dd>
+          <dt>Monthly</dt><dd>A membership, not a fee per call.</dd>
+        </dl>
+        <p>The codex is free and stays free. This is for people who want the same reading applied to their own case.</p>
+        ${action}
+        <p class="fine">${esc(c.note)}</p>
+      </div>`;
+  }
+
   const icons = {
     search: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
     sun: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',
@@ -232,6 +256,7 @@
           <a class="link" href="archive.html"${here("archive")}>Archive</a>
           <a class="link" href="stacks.html"${page === "stack" ? here("stack") : here("stacks")}>Stacks</a>
           <a class="link" href="codex.html?cat=guides">Guides</a>
+          <a class="link" href="coaching.html"${here("coaching")}>Coaching</a>
           <a class="link" href="credits.html"${here("credits")}>Credits</a>
           <button class="link nav-theme" id="theme-toggle-2" type="button">Switch theme</button>
         </nav>
@@ -259,7 +284,7 @@
         <div class="foot-cols">
           <div><h2>Browse</h2><ul class="plain"><li><a class="link" href="codex.html">Every entry</a></li><li><a class="link" href="archive.html">Archive</a></li><li><a class="link" href="stacks.html">Stacks</a></li><li><a class="link" href="codex.html?cat=guides">Guides</a></li><li><a class="link" href="compare.html">Compare structures</a></li></ul></div>
           <div><h2>The codex</h2><ul class="plain"><li><a class="link" href="about.html">About</a></li><li><a class="link" href="about.html#method">How entries are made</a></li><li><a class="link" href="about.html#grades">Evidence grades</a></li><li><a class="link" href="about.html#glossary">Glossary</a></li><li><a class="link" href="credits.html">Credits</a></li></ul></div>
-          <div><h2>Elsewhere</h2><ul class="plain"><li><a class="link" href="support.html">Support me</a></li><li><a class="link" href="about.html#contact">Request an entry</a></li><li><a class="link" href="about.html#contact">Report an error</a></li></ul></div>
+          <div><h2>Elsewhere</h2><ul class="plain"><li><a class="link" href="coaching.html">Work with me</a></li><li><a class="link" href="support.html">Support me</a></li><li><a class="link" href="about.html#contact">Request an entry</a></li><li><a class="link" href="about.html#contact">Report an error</a></li></ul></div>
         </div>
       </div>
       <p class="foot-disclaimer">${esc(S.disclaimer)}</p>
@@ -939,6 +964,7 @@
       const shown = new Set([...parts, ...inBlends]);
       const related = (e.related || []).map(bySlug).filter((r) => r && !shown.has(r));
       if (related.length) out.push(sec("related", "Related", "", `<div class="bands">${related.map((r, i) => band(r, i)).join("")}</div>`, false));
+      if (A.site.coaching) out.push(sec("coaching", "Coaching", "", coachingSheet(), false));
       if (mainSource()) out.push(sec("support", "Support", "", supportBand(true), false));
       // The record: dates, a citation to copy, a printable copy to take to a clinician, and the way to report an error.
       const here = /^https?:/.test(location.protocol) ? `${location.origin}${location.pathname}?slug=${encodeURIComponent(e.slug)}` : "";
@@ -1233,6 +1259,7 @@
       if (more.length || u0) out.push(sec(u0 ? `More for ${u0.name.toLowerCase()}` : "More stacks", "", `
         ${more.length ? `<div class="bands">${more.map((x, i) => stackBand(x, i)).join("")}</div>` : ""}
         <p class="more-links">${u0 ? `<a class="link go" href="stacks.html?use=${u0.id}">Every stack for ${esc(u0.name.toLowerCase())}</a><a class="link go" href="codex.html?use=${u0.id}">Every compound for ${esc(u0.name.toLowerCase())}</a>` : `<a class="link go" href="stacks.html">Every stack</a>`}</p>`));
+      if (A.site.coaching) out.push(sec("Coaching", "", coachingSheet()));
       if (mainSource()) out.push(sec("Support", "", supportBand(true)));
       out.push(sec("Record", "", `<p class="updated nums">Added ${fmtDate(s.added)}. Last updated ${fmtDate(s.updated)}.</p><p class="disclaimer" style="margin-top:1rem">A stack in the codex describes the record. It is not a recommendation to run it. Where a combination is one people actually run, the amounts they report are recorded under what people report running, graded by how much agreement is behind them and kept apart from anything a trial established.</p><p class="disclaimer" style="margin-top:1rem">${esc(A.site.disclaimer)}</p>`));
       host.innerHTML = out.join("");

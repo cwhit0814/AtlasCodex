@@ -79,6 +79,19 @@ window.ATLAS = {
       "cerebroprotein-hydrolysate": "Outside the US", "thymosin-alpha-1": "Outside the US and EU",
       "ghk-cu": "As a cosmetic", "ahk-cu": "As a cosmetic", "snap-8": "As a cosmetic", topilutamide: "As a cosmetic, Czechia"
     },
+    /* One-to-one coaching (owner's decision, 2026-12-09). The codex itself never collects anything:
+     * the site promises no account and no analytics, and it is static besides, so the application and
+     * the monthly membership live on an outside platform and every surface here only links out.
+     * applyHref is blank until that platform is live. While it is blank, the panels print `pending`
+     * instead of a button, because a dead action is worse than a stated date. Setting the href is the
+     * only change needed to turn it on. */
+    coaching: {
+      href: "coaching.html",
+      applyHref: "",
+      applyLabel: "Apply for a slot",
+      pending: "Applications are not open yet.",
+      note: "One to one, not medical care. I am not a clinician: talk to one before you change anything."
+    },
     // Corrections and requests go to the public issue tracker.
     contact: {
       label: "the codex's public issue tracker on GitHub",
@@ -98,7 +111,7 @@ window.ATLAS = {
       { label: "CREDITS", href: "credits.html" }
     ],
     cards: [
-      { icon: "chat", tone: "gold", title: "Join the Community", text: "Talk through research, ask questions, and flag entries that need updating.", href: "about.html#contact" },
+      { icon: "chat", tone: "gold", title: "Work with me", text: "One-to-one calls, protocol and bloodwork review, and a private community alongside the codex.", href: "coaching.html" },
       { icon: "form", tone: "accent", title: "Request an Entry", text: "Tell us which compound to cover next and what you want to know about it.", href: "about.html#contact" },
       { icon: "book", tone: "plain", title: "Read the Guides", text: "How to judge evidence, read trial phases, and spot a weak claim.", href: "codex.html?cat=guides" }
     ]

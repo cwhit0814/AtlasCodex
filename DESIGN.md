@@ -244,6 +244,8 @@ The home page runs: the support notice, the statement beside the compass rose, t
 
 Below 56rem the axis collapses, tabs wrap into rows, bands stack status under name, and side zones move inline.
 
+The header is the one place the axis gives first. Its third column is the fixed width of Search plus Support, so with six nav items the axis leaves the nav too little to hold a row below about 1250px. From 78rem down the wordmark takes only the width it needs and the nav takes the slack; from 66rem down the header takes its Menu state, 10rem before the content's own breakpoint.
+
 ## Elevation & Depth
 
 Flat. There is no depth: a panel is told apart from the ground by a 1px rule, not by elevation, and the two panel tones are for grouping rather than for lift. Only the two things that truly float carry a shadow: the search dialog and the ask panel (`0 30px 80px rgba(0,0,0,.45)`). The ask button is flat.
@@ -288,6 +290,16 @@ Visitors are steered toward the affiliate source and the Support page on every p
 - **Side card** under the filters on Codex and Archive, and one labelled **Affiliate row** in the codex list, shown only when the list isn't split into fields, so it never sits inside a field.
 - **Search** results end with a shop row.
 - **Listed compounds** (the source's own popular list) get a direct "Shop {compound}" button. Banned compounds never get a compound-specific shop prompt.
+
+### Coaching
+The second ask, and deliberately not an amber one. Every affiliate surface is an amber-bordered panel with an amber
+button; the coaching panel is the plain `surface` panel behind a 1px rule with a quiet action, so a reader can tell
+"support the codex with a code" from "work with me" before reading either, and the one action a page has is not spent
+twice. It is set as a short list of readings rather than as copy: the term in full ink, what it means under it in soft
+ink, each pair divided by a rule and the list closed by one. It sits at the end of every compound entry and every
+stack, before the support sheet, and `coaching.html` carries the long form in the read density. Where the application
+destination is not set, the panel prints the standing line in place of the button: a dead action is worse than a
+stated absence.
 
 ### Entry spreads
 Each section is a spread: its title and a one-line note in the side zone (sticky on desktop), the content on the axis in panels of `surface`, each behind a rule. Tables carry the data, the activity list pairs with a sticky detail panel, and trials are sheets with an amber editor's note.

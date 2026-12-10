@@ -193,12 +193,19 @@ p + p { margin-top: 0.85em; }
 .top { display: grid; grid-template-columns: var(--axis) minmax(0, 1fr) auto; align-items: center; padding: 1.1rem var(--margin); position: relative; z-index: 20; }
 .wordmark { font-family: var(--font-display); font-weight: 600; font-size: 1.3rem; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
 .wordmark span { color: var(--accent); }
-.top-nav { display: flex; flex-wrap: wrap; gap: .4rem 1.75rem; }
+.top-nav { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; }
+/* The header is the one place the axis has to give. Its third column is the fixed width of Search
+   plus Support, so between the menu breakpoint and about 1250px the axis leaves the nav around 230px
+   for six items and the row wraps. Above that the nav starts on the axis like every other heading;
+   below it the wordmark takes only the width it needs and the nav takes the slack. */
+@media (min-width: 66.0625rem) and (max-width: 78rem) {
+  .top { grid-template-columns: auto minmax(0, 1fr) auto; column-gap: var(--gutter); }
+}
 .top-nav a { text-decoration: none; padding: .35rem 0; }
 .top-nav a[aria-current="page"] { color: var(--accent); }
 .top-tools { display: flex; align-items: center; gap: .5rem; }
 .menu-btn { display: none; min-height: 3rem; padding: 0 .75rem; font-weight: 600; }
-@media (max-width: 56rem) {
+@media (max-width: 66rem) {
   .top { grid-template-columns: 1fr auto; padding: 1rem var(--margin); }
   .top-nav { display: none; grid-column: 1 / -1; flex-direction: column; gap: 0; padding: 1rem 0 .5rem; }
   .top-nav a { font-family: var(--font-display); font-weight: 600; font-size: var(--step-lead); line-height: 1.2; padding: .3rem 0; }
@@ -528,6 +535,22 @@ p + p { margin-top: 0.85em; }
 .support-sheet p { margin-top: .4rem; font-size: var(--step-small); }
 .support-sheet .gilt-actions { margin-top: 0; justify-content: flex-end; }
 @media (max-width: 40rem) { .support-sheet { grid-template-columns: minmax(0, 1fr); } .support-sheet .gilt-actions { justify-content: flex-start; } }
+
+/* ---------- coaching: the author's own ask, deliberately off the accent ---------- */
+/* The affiliate surfaces own the amber, so this one stays on the plain panel with a quiet action. A
+   reader can then tell "support the codex with a code" from "work with me" before reading either, and
+   the one action an entry has is not spent twice. The spec reads as a short list of readings: the term
+   in full ink, what it means under it, each pair behind a rule like every other row on the site. */
+.coach-sheet > * + * { margin-top: 1rem; }
+.coach-sheet .fine { color: var(--muted); font-size: var(--step-small); max-width: 62ch; }
+.coach-pending { color: var(--muted); }
+.coach-spec dt { font-weight: 600; font-size: var(--step-body); }
+.coach-spec dd { margin: .15rem 0 0; color: var(--muted); max-width: 62ch; font-size: var(--step-small); }
+.coach-spec dd + dt { margin-top: .85rem; padding-top: .85rem; border-top: 1px solid var(--rule); }
+.coach-spec { padding-bottom: .85rem; border-bottom: 1px solid var(--rule); }
+.coach-spec.big dt { font-size: var(--step-lead); }
+.coach-spec.big dd { margin-top: .35rem; color: var(--ink); font-size: var(--step-body); }
+.coach-spec.big dd + dt { margin-top: 1.25rem; padding-top: 1.25rem; }
 
 /* side-zone support card (codex, archive) */
 .side-support { margin-top: 1.5rem; padding: 1.1rem; background: color-mix(in srgb, var(--accent) 7%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent) 38%, var(--bg)); color: var(--ink); display: flex; flex-direction: column; gap: .75rem; align-items: flex-start; }
@@ -1103,7 +1126,7 @@ button.cmp-sw:focus-visible { outline-color: var(--ink-a); outline-offset: 2px; 
      screen amber would print the accent's white ink on amber. Add any new accent token to this line. */
   :root, :root[data-theme] { --bg: #fff; --surface: #fff; --surface-2: #fff; --ink: #000; --muted: #333; --accent: #000; --accent-hover: #000; --accent-ink: #fff; --gilt: #000; --gilt-ink: #fff; --rule: #999; --table-line: #999; }
   body { background: #fff; color: #000; font-size: 11pt; }
-  #site-header, .skip, .ask-fab, .ask-panel, .sbar, .overlay, .buy, .buy-mini, .toc, #support, .support-sheet, .gilt-band, #support-band, .rate-bar, .record-actions, .plate-link, .ornament { display: none !important; }
+  #site-header, .skip, .ask-fab, .ask-panel, .sbar, .overlay, .buy, .buy-mini, .toc, #support, .support-sheet, .coach-sheet:not(#coaching-apply), .gilt-band, #support-band, .rate-bar, .record-actions, .plate-link, .ornament { display: none !important; }
   .foot { background: #fff; color: #000; padding: 1rem 0 0; }
   .foot-name, .foot-row, .foot-legal, .foot-credits { display: none; }
   .js [data-reveal], .js [data-rise], .js .lines [data-line] { opacity: 1 !important; transform: none !important; animation: none !important; }
@@ -1146,13 +1169,15 @@ button.cmp-sw:focus-visible { outline-color: var(--ink-a); outline-offset: 2px; 
 /* ---------- density by mode: the pages that are read, not worked ---------- */
 /* One token set across the site, two settings. The surfaces a visitor reads end to end take a
    larger body and more leading; the surfaces they work in keep the panel density. */
-body[data-page="about"],
-body[data-page="credits"],
-body[data-page="support"] {
+body[data-page="about"] main,
+body[data-page="credits"] main,
+body[data-page="coaching"] main,
+body[data-page="support"] main {
   --step-body: 1.0625rem;
   --step-small: 0.875rem;
   line-height: 1.6;
 }
-body[data-page="about"] p,
-body[data-page="credits"] p,
-body[data-page="support"] p { max-width: 68ch; }
+body[data-page="about"] main p,
+body[data-page="credits"] main p,
+body[data-page="coaching"] main p,
+body[data-page="support"] main p { max-width: 68ch; }

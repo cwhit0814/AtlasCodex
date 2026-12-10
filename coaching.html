@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coaching · Atlas Codex</title>
+  <meta name="description" content="One-to-one coaching, protocol and bloodwork review, and a private community alongside Atlas Codex.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/load.js"></script>
+</head>
+<body data-page="coaching">
+  <header id="site-header"></header>
+  <main style="padding-bottom:var(--section)">
+    <header class="wrap spread page-title">
+      <div class="side"><p data-rise style="--i:0">One to one, 30 to 60 minutes, booked against the slots I have open. Protocol and bloodwork review, and a private community alongside it.</p></div>
+      <div class="main"><h1 class="lines"><span class="line"><span data-line style="--i:0">When the record</span></span><span class="line"><span data-line style="--i:1">runs out</span></span></h1></div>
+    </header>
+
+    <section class="wrap spread about-sec">
+      <div class="side"><h2 data-reveal>What the codex can't do</h2></div>
+      <div class="main" data-reveal style="--i:1">
+        <p class="lead">Everything I know about a compound is on its page: graded, cited, with the gaps named. What the codex can&rsquo;t do is look at your bloodwork, your training and what you&rsquo;re already running, and tell you what that means for <em>you</em>.</p>
+        <p>A reference has to answer the same way for everyone. That is what makes it trustworthy, and it is also its limit. The dosing panels hold only what a label or a trial established. The monitoring sections name the markers worth watching and deliberately leave out target ranges, because reading a result is a clinical decision. Every entry says plainly where the record stops.</p>
+        <p>Working together is where the rest of it happens: your numbers, your history and your actual goals, read with the same standard the codex is held to.</p>
+      </div>
+    </section>
+
+    <section class="wrap spread about-sec" id="what">
+      <div class="side"><h2 data-reveal>What it is</h2></div>
+      <div class="main" data-reveal style="--i:1">
+        <dl class="coach-spec big">
+          <dt>One to one</dt>
+          <dd>Calls of 30 to 60 minutes, scheduled ahead against the slots I have open. Not a group program, and not a chat queue.</dd>
+          <dt>Protocol and bloodwork review</dt>
+          <dd>We go through what you are running and what your labs are doing, against what the published record actually supports.</dd>
+          <dt>A private community</dt>
+          <dd>Membership opens a smaller room than a public forum: fewer people, and questions that get answered.</dd>
+          <dt>Monthly</dt>
+          <dd>A membership rather than a fee per call. The codex stays free, with no account and no analytics, and always will.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="wrap spread about-sec" id="why">
+      <div class="side"><h2 data-reveal>Why I do it</h2></div>
+      <div class="main" data-reveal style="--i:1">
+        <p class="lead"><strong>I want to build the next generation of biohackers:</strong> people who can read a trial, spot a weak claim and make their own call.</p>
+        <p>Health, fitness, cognition, longevity &mdash; I want to enhance the human experience in any way I can, and the thing that actually moves it forward is people who understand what they are doing rather than people following a protocol they found somewhere. The codex is the free half of that work. This is the half where I get to answer the follow-up question.</p>
+      </div>
+    </section>
+
+    <section class="wrap spread about-sec" id="limits">
+      <div class="side"><h2 data-reveal>What I am not</h2><p class="note" data-reveal style="--i:1">Worth being exact about, because the rest of the site is.</p></div>
+      <div class="main" data-reveal style="--i:1">
+        <p>I am not a clinician, and a call with me is not medical care, diagnosis or a prescription. I do not interpret your labs as a doctor would, and nothing we discuss replaces a licensed clinician who can examine you and take responsibility for your care. Talk to one before you change anything.</p>
+        <p>What I bring is the reading: knowing what the evidence behind a compound is and is not, where the record is thin, which markers are worth watching, and which questions to take to your own doctor. That is a different job from medicine, and it is the one I am actually qualified to do.</p>
+        <p class="disclaimer" id="coaching-disclaimer"></p>
+      </div>
+    </section>
+
+    <section class="wrap spread about-sec" id="apply">
+      <div class="side"><h2 data-reveal>Applying</h2></div>
+      <div class="main" data-reveal style="--i:1">
+        <div class="sheet coach-sheet" id="coaching-apply"></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script>
+    /* The page is static; only the two lines that depend on site.coaching are filled in, so the
+       application destination lives in one place (js/data.js) rather than in this markup. */
+    document.addEventListener("DOMContentLoaded", function () {
+      var S = (window.ATLAS || {}).site || {}, c = S.coaching || {}, host = document.getElementById("coaching-apply");
+      var d = document.getElementById("coaching-disclaimer");
+      if (d) d.textContent = S.disclaimer || "";
+      if (!host) return;
+      host.innerHTML = c.applyHref
+        ? '<p>Tell me what you are running, what you are trying to get out of it, and what your last bloodwork looked like. '
+          + 'If I have a slot that fits, I will come back to you.</p>'
+          + '<a class="button" href="' + c.applyHref + '">' + (c.applyLabel || "Apply") + '</a>'
+        : '<p>The application form and the membership are not live yet. When they are, this is where they will be, '
+          + 'and the form will ask what you are running, what you are trying to get out of it, and what your last '
+          + 'bloodwork looked like.</p>'
+          + '<p class="coach-pending">' + (c.pending || "Applications are not open yet.") + '</p>';
+    });
+  </script>
+</body>
+</html>
