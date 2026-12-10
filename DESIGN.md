@@ -244,7 +244,7 @@ The home page runs: the support notice, the statement beside the compass rose, t
 
 Below 56rem the axis collapses, tabs wrap into rows, bands stack status under name, and side zones move inline.
 
-The header is the one place the axis gives first. Its third column is the fixed width of Search plus Support, so with six nav items the axis leaves the nav too little to hold a row below about 1250px. From 78rem down the wordmark takes only the width it needs and the nav takes the slack; from 66rem down the header takes its Menu state, 10rem before the content's own breakpoint.
+The header is the one place the axis gives first, and it gives in stages, so the nav stays on the bar as far down as it actually fits rather than disappearing at a round number. Its third column is the fixed width of Search plus Support, which starves the nav long before the content needs to reflow. Four states, each measured rather than chosen: at 83rem and up the nav starts on the axis like every other heading; under that the wordmark drops the axis and takes only the width it needs; under 70rem the two tools also shorten to the forms the phone layout already uses, Search to its glyph and Support me to Support, which buys the nav about 85px; and only under 58rem does the Menu button take over. The axis state begins at 83rem rather than lower because at 1280px it leaves the nav 429px for 427px of items, which wraps.
 
 ## Elevation & Depth
 

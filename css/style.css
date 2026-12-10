@@ -194,18 +194,27 @@ p + p { margin-top: 0.85em; }
 .wordmark { font-family: var(--font-display); font-weight: 600; font-size: 1.3rem; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
 .wordmark span { color: var(--accent); }
 .top-nav { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; }
-/* The header is the one place the axis has to give. Its third column is the fixed width of Search
-   plus Support, so between the menu breakpoint and about 1250px the axis leaves the nav around 230px
-   for six items and the row wraps. Above that the nav starts on the axis like every other heading;
-   below it the wordmark takes only the width it needs and the nav takes the slack. */
-@media (min-width: 66.0625rem) and (max-width: 78rem) {
+/* The header is the one place the axis has to give, and it gives in stages so the nav stays on the
+   bar as far down as it actually fits rather than disappearing at a round number. Its third column is
+   the fixed width of Search plus Support, so the axis starves the nav long before the content needs
+   to reflow. From the top: the nav starts on the axis like every other heading; then the wordmark
+   drops the axis and takes only the width it needs; then the two tools shorten to the forms the
+   narrow phone layout already uses, which buys the nav about 85px; and only under that does the
+   Menu button take over. */
+@media (min-width: 58.0625rem) and (max-width: 83rem) {
   .top { grid-template-columns: auto minmax(0, 1fr) auto; column-gap: var(--gutter); }
+}
+@media (min-width: 58.0625rem) and (max-width: 70rem) {
+  .top-tools .button span.wide { display: none; }
+  .top-tools #search-open { width: 3rem; padding: 0; }
+  .top-tools .button .me { display: none; }
+  .top-tools .button { padding: 0 1rem; }
 }
 .top-nav a { text-decoration: none; padding: .35rem 0; }
 .top-nav a[aria-current="page"] { color: var(--accent); }
 .top-tools { display: flex; align-items: center; gap: .5rem; }
 .menu-btn { display: none; min-height: 3rem; padding: 0 .75rem; font-weight: 600; }
-@media (max-width: 66rem) {
+@media (max-width: 58rem) {
   .top { grid-template-columns: 1fr auto; padding: 1rem var(--margin); }
   .top-nav { display: none; grid-column: 1 / -1; flex-direction: column; gap: 0; padding: 1rem 0 .5rem; }
   .top-nav a { font-family: var(--font-display); font-weight: 600; font-size: var(--step-lead); line-height: 1.2; padding: .3rem 0; }
