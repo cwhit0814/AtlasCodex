@@ -7,6 +7,11 @@
  *   "https://halfnattys.is/product/dihexa-capsules/"
  *   "https://halfnattys.is/product/dihexa-capsules/?ref=ATLAS"
  *
+ * Always paste the URL the source uses NOW, never one that redirects. A renamed product answers its
+ * old URL with a 301 whose Location header has no query string, so the code is dropped on the way
+ * through and the sale earns nothing, while the page still loads and still shows the right product.
+ * `node tools/links.js` fetches every link here and fails a redirect as loudly as a 404.
+ *
  * A compound with no entry here shows "No current stock".
  * Throne (madebythrone.com) has no referral code, so its links go out unchanged and earn nothing.
  * Optional per item: `label` to override the button text (e.g. "Half Nattys · 30 mL").
@@ -17,13 +22,13 @@ window.ATLAS.buy = {
   ],
   // The source sells these under code names and gives only the drug class; labels keep its names.
   "semaglutide": [
-    { source: "halfnattys", href: "https://halfnattys.is/product/glp-1s-peptide/", label: "Half Nattys · GLP-1S vial, 10 mg" }
+    { source: "halfnattys", href: "https://halfnattys.is/product/hn-sm-peptide/", label: "Half Nattys · HN-SM vial" }
   ],
   "tirzepatide": [
-    { source: "halfnattys", href: "https://halfnattys.is/product/glp-tz-peptide/", label: "Half Nattys · GLP-TZ vial, 10 mg" }
+    { source: "halfnattys", href: "https://halfnattys.is/product/hn-tz-peptide/", label: "Half Nattys · HN-TZ vial" }
   ],
   "retatrutide": [
-    { source: "halfnattys", href: "https://halfnattys.is/product/glp-rt-peptide/", label: "Half Nattys · GLP-RT vial, 20 mg" }
+    { source: "halfnattys", href: "https://halfnattys.is/product/hn-rt-peptide/", label: "Half Nattys · HN-RT vial" }
   ],
   "pp405": [
     { source: "halfnattys", href: "https://halfnattys.is/product/pp405-topical/", label: "Half Nattys · Topical" }
@@ -37,9 +42,6 @@ window.ATLAS.buy = {
   "selank": [
     { source: "halfnattys", href: "https://halfnattys.is/product/selank-10mg-peptide/", label: "Half Nattys · Vial, 10 mg" },
     { source: "halfnattys", href: "https://halfnattys.is/product/selank-spray/", label: "Half Nattys · Spray" }
-  ],
-  "ipamorelin": [
-    { source: "halfnattys", href: "https://halfnattys.is/product/ipamorelin-10mg-peptide/", label: "Half Nattys · Vial, 10 mg" }
   ],
   "kpv": [
     { source: "halfnattys", href: "https://halfnattys.is/product/kpv-peptide/", label: "Half Nattys · Vial" },
@@ -72,7 +74,8 @@ window.ATLAS.buy = {
     { source: "halfnattys", href: "https://halfnattys.is/product/vip-10mg/", label: "Half Nattys · Vial, 10 mg" }
   ],
   "noopept": [
-    { source: "halfnattys", href: "https://halfnattys.is/product/noopept-20mg/", label: "Half Nattys · Spray, 20 mg" }
+    { source: "halfnattys", href: "https://halfnattys.is/product/noopept-20mg/", label: "Half Nattys · Spray, 20 mg" },
+    { source: "halfnattys", href: "https://halfnattys.is/product/noopept-10mg-60ct/", label: "Half Nattys · Capsules, 60 × 10 mg" }
   ],
   "orforglipron": [
     { source: "halfnattys", href: "https://halfnattys.is/product/orforglipron/", label: "Half Nattys · Capsules" }
@@ -110,18 +113,21 @@ window.ATLAS.buy = {
     { source: "halfnattys", href: "https://halfnattys.is/product/metformin-capsules/", label: "Half Nattys · Capsules" }
   ],
   "gw501516": [
-    { source: "halfnattys", href: "https://halfnattys.is/product/cardarine-capsules/", label: "Half Nattys · Capsules" }
+    { source: "halfnattys", href: "https://halfnattys.is/product/gw-5o1516/", label: "Half Nattys · Capsules" }
   ],
   "ghk-cu": [
     { source: "halfnattys", href: "https://halfnattys.is/product/ghk-cu-peptide/", label: "Half Nattys · Vial" },
     { source: "halfnattys", href: "https://halfnattys.is/product/ghk-cu-capsules/", label: "Half Nattys · Capsules" },
-    { source: "throne", href: "https://www.madebythrone.com/products/new-ghk-cu", label: "Throne · 1% serum, 30 mL" }
+    { source: "throne", href: "https://www.madebythrone.com/products/copper-peptide-skin-serum", label: "Throne · 1% serum, 30 mL" }
   ],
   "slu-pp-332": [
     { source: "halfnattys", href: "https://halfnattys.is/product/slu-pp-332-1mg-capsules/", label: "Half Nattys · Capsules, 1 mg" }
   ],
   "mk-677": [
-    { source: "halfnattys", href: "https://halfnattys.is/product/mk-677-capsules/", label: "Half Nattys · Capsules" }
+    { source: "halfnattys", href: "https://halfnattys.is/product/ibutam0ren/", label: "Half Nattys · Capsules" }
+  ],
+  "atx-304": [
+    { source: "halfnattys", href: "https://halfnattys.is/product/atx-304/", label: "Half Nattys · Capsules" }
   ],
   "tadalafil": [
     { source: "halfnattys", href: "https://halfnattys.is/product/tadalafil-capsules/", label: "Half Nattys · Capsules" }
@@ -130,7 +136,7 @@ window.ATLAS.buy = {
     { source: "halfnattys", href: "https://halfnattys.is/product/enclomiphene-capsules-12-5mg/", label: "Half Nattys · Capsules, 12.5 mg" }
   ],
   "cagrilintide": [
-    { source: "halfnattys", href: "https://halfnattys.is/product/cagrilintide-peptide/", label: "Half Nattys · Vial" }
+    { source: "halfnattys", href: "https://halfnattys.is/product/hn-cag-peptide/", label: "Half Nattys · HN-CAG vial" }
   ],
   "sermorelin": [
     { source: "halfnattys", href: "https://halfnattys.is/product/sermorelin-peptide/", label: "Half Nattys · Vial" }
@@ -180,7 +186,7 @@ window.ATLAS.buy = {
     { source: "halfnattys", href: "https://halfnattys.is/product/bpc-157-10mg/", label: "Half Nattys · Vial, 10 mg" },
     { source: "halfnattys", href: "https://halfnattys.is/product/bpc-157-spray/", label: "Half Nattys · Spray" },
     { source: "halfnattys", href: "https://halfnattys.is/product/bpc-157-capsules/", label: "Half Nattys · Capsules" },
-    { source: "throne", href: "https://www.madebythrone.com/products/throne-bpc", label: "Throne · Capsules, 500 mcg" }
+    { source: "throne", href: "https://www.madebythrone.com/products/bpc-30-capsules", label: "Throne · Capsules, 500 mcg" }
   ],
   "semax": [
     { source: "halfnattys", href: "https://halfnattys.is/product/semax-peptide/", label: "Half Nattys · Vial" },
@@ -197,7 +203,7 @@ window.ATLAS.buy = {
   ],
   "minoxidil": [
     { source: "halfnattys", href: "https://halfnattys.is/product/minoxidil-topical/", label: "Half Nattys · Topical" },
-    { source: "throne", href: "https://www.madebythrone.com/products/new-minoxidil-hair-serum", label: "Throne · 5% solution, 60 mL" }
+    { source: "throne", href: "https://www.madebythrone.com/products/minoxidil-5-topical-solution", label: "Throne · 5% solution, 60 mL" }
   ],
   "finasteride": [
     { source: "halfnattys", href: "https://halfnattys.is/product/finasteride-topical/", label: "Half Nattys · Topical" }
@@ -254,9 +260,6 @@ window.ATLAS.buy = {
   "ll-37": [
     { source: "halfnattys", href: "https://halfnattys.is/product/ll-37-peptide/", label: "Half Nattys · Vial" }
   ],
-  "9-me-bc": [
-    { source: "halfnattys", href: "https://halfnattys.is/product/9-me-bc-1mg/", label: "Half Nattys · Capsules, 1 mg" }
-  ],
   "telmisartan": [
     { source: "halfnattys", href: "https://halfnattys.is/product/telmisartan-capsules/", label: "Half Nattys · Capsules" }
   ],
@@ -271,46 +274,37 @@ window.ATLAS.buy = {
     { source: "halfnattys", href: "https://halfnattys.is/product/l-glutathione-amino/", label: "Half Nattys · Injectable" }
   ],
   "bac-water": [
-    { source: "halfnattys", href: "https://halfnattys.is/product/bac-water-30ml/", label: "Half Nattys · 30 mL" }
-  ],
-  "hcg": [
-    { source: "halfnattys", href: "https://halfnattys.is/product/hcg-peptide/", label: "Half Nattys · Vial" }
+    { source: "halfnattys", href: "https://halfnattys.is/product/bacteriostatic-water-30ml/", label: "Half Nattys · 30 mL" }
   ],
   "throne-ghk-soap": [
-    { source: "throne", href: "https://www.madebythrone.com/products/ghk-cu-soap-bar", label: "Throne · Cleansing bar, 6 oz" }
+    { source: "throne", href: "https://www.madebythrone.com/products/charcoal-cleansing-bar", label: "Throne · Cleansing bar, 6 oz" }
   ],
   "throne-thr001": [
-    { source: "throne", href: "https://www.madebythrone.com/products/thr-001", label: "Throne · Face wash" },
-    { source: "throne", href: "https://www.madebythrone.com/products/thr-complete-routine", label: "Throne · Complete Routine (THR001, THR002, THR004)" }
+    { source: "throne", href: "https://www.madebythrone.com/products/salicylic-acid-clarifying-face-wash", label: "Throne · Face wash" },
+    { source: "throne", href: "https://www.madebythrone.com/products/complete-skin-routine", label: "Throne · Complete Routine (THR001, THR002, THR004)" }
   ],
   "throne-thr002": [
-    { source: "throne", href: "https://www.madebythrone.com/products/thr-002", label: "Throne · Under-eye cream" },
-    { source: "throne", href: "https://www.madebythrone.com/products/thr-complete-routine", label: "Throne · Complete Routine (THR001, THR002, THR004)" }
+    { source: "throne", href: "https://www.madebythrone.com/products/peptide-under-eye-cream", label: "Throne · Under-eye cream" },
+    { source: "throne", href: "https://www.madebythrone.com/products/complete-skin-routine", label: "Throne · Complete Routine (THR001, THR002, THR004)" }
   ],
   "throne-thr004": [
-    { source: "throne", href: "https://www.madebythrone.com/products/thr-004", label: "Throne · Moisturizer" },
-    { source: "throne", href: "https://www.madebythrone.com/products/thr-complete-routine", label: "Throne · Complete Routine (THR001, THR002, THR004)" }
+    { source: "throne", href: "https://www.madebythrone.com/products/peptide-moisturizer", label: "Throne · Moisturizer" },
+    { source: "throne", href: "https://www.madebythrone.com/products/complete-skin-routine", label: "Throne · Complete Routine (THR001, THR002, THR004)" }
   ],
   "throne-ghk-serum": [
-    { source: "throne", href: "https://www.madebythrone.com/products/new-ghk-cu", label: "Throne · Serum, 30 mL" }
+    { source: "throne", href: "https://www.madebythrone.com/products/copper-peptide-skin-serum", label: "Throne · Serum, 30 mL" }
   ],
   "throne-ghk-hair-serum": [
-    { source: "throne", href: "https://www.madebythrone.com/products/ghk-hair", label: "Throne · Hair serum" }
-  ],
-  "throne-ptd-dbm-serum": [
-    { source: "throne", href: "https://www.madebythrone.com/products/throne-ptd-bdm-hair-serum", label: "Throne · Hair serum, 25 mL (sold out when checked)" }
+    { source: "throne", href: "https://www.madebythrone.com/products/copper-peptide-hair-scalp-serum", label: "Throne · Hair serum" }
   ],
   "throne-bpc": [
-    { source: "throne", href: "https://www.madebythrone.com/products/throne-bpc", label: "Throne · Capsules, 30 × 500 mcg" }
+    { source: "throne", href: "https://www.madebythrone.com/products/bpc-30-capsules", label: "Throne · Capsules, 30 × 500 mcg" }
   ],
   "throne-one": [
-    { source: "throne", href: "https://www.madebythrone.com/products/micro-needle-pen", label: "Throne · Microneedling pen" },
-    { source: "throne", href: "https://www.madebythrone.com/products/throne-one-sterile-needle-cartridges-10-pack", label: "Throne · Replacement cartridges, 10 pack" }
+    { source: "throne", href: "https://www.madebythrone.com/products/throne-one-microneedling-pen", label: "Throne · Microneedling pen" },
+    { source: "throne", href: "https://www.madebythrone.com/products/throne-one-microneedling-cartridges-10-pack", label: "Throne · Replacement cartridges, 10 pack" }
   ],
   "ketoconazole": [
-    { source: "throne", href: "https://www.madebythrone.com/products/ketoconazole-1-percent-shampoo", label: "Throne · 1% shampoo, 280 mL" }
-  ],
-  "ptd-dbm": [
-    { source: "throne", href: "https://www.madebythrone.com/products/throne-ptd-bdm-hair-serum", label: "Throne · Hair serum with methyl vanillate (sold out when checked)" }
+    { source: "throne", href: "https://www.madebythrone.com/products/ketoconazole-1-shampoo", label: "Throne · 1% shampoo, 280 mL" }
   ]
 };
