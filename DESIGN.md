@@ -59,11 +59,10 @@ typography:
     lineHeight: 1.2
     letterSpacing: "-0.01em"
   label:
-    fontFamily: "IBM Plex Mono, ui-monospace, monospace"
-    fontSize: "0.8125rem"
-    fontWeight: 500
-    lineHeight: 1.35
-    letterSpacing: "0.03em"
+    fontFamily: "IBM Plex Sans, system-ui, sans-serif"
+    fontSize: "0.96875rem"
+    fontWeight: 600
+    lineHeight: 1.3
   micro:
     fontFamily: "IBM Plex Mono, ui-monospace, monospace"
     fontSize: "0.75rem"
@@ -205,7 +204,7 @@ One accent on one dark ground, with four meaning colours kept for evidence, stat
 - **Lead** (600, 17–19px): side-zone titles and statements.
 - **Reading** (400, 17px, leading 1.6): the surfaces read end to end, and entry ledes.
 - **Body** (400, 15.5px, leading 1.5): everything else read. Measure 45–75 characters.
-- **Label** (mono 500, 13px, tracking 0.03em): the labels that name a reading, including entry section heads.
+- **Label** (600, 15.5px, muted): the labels that name a section, in the text face. Entry section heads, the lede's sub-heads, On this page, Warning signs.
 - **Micro** (mono 500, 12px): evidence and status words, trial metadata.
 - **Figure** (mono 500, 19px, tabular): the readings in the entry key strip.
 - **Ledger** (600, 64–104px): the single live figure on the home page.
@@ -214,9 +213,11 @@ One accent on one dark ground, with four meaning colours kept for evidence, stat
 ### Named Rules
 **The Two Line Rule.** Every heading fits in two lines at every width. Cut words before shrinking type.
 
-**The Measurement Rule.** Mono is the voice of measurement and of the labels that name a reading: amounts, counts, half-lives, dates, filter counts, trial metadata, section labels. Nothing else takes it, and prose never does. Everything numeric is set in tabular lining figures so a column of amounts lines up on the decimal.
+**The Measurement Rule.** Mono is the voice of measurement and nothing else: amounts, counts, half-lives, dates, filter counts, trial metadata, the readings in the entry key strip, and the evidence and status words, which are a fixed vocabulary rather than prose. Labels and headings are set in the text face. Everything numeric is set in tabular lining figures so a column of amounts lines up on the decimal.
 
-This replaced "The No Costume Rule", which forbade monospace outright and belonged to the annual. The line it was defending is still here, one step over: mono for data is the system, mono for atmosphere is the costume. Mono for the section labels is the one place this sits close to the line, and it was chosen with the direction rather than drifted into.
+This replaced "The No Costume Rule", which forbade monospace outright and belonged to the annual. The line it was defending is still here, one step over: mono for data is the system, mono for atmosphere is the costume. Section labels were set in mono when the direction was first built and were moved to the text face on review, because naming a section is not measuring anything.
+
+**No Tracked Micro-Labels.** A label that comes off mono goes to the text face at full size and weight, never to small tracked capitals. Tracked small sans above a section is the eyebrow pattern, and it is a worse answer than the mono it replaced.
 
 ## Layout
 

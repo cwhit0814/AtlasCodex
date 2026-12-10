@@ -86,10 +86,10 @@ body[data-page="entry"] .entry-intro .first::first-letter {
 }
 body[data-page="entry"] .entry-intro { margin-top: 1.5rem; gap: 1.125rem; }
 body[data-page="entry"] .entry-intro h2 {
-  font-family: var(--font-mono);
-  font-weight: 500;
+  font-family: var(--font-text);
+  font-weight: 600;
   font-size: var(--step-small);
-  letter-spacing: 0.03em;
+  letter-spacing: 0;
   color: var(--muted);
   margin-bottom: 0.3rem;
 }
@@ -140,11 +140,11 @@ body[data-page="entry"] .entry-sec > .side .note {
   top: auto;
 }
 body[data-page="entry"] .entry-sec > .side h2 {
-  font-family: var(--font-mono);
-  font-size: var(--step-small);
-  font-weight: 500;
-  letter-spacing: 0.03em;
-  line-height: 1.35;
+  font-family: var(--font-text);
+  font-size: var(--step-body);
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.3;
   color: var(--muted);
 }
 body[data-page="entry"] .entry-sec > .side .note {
@@ -247,7 +247,7 @@ body[data-page="entry"] .trial h3 { font-weight: 600; font-size: var(--step-read
 body[data-page="entry"] .trial-meta { font-family: var(--font-mono); font-size: var(--step-micro); line-height: 1.5; }
 body[data-page="entry"] .refs-list { font-size: var(--step-small); line-height: 1.5; }
 body[data-page="entry"] .refs-line { margin-top: 0.75rem; }
-body[data-page="entry"] .watch h3 { font-family: var(--font-mono); letter-spacing: 0.03em; font-weight: 500; }
+body[data-page="entry"] .watch h3 { font-family: var(--font-text); letter-spacing: 0; font-weight: 600; }
 
 /* ---------- contents and the single action ---------- */
 /* The contents list runs across under the key strip as a third rail, its label set in the rail's own
@@ -263,10 +263,10 @@ body[data-page="entry"] .toc {
 body[data-page="entry"] .toc-h {
   flex: none;
   margin-bottom: 0;
-  font-family: var(--font-mono);
-  font-weight: 500;
+  font-family: var(--font-text);
+  font-weight: 600;
   font-size: var(--step-small);
-  letter-spacing: 0.03em;
+  letter-spacing: 0;
 }
 body[data-page="entry"] .toc ol { flex: 1 1 24rem; gap: 0.35rem 0; }
 @media (max-width: 40rem) {
