@@ -51,7 +51,7 @@ It sits in the same space as Tanner Tattered's FAQ and 1MinAnabolics' Maximum Ph
 
 ## Evidence on Hand
 
-- 244 compound entries and 7 guides, carrying 1,110 PubMed-linked and primary-source references, PubChem structure images, 15 stacks, and dosing, PK and monitoring data.
+- 244 compound entries and 7 guides, carrying 1,111 PubMed-linked and primary-source references, PubChem structure images, 15 stacks, and dosing, PK and monitoring data.
 - Creator images in `img/creator-*.{png,webp}`, used with permission, and the Half Nattys logo in `img/halfnattys.png`.
 - Absences: no user testimonials, no community size, no traffic or usage numbers, and no clinician or expert review of entries. Future work must not invent any of these.
 

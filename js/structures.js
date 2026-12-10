@@ -124,6 +124,7 @@ window.ATLAS.structures = {
     "viloxazine": "CCOC1=CC=CC=C1OCC2CNCCO2",
     "guanfacine": "C1=CC(=C(C(=C1)Cl)CC(=O)N=C(N)N)Cl",
     "modafinil": "C1=CC=C(C=C1)C(C2=CC=CC=C2)S(=O)CC(=O)N",
+    "gb-115": "C1=CC=C(C=C1)CCCCCC(=O)NCC(=O)N[C@@H](CC2=CNC3=CC=CC=C32)C(=O)N",
     "coluracetam": "CC1=C(OC2=NC3=C(CCCC3)C(=C12)NC(=O)CN4CCCC4=O)C",
     "fasoracetam": "C1CCN(CC1)C(=O)[C@H]2CCC(=O)N2",
     "sunifiram": "CCC(=O)N1CCN(CC1)C(=O)C2=CC=CC=C2",

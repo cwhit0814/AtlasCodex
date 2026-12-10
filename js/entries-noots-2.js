@@ -534,13 +534,15 @@
     /* ------------------------------------------------------------ gb-115 */
     {
       slug: "gb-115", type: "compound", name: "GB-115",
-      aliases: ["Talanax", "Ph(CH2)5CO-Gly-D-Trp-NH2"], category: "nootropic", status: "Investigational",
+      aliases: ["Talanax", "Ph(CH2)5CO-Gly-L-Trp-NH2", "N-phenylhexanoyl-glycyl-L-tryptophan amide"], category: "nootropic", status: "Investigational",
       class: "Dipeptide anxiolytic (cholecystokinin analog)", developer: "Russian research groups",
       added: "2026-10-21", updated: "2026-10-21",
       tags: ["dipeptide", "anxiolytic", "cholecystokinin", "anxiety"],
       summary: "A tryptophan-containing dipeptide that reduced anxiety in rodents without signs of tolerance or withdrawal. One small Russian clinical study in generalized anxiety disorder reported benefit. It is not an approved drug.",
       names: "A synthetic dipeptide built on endogenous cholecystokinin-4. Researchers describe it as a retroanalog of CCK-4 and as a low-affinity blocker of central cholecystokinin receptors. It has been studied in animals and in one small human study. The name Talanax appears in an animal paper.",
-      structure: "Ph(CH2)5CO-Gly-D-Trp-NH2, a short peptide with a tryptophan residue.",
+      structure: "Ph(CH2)5CO-Gly-L-Trp-NH2, a dipeptide of glycine and L-tryptophan carrying a phenylhexanoyl group. C<sub>25</sub>H<sub>31</sub>N<sub>3</sub>O<sub>3</sub>, about 421.5 g/mol. In the series it came from, the L-tryptophan analogs reduced anxiety in rodents and the D-tryptophan ones increased it.",
+      pubchem: "GB-115",
+      refs: [3224],
       profile: { note: "Scored relative to other nootropics in the codex. Human evidence is one small study.", rows: [
         { label: "Anxiolytic signal", score: 2 }, { label: "Human evidence", score: 1 },
         { label: "Risk load", score: 1, neg: true }, { label: "Evidence quality", score: 1 } ] },
@@ -611,6 +613,7 @@
     3220: "Kolik LG et al. Effect of GB-115 dipeptide on anxiety in rats with model benzodiazepine withdrawal syndrome. Eksp Klin Farmakol 2011;74(10):7-11.",
     3221: "Kolik LG. Experimental study of antidepressant effects of GB-115 dipeptide. Eksp Klin Farmakol 2011;74(1):3-5.",
     3222: "Lanza M et al. Characterization of a novel putative cognition enhancer mediating facilitation of glycine effect on strychnine-resistant sites coupled to NMDA receptor complex. Neuropharmacology 1997;36:1057-1064.",
+    3224: "Gudasheva TA, Kir'yanova EP, Kolik LG, et al. Design and synthesis of cholecystokinin-4 dipeptide analogues with anxiolytic and anxiogenic activities. Bioorg Khim 2007;33(4):413-420.",
     3223: "Chiusaroli R et al. Antipsychotic-like effects of the N-methyl-D-aspartate receptor modulator neboglamine: an immunohistochemical and behavioural study in the rat. Pharmacol Res 2010;61:430-436."
   });
 })(window.ATLAS);
