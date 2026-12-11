@@ -1,4 +1,4 @@
-/* Atlas Codex: sources for the pharmacokinetics tables of research compounds, ids 4100–4187.
+/* Atlas Codex: sources for the pharmacokinetics tables of research compounds, ids 4100–4240.
  * Papers carry a plain citation and link to a PubMed search; labels and agency documents carry their own URL.
  * Loaded after the entry files. */
 (function (A) {
@@ -90,6 +90,47 @@
     4184: "Putz M, Piper T, Thevis M. Identification of Trenbolone Metabolites Using Hydrogen Isotope Ratio Mass Spectrometry and Liquid Chromatography/High Accuracy/High Resolution Mass Spectrometry for Doping Control Analysis. Front Chem 2020;8:435.",
     4185: "Loke S, de la Torre X, Iannone M et al. Controlled administration of dehydrochloromethyltestosterone in humans: Urinary excretion and long-term detection of metabolites for anti-doping purpose. J Steroid Biochem Mol Biol 2021;214:105978.",
     4186: "Göschl L, Gmeiner G, Gärtner P et al. Stanozolol-N-glucuronide metabolites in human urine samples as suitable targets in terms of routine anti-doping analysis. Drug Test Anal 2021;13:1668-1677.",
-    4187: "Schänzer W, Opfermann G, Donike M. Metabolism of stanozolol: identification and synthesis of urinary metabolites. J Steroid Biochem 1990;36:153-74."
+    4187: "Schänzer W, Opfermann G, Donike M. Metabolism of stanozolol: identification and synthesis of urinary metabolites. J Steroid Biochem 1990;36:153-74.",
+    4200: "Enebo LB et al. Safety, tolerability, pharmacokinetics, and pharmacodynamics of concomitant administration of multiple doses of cagrilintide with semaglutide 2.4 mg for weight management: a randomised, controlled, phase 1b trial. Lancet 2021;397:1736-1748.",
+    4201: "Nielsen MJF et al. Renal or Hepatic Impairment Does Not Affect Pharmacokinetics, Safety, or Tolerability of Subcutaneous Cagrilintide. Clin Pharmacokinet 2026;65:1087-1099.",
+    4202: "Ji L et al. IBI362 (LY3305677), a weekly-dose GLP-1 and glucagon receptor dual agonist, in Chinese adults with overweight or obesity: A randomised, placebo-controlled, multiple ascending dose phase 1b study. EClinicalMedicine 2021;39:101088.",
+    4203: "Jungnik A et al. Phase I studies of the safety, tolerability, pharmacokinetics and pharmacodynamics of the dual glucagon receptor/glucagon-like peptide-1 receptor agonist BI 456906. Diabetes Obes Metab 2023;25:1011-1023.",
+    4204: "Lawitz EJ et al. Efficacy, tolerability and pharmacokinetics of survodutide in cirrhosis. J Hepatol 2024;81:837-846.",
+    4205: "Qian H et al. A Phase 1 Study of Survodutide in Chinese Participants With Overweight or Obesity. Diabetes Obes Metab 2026.",
+    4206: "Pratt E et al. Orforglipron (LY3502970), a novel, oral non-peptide GLP-1 receptor agonist: A Phase 1a, blinded, placebo-controlled, randomized, single- and multiple-ascending-dose study in healthy participants. Diabetes Obes Metab 2023;25:2634-2641.",
+    4207: "Morse BL et al. Disposition and Absolute Bioavailability of Orally Administered Orforglipron in Healthy Participants. Clin Pharmacol Drug Dev 2026;15:e1594.",
+    4208: "Ma X et al. Effect of Food Consumption on the Pharmacokinetics, Safety, and Tolerability of Once-Daily Orally Administered Orforglipron (LY3502970). Diabetes Ther 2024;15:819-832.",
+    4209: "Lehr T et al. Semi-mechanistic population pharmacokinetic drug-drug interaction modelling of a long half-life substrate and itraconazole. Clin Pharmacokinet 2010;49:53-66.",
+    4210: "Krug O et al. Investigations Into the Metabolism and Elimination of Tesofensine in Human Urine. Drug Test Anal 2026;18:1163-1173.",
+    4211: "Dixon R et al. Acadesine (AICA-riboside): disposition and metabolism of an adenosine-regulating agent. J Clin Pharmacol 1993;33:955-958.",
+    4212: "Solt LA et al. Regulation of circadian behaviour and metabolism by synthetic REV-ERB agonists. Nature 2012;485:62-68.",
+    4213: "Amador A et al. Pharmacological Targeting the REV-ERBs in Sleep/Wake Regulation. PLoS One 2016;11:e0162452.",
+    4214: "Forsdahl G et al. Urinary excretion studies of meldonium after multidose parenteral application. J Pharm Biomed Anal 2018;161:289-295.",
+    4215: "Rabin O et al. Meldonium long-term excretion period and pharmacokinetics in blood and urine of healthy athlete volunteers. Drug Test Anal 2019;11:554-566.",
+    4216: "Zhang J et al. Nonlinear pharmacokinetic properties of mildronate capsules. Fundam Clin Pharmacol 2013;27:120-128.",
+    4217: "Zhao Z et al. Single- and Multiple-dose Pharmacokinetic, Safety and Tolerability Study of Mildronate Injection in Healthy Chinese Subjects. Drug Res 2016;66:251-256.",
+    4218: "Carnitor (levocarnitine) tablets, oral solution and injection. US FDA prescribing information, Clinical Pharmacology section (label revised 2023-2024). https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=carnitor",
+    4219: "Spinozzi S et al. Berberine and its metabolites: relationship between physicochemical properties and plasma levels after administration to human subjects. J Nat Prod 2014;77:766-772.",
+    4220: "Liu YT et al. Extensive intestinal first-pass elimination and predominant hepatic distribution of berberine explain its low plasma levels in rats. Drug Metab Dispos 2010;38:1779-1784.",
+    4221: "Chen W et al. Bioavailability study of berberine and the enhancing effects of TPGS on intestinal absorption in rats. AAPS PharmSciTech 2011;12:705-711.",
+    4222: "Moon JM et al. Absorption Kinetics of Berberine and Dihydroberberine and Their Impact on Glycemia. Nutrients 2021;14:124.",
+    4223: "Airhart SE et al. An open-label, non-randomized study of the pharmacokinetics of the nutritional supplement nicotinamide riboside (NR) and its effects on blood NAD+ levels in healthy volunteers. PLoS One 2017;12:e0186459.",
+    4224: "Forzinity (elamipretide) injection. US FDA prescribing information, section 12.3 Pharmacokinetics (label revised 2026). https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=forzinity",
+    4225: "Chin YP et al. Pharmacokinetics and tissue distribution of humanin and its analogues in male rodents. Endocrinology 2013;154:3739-3744.",
+    4226: "Muzumdar RH et al. Humanin: a novel central regulator of peripheral insulin action. PLoS One 2009;4:e6334.",
+    4227: "Baar MP et al. Targeted Apoptosis of Senescent Cells Restores Tissue Homeostasis in Response to Chemotoxicity and Aging. Cell 2017;169:132-147.",
+    4228: "Rahaman KA et al. Simultaneous quantification of TB-500 and its metabolites in in-vitro experiments and rats by UHPLC-Q-Exactive orbitrap MS/MS. J Chromatogr B 2024;1235:124033.",
+    4229: "Ho EN et al. Doping control analysis of TB-500 in equine urine and plasma by liquid chromatography-mass spectrometry. J Chromatogr A 2012;1265:57-69.",
+    4230: "Jain A et al. Epitalon and Epithalamin: A Narrative Review of Mechanistic, Preclinical, and Clinical Evidence. Int J Mol Sci 2026;27.",
+    4231: "Ancell CD, Phipps J, Young L. Thymosin alpha-1. Am J Health Syst Pharm 2001;58:879-885.",
+    4232: "Wang T et al. Development and application of a high-throughput LC-MS/MS method for the simultaneous determination of thymosin alpha1 and its recombinant human form in plasma and urine. J Pharm Biomed Anal 2019;170:16-21.",
+    4233: "Esposito TVF et al. Biodistribution of the cationic host defense peptide LL-37 using SPECT/CT. Eur J Pharm Biopharm 2024;202:114398.",
+    4234: "Kato N et al. Development of an enzyme immunoassay for delta sleep-inducing peptide (DSIP) and its use in the determination of the metabolic clearance rate of DSIP administered to dogs. Neuroendocrinology 1984;39:39-44.",
+    4235: "Scenesse (afamelanotide) implant. US FDA prescribing information, Clinical Pharmacology section (label revised 2026). https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=scenesse",
+    4236: "Ugwu SO et al. A comparison of HPLC and bioassay methods for plasma melanotan-II (MT-II) determination: application to a pharmacokinetic study in rats. Biopharm Drug Dispos 1994;15:383-390.",
+    4237: "Mock S et al. Determination of melanotan-II in rat plasma by LC/MS/MS: determination of pharmacokinetic parameters in rat following intravenous administration. Rapid Commun Mass Spectrom 2002;16:2142-2147.",
+    4238: "Dahan A et al. Targeting the innate repair receptor to treat neuropathy. Pain Rep 2016;1:e566.",
+    4239: "Jeong SH et al. Pharmacokinetics of cytisine, an alpha4beta2 nicotinic receptor partial agonist, in healthy smokers following a single dose. Drug Test Anal 2015;7:475-482.",
+    4240: "Jeong SH et al. Ascending single dose pharmacokinetics of cytisine in healthy adult smokers. Xenobiotica 2019;49:1332-1337."
   });
 })(window.ATLAS);

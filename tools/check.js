@@ -47,6 +47,25 @@ for (const [s, d] of Object.entries(A.dosing || {})) {
     rows.forEach((row) => Array.isArray(row) && row.length === 2 || out.push(`${at}: a row is not [context, amount]`));
   });
 }
+// Reported pharmacokinetics (js/pk-reported.js): same rules as reported dosing, and it may only sit
+// under an entry that has a pk table of its own, so a reported figure never stands alone on a page.
+for (const [s, list] of Object.entries(A.pkReported || {})) {
+  has(s) || out.push(`pkReported: ${s} has no entry`);
+  const e = A.entries.find((x) => x.slug === s);
+  if (e && !e.pk) out.push(`pkReported ${s}: the entry has no pharmacokinetics table to sit under`);
+  if (!Array.isArray(list)) { out.push(`pkReported ${s}: must be a list of blocks, one per source`); continue; }
+  const named = list.map((r) => (r.source || {}).name).filter(Boolean);
+  new Set(named).size === named.length || out.push(`pkReported ${s}: two blocks from the same source (${named.join(", ")})`);
+  list.forEach((r, i) => {
+    const at = `pkReported ${s}: block ${i + 1}`;
+    if (!CONF.has(r.confidence)) out.push(`${at}: confidence "${r.confidence}" is not wide, some, thin or none`);
+    const rows = r.rows || [];
+    if (rows.length && !(r.source && r.source.name)) out.push(`${at}: carries figures but names no source`);
+    if (rows.length && !(r.source && r.source.href)) out.push(`${at}: names a source but gives no link to it`);
+    if (rows.length && r.confidence === "none") out.push(`${at}: confidence is "none" but it carries ${rows.length} row(s)`);
+    rows.forEach((row) => Array.isArray(row) && row.length === 2 || out.push(`${at}: a row is not [label, value]`));
+  });
+}
 for (const [s, rows] of Object.entries(A.interactions || {})) rows.forEach((r) => refs(r.refs, "interactions " + s));
 const JUR = new Set(["US", "UK", "EU", "CA", "AU", "NZ", "JP", "CN", "RU", "WADA"]);
 const KIND = new Set(["rx", "otc", "controlled", "supplement", "cosmetic", "unapproved", "prohibited", "vet", "sport-banned", "sport-in-comp", "sport-monitored", "sport-allowed"]);

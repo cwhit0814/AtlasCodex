@@ -253,7 +253,7 @@
     k: [["Route", "Intravenous or intramuscular (approved); intranasal in research"], ["Half-life", "About 3–5 minutes in blood"], ["Metabolism", "Oxytocinase (liver, kidney, placenta)"], ["Excretion", "Urine"]], ke: "established",
     related: ["kisspeptin", "bremelanotide"] });
 
-  A.add({ slug: "dsip", updated: "2026-10-17", name: "DSIP", aliases: ["Delta sleep-inducing peptide", "Emideltide"], category: "nootropic", status: "Research only",
+  A.add({ slug: "dsip", updated: "2026-12-11", name: "DSIP", aliases: ["Delta sleep-inducing peptide", "Emideltide"], category: "nootropic", status: "Research only",
     class: "Neuropeptide", developer: "Discovered in rabbit brain (1977)", tags: ["sleep", "peptide"],
     summary: "A nonapeptide named for inducing deep sleep in rabbits in 1977. Human sleep studies were inconsistent, and its natural role is still unclear.",
     names: "Isolated by Swiss researchers from the blood of sleeping rabbits. Never developed as a drug.",
@@ -265,11 +265,11 @@
       { title: "DSIP in chronic insomnia (Netherlands)", evidence: "human rct", meta: ["16 patients with chronic insomnia", "DSIP 25 nmol/kg IV in the afternoon on 3 nights, or glucose placebo", "5 laboratory nights", "double-blind, matched-pairs, parallel-group"], body: "Sleep efficiency was higher and sleep latency shorter with DSIP, but the effects were weak and partly due to a change in the placebo group. Subjective sleep quality did not change.", note: "The authors concluded that short-term DSIP is unlikely to be of major benefit in insomnia.", refs: [555] },
       { title: "DSIP in chronic insomnia (Uruguay)", evidence: "human rct", meta: ["patients with chronic insomnia (number not reported)", "DSIP 25 nmol/kg IV or placebo", "4 nights", "double-blind crossover with polysomnography"], body: "Total sleep and NREM sleep time rose, but only through stage 2. Slow-wave and REM sleep did not change, and differences from placebo were already present at baseline.", note: "The authors judged the improvement of little clinical significance. Neither trial supports the 'deep sleep' claim the peptide is named for.", refs: [556] },
     ],
-    k: [["Route", "Intravenous or subcutaneous"], ["Half-life", "Minutes in blood"]], ke: "human obs",
+    k: [["Route", "Injection; studied by intravenous injection in animals"], ["Half-life", "Not established in humans; about 2 to 4 minutes in rats, a monkey and dogs"], ["Human data", "No human pharmacokinetic study found"]], ke: "animal", kr: [4234],
     related: ["pinealon", "epitalon"] });
 
   /* ================================================================ Longevity */
-  A.add({ slug: "foxo4-dri", updated: "2026-10-17", name: "FOXO4-DRI", aliases: ["Proxofim", "FOX04-DRI"], category: "longevity", status: "Research only",
+  A.add({ slug: "foxo4-dri", updated: "2026-12-11", name: "FOXO4-DRI", aliases: ["Proxofim", "FOX04-DRI"], category: "longevity", status: "Research only",
     class: "Senolytic peptide (D-retro-inverso)", developer: "Erasmus University Medical Center (de Keizer lab)", tags: ["senolytic", "senescence", "aging"],
     summary: "A peptide that pushes senescent \"zombie\" cells into self-destruction by disrupting FOXO4's hold on p53. It restored fitness, fur and kidney function in aged mice. There are no human data.",
     names: "Described in a 2017 Cell paper by Baar et al. Not in clinical development. Expensive and widely counterfeited.",
@@ -278,10 +278,10 @@
     r: [noHuman, ["Off-target cell death", "unknown", "Interfering with p53 in normal cells is a theoretical risk", "contested"], vendor],
     a: [["FOXO4–p53 interaction", "animal", "Frees p53 in senescent cells, causing them to die by apoptosis"], ["Aging models", "animal", "Improved fitness, hair coat and kidney function in aged and accelerated-aging mice"]],
     t: [], noTrials: "It has never been tested in humans, and no human study is registered. In the founding mouse study it made senescent cells die by apoptosis and restored fitness, fur density and kidney function in fast-aging and naturally aged mice.", noTrialsRefs: [625],
-    k: [["Route", "Injection in animal studies"], ["Half-life", NE]], ke: "animal",
+    k: [["Route", "Injection in mouse studies"], ["Half-life", "Not published, in animals or humans"], ["Human data", "None"]], ke: "animal", kr: [4227],
     related: ["humanin", "epitalon"] });
 
-  A.add({ slug: "humanin", updated: "2026-10-17", name: "Humanin", aliases: ["HN", "HNG (S14G analog)"], category: "longevity", status: "Research only",
+  A.add({ slug: "humanin", updated: "2026-12-11", name: "Humanin", aliases: ["HN", "HNG (S14G analog)"], category: "longevity", status: "Research only",
     class: "Mitochondrial-derived peptide", developer: "Discovered by Hashimoto et al. (2001)", tags: ["mitochondria", "neuroprotection", "aging"],
     summary: "A small peptide encoded in mitochondrial DNA that protects cells from stress. Its levels fall with age, and it has protective effects in animal models. Human studies are observational.",
     names: "Discovered in 2001 while screening for factors that protect neurons against Alzheimer's-related damage. Not in clinical development.",
@@ -290,10 +290,10 @@
     r: [noHuman, vendor],
     a: [["Cytoprotection", "in vitro", "Blocks cell death signaling, including through Bax and IGFBP3"], ["Metabolism", "animal", "Improved insulin sensitivity in rodents"], ["Longevity association", "human obs", "Higher circulating levels found in children of centenarians"]],
     t: [], noTrials: "No human intervention studies. In animals, humanin overexpression extended lifespan in worms, and the analogue HNG improved metabolic markers in middle-aged mice and prevented amyloid-induced memory loss. In people only blood levels have been measured: higher in children of centenarians, lower in Alzheimer's disease.", noTrialsRefs: [626, 627],
-    k: [["Route", "Injection in animal studies"], ["Half-life", NE], ["Endogenous levels", "Circulates naturally and declines with age"]], ke: "animal",
+    k: [["Route", "Injection (intraperitoneal) in animal studies"], ["Time to peak", "About 10 minutes after injection in mice"], ["Half-life", "Not established in humans; longer in rats than mice, and longer for the HNGF6A analogue"], ["Endogenous levels", "Circulating levels fall with age in humans and mice"]], ke: "animal", kr: [4225, 4226],
     related: ["mots-c", "ss-31"] });
 
-  A.add({ slug: "ss-31", updated: "2026-10-17", name: "SS-31", aliases: ["Elamipretide", "MTP-131", "Bendavia", "Forzinity"], category: "longevity", status: "Approved",
+  A.add({ slug: "ss-31", updated: "2026-12-11", name: "SS-31", aliases: ["Elamipretide", "MTP-131", "Bendavia", "Forzinity"], category: "longevity", status: "Approved",
     class: "Mitochondria-targeted tetrapeptide", developer: "Stealth BioTherapeutics", tags: ["mitochondria", "cardiolipin", "Barth syndrome"],
     summary: "A peptide that concentrates in the inner mitochondrial membrane and stabilizes cardiolipin. It received FDA accelerated approval for Barth syndrome in 2025 after failing trials in other conditions.",
     names: "Developed by Stealth BioTherapeutics as elamipretide. It received FDA accelerated approval in 2025 for Barth syndrome, a rare mitochondrial disease. A phase 3 trial in primary mitochondrial myopathy did not meet its primary endpoint.",
@@ -310,10 +310,10 @@
       { title: "MMPOWER-3: primary mitochondrial myopathy", evidence: "human rct", meta: ["218 adults with genetically confirmed primary mitochondrial myopathy", "elamipretide 40 mg/day subcutaneously or placebo", "24 weeks", "randomized, double-blind, placebo-controlled, phase 3"], body: "It missed both primary endpoints. The 6-minute walk difference was −3.2 m (95% CI −18.7 to 12.3), and fatigue scores did not differ. Elamipretide was well tolerated, and most adverse events were mild to moderate.", refs: [630] },
       { title: "PROGRESS-HF: heart failure with reduced ejection fraction", evidence: "human rct", meta: ["71 patients with HFrEF (LVEF ≤40%)", "elamipretide 4 mg or 40 mg subcutaneously once daily, or placebo", "28 days", "randomized, double-blind, placebo-controlled, phase 2"], body: "Neither dose changed left ventricular end-systolic volume or ejection fraction on cardiac MRI compared with placebo. Adverse event rates were similar across groups.", refs: [631] },
     ],
-    k: [["Route", "Subcutaneous injection"], ["Half-life", "Short, a few hours"], ["Excretion", "Urine"]], ke: "human rct",
+    k: [["Route", "Subcutaneous injection"], ["Bioavailability", "About 92%"], ["Time to peak", "0.5-1 hour"], ["Distribution", "Total body water (about 0.5 L/kg)"], ["Protein binding", "Low (about 39%)"], ["Metabolism", "C-terminal degradation to inactive tripeptide and dipeptide"], ["Excretion", "Urine; about 100% of dose recovered within 48 hours"], ["Kidney impairment", "Exposure up 39% to 125% as kidney function falls"]], ke: "established", kr: [4224],
     related: ["mots-c", "humanin", "nad-plus"] });
 
-  A.add({ slug: "nad-plus", updated: "2026-10-17", name: "NAD+", aliases: ["Nicotinamide adenine dinucleotide", "NMN", "NR"], category: "longevity", status: "Supplement",
+  A.add({ slug: "nad-plus", updated: "2026-12-11", name: "NAD+", aliases: ["Nicotinamide adenine dinucleotide", "NMN", "NR"], category: "longevity", status: "Supplement",
     class: "Coenzyme", developer: "Endogenous molecule", tags: ["NAD+", "sirtuins", "aging", "IV therapy"],
     summary: "A coenzyme essential to energy metabolism whose levels fall with age. Boosting it with infusions, injections or precursors (NMN, NR) raises levels, but clear health benefits in people haven't been shown.",
     names: "Sold as IV and injectable NAD+ at wellness clinics and as precursors NMN and NR in supplements. Not approved as a drug for any condition.",
@@ -329,11 +329,11 @@
       { title: "NADPARK: nicotinamide riboside in early Parkinson's disease", evidence: "human rct", meta: ["30 newly diagnosed, untreated patients with Parkinson's disease", "NR 1,000 mg/day or placebo", "30 days", "randomized, double-blind, phase 1"], body: "NR was well tolerated and raised brain NAD levels on MR spectroscopy, though the rise varied between patients. Those with a rise showed altered brain metabolism and mild clinical improvement.", note: "A phase 1 safety and target-engagement study. Clinical benefit needs the larger trial that followed.", refs: [636] },
       { title: "Intravenous NAD+: plasma and urine metabolism", evidence: "human obs", meta: ["small adult cohort (number not reported)", "IV NAD+ at 3 µmol/min for 6 hours", "6 hours", "uncontrolled pilot"], body: "Plasma NAD+ and its metabolites did not rise for the first 2 hours, meaning infused NAD+ was cleared rapidly and completely. NAD+ and methylnicotinamide appeared in urine by 6 hours.", note: "It is the only published human study of IV NAD+ on PubMed. It measured metabolism, not benefit or safety.", refs: [637] },
     ],
-    k: [["Route", "Intravenous, subcutaneous, or oral precursors"], ["Uptake", "Mostly broken down to precursors before entering cells"], ["Half-life", "Short in blood"]], ke: "human obs",
+    k: [["Route", "Intravenous, subcutaneous, or oral precursors (NR, NMN)"], ["Injected NAD+", "No published human pharmacokinetic data found"], ["Oral NR", "Dose-dependent rise in blood NAD+ at 100-1,000 mg; peaked about 8 hours in one person (up to 2.7-fold)"], ["Steady state", "1,000 mg NR twice daily roughly doubled blood NAD+"], ["Excretion", "Waste metabolites (e.g. Me2PY) in urine"], ["Half-life", "Not established for NAD+ itself"]], ke: "human obs", kr: [841, 4223], kn: "The human data are for oral precursors, not for injected NAD+.",
     related: ["mots-c", "ss-31", "methylene-blue"] });
 
   /* ================================================================ Repair & immune */
-  A.add({ slug: "kpv", updated: "2026-10-17", name: "KPV", aliases: ["Lys-Pro-Val", "α-MSH (11-13)"], category: "repair", status: "Research only",
+  A.add({ slug: "kpv", updated: "2026-12-11", name: "KPV", aliases: ["Lys-Pro-Val", "α-MSH (11-13)"], category: "repair", status: "Research only",
     class: "α-MSH C-terminal tripeptide", developer: "Derived from α-MSH research", tags: ["anti-inflammatory", "colitis", "peptide"],
     summary: "The last three amino acids of α-MSH, which keep its anti-inflammatory effect. It reduced colitis in mice. There are no human trials.",
     names: "A research peptide derived from α-melanocyte-stimulating hormone. Not in clinical development.",
@@ -342,10 +342,10 @@
     r: [noHuman, vendor],
     a: [["NF-κB", "animal", "Reduced inflammatory signaling; enters intestinal cells through the PepT1 transporter"], ["Colitis", "animal", "Reduced inflammation in mouse colitis models"]],
     t: [], noTrials: "It has never been tested in human trials. The strongest evidence is from mice, where oral KPV, taken up through the PepT1 transporter, reduced chemically induced colitis and inflammatory cytokines.", noTrialsRefs: [639, 640],
-    k: [["Route", "Oral or injection in animal studies"], ["Half-life", NE]], ke: "animal",
+    k: [["Route", "Oral or injection in animal studies"], ["Uptake", "Carried into gut cells by the PepT1 peptide transporter (cell and mouse colitis studies)"], ["Half-life", "Not established"], ["Human data", "None"]], ke: "animal", kr: [639],
     related: ["bpc-157", "ll-37"] });
 
-  A.add({ slug: "ara-290", updated: "2026-10-17", name: "ARA-290", aliases: ["Cibinetide"], category: "repair", status: "Investigational",
+  A.add({ slug: "ara-290", updated: "2026-12-11", name: "ARA-290", aliases: ["Cibinetide"], category: "repair", status: "Investigational",
     class: "EPO-derived innate repair receptor agonist", developer: "Araim Pharmaceuticals", tags: ["neuropathy", "EPO", "inflammation"],
     summary: "An 11-amino-acid peptide based on erythropoietin that activates tissue-protective signaling without raising red blood cells. Small trials in sarcoidosis nerve pain were encouraging.",
     names: "Developed by Araim as cibinetide for small fiber neuropathy and diabetic complications. Not approved.",
@@ -358,7 +358,7 @@
       { title: "Sarcoidosis small fiber neuropathy: dose-finding phase 2b", evidence: "human rct", meta: ["64 patients with sarcoid-associated small nerve fiber loss and neuropathic pain", "cibinetide 1, 4 or 8 mg/day subcutaneously, or placebo", "28 days", "randomized, placebo-controlled, phase 2b"], body: "Only the 4 mg dose significantly increased corneal nerve fiber area (placebo-corrected +697 µm², p = 0.012). It also raised regenerating skin nerve fibers. Pain improved in all groups, including placebo.", note: "There was no clear dose-response, since 8 mg did less than 4 mg. The pain benefit did not separate from placebo.", refs: [642] },
       { title: "Type 2 diabetes with painful neuropathy", evidence: "human rct", meta: ["adults with type 2 diabetes and painful neuropathy", "ARA 290 4 mg subcutaneously once daily, or placebo", "28 days of treatment and 28 days of follow-up", "randomized, placebo-controlled, phase 2"], body: "HbA1c, lipids and neuropathic symptom scores improved with ARA 290. Corneal nerve density rose in the subgroup with the greatest nerve loss. No safety issues were identified.", note: "Short and small. HbA1c changes over 8 weeks are hard to interpret.", refs: [643] },
     ],
-    k: [["Route", "Subcutaneous injection"], ["Half-life", "Minutes in blood, though effects last longer"]], ke: "human rct",
+    k: [["Route", "Subcutaneous injection"], ["Half-life", "About 20 minutes after subcutaneous injection; about 2 minutes after IV"], ["Note on effect", "Clinical effects last far longer than blood levels"]], ke: "human rct", kr: [4238],
     related: ["epobis", "bpc-157"] });
 
   A.add({ slug: "b7-33", updated: "2026-10-17", name: "B7-33", aliases: ["Single-chain relaxin analog"], category: "repair", status: "Research only",
@@ -394,7 +394,7 @@
     k: [["Route", "Subcutaneous injection"], ["Bioavailability", "About 95%"], ["Time to peak", "About 30 minutes"], ["Half-life", "About 1 hour"], ["Metabolism", "Liver and kidney proteolysis"]], ke: "established", kr: [649],
     related: ["growth-hormone"] });
 
-  A.add({ slug: "ll-37", updated: "2026-10-17", name: "LL-37", aliases: ["Cathelicidin", "hCAP18 (precursor)"], category: "immune", status: "Research only",
+  A.add({ slug: "ll-37", updated: "2026-12-11", name: "LL-37", aliases: ["Cathelicidin", "hCAP18 (precursor)"], category: "immune", status: "Research only",
     class: "Human antimicrobial peptide", developer: "Endogenous peptide", tags: ["antimicrobial", "innate immunity", "wound healing"],
     summary: "The only human cathelicidin, a natural antimicrobial peptide. It kills microbes and modulates immunity, but it also drives inflammation in psoriasis and rosacea.",
     names: "Made by immune and skin cells from the precursor hCAP18. Topical forms were tested for chronic leg ulcers. Not approved.",
@@ -407,7 +407,7 @@
       { title: "Hard-to-heal venous leg ulcers", evidence: "human rct", meta: ["patients with venous leg ulcers", "topical LL-37 or placebo", "4 weeks", "randomized, double-blind, placebo-controlled, phase 1/2"], body: "Topical LL-37 improved healing rate at lower concentrations compared with placebo.", refs: [650] },
       { title: "HEAL LL-37: venous leg ulcers, phase 2b", evidence: "human rct", meta: ["148 patients with hard-to-heal venous leg ulcers (median duration 20 months)", "topical LL-37 0.5 or 1.6 mg/mL, or placebo, with compression therapy", "multicenter, randomized, double-blind, placebo-controlled, phase 2b"], body: "Healing did not improve over placebo in the full study population. A post hoc analysis suggested benefit in ulcers of at least 10 cm². Both strengths were well tolerated.", note: "The larger trial did not confirm the positive first-in-human result. The large-ulcer finding is post hoc.", refs: [651] },
     ],
-    k: [["Route", "Topical in trials; injection in informal use"], ["Half-life", "Short; degraded by proteases"]], ke: "human rct",
+    k: [["Route", "Topical in trials; injection in informal use"], ["Half-life", "Not established in humans; a labelled version left mouse blood rapidly"], ["Distribution", "Mice: IV dose went mainly to liver and lungs; also lymph nodes and spleen"], ["Excretion", "Mice: mainly kidney after subcutaneous dosing"]], ke: "animal", kr: [4233, 651], kn: "Distribution data are from a gallium-67 labelled LL-37 variant in mice.",
     related: ["kpv", "thymosin-alpha-1"] });
 
   A.add({ slug: "vip", updated: "2026-10-17", name: "VIP", aliases: ["Vasoactive intestinal peptide", "Aviptadil", "Invicorp"], category: "immune", status: "Approved",
@@ -642,7 +642,7 @@
     related: ["ghk-cu", "ahk-cu"] });
 
   /* ================================================================ Melanocortin */
-  A.add({ slug: "melanotan-1", updated: "2026-10-17", name: "Melanotan I", aliases: ["Afamelanotide", "Scenesse", "MT-1"], category: "melanocortin", status: "Approved",
+  A.add({ slug: "melanotan-1", updated: "2026-12-11", name: "Melanotan I", aliases: ["Afamelanotide", "Scenesse", "MT-1"], category: "melanocortin", status: "Approved",
     class: "α-MSH analog (MC1R agonist)", developer: "University of Arizona; Clinuvel", tags: ["tanning", "MC1R", "photoprotection"],
     summary: "A stable α-MSH analog that darkens skin through MC1R. As the implant Scenesse it is approved for a rare light-sensitivity disorder.",
     names: "Approved as Scenesse, a slow-release implant, for erythropoietic protoporphyria (EU 2014, US 2019). Injectable \"Melanotan I\" sold online is unregulated.",
@@ -656,10 +656,10 @@
       { title: "Vitiligo, with narrowband UVB", evidence: "human rct", meta: ["55 adults, skin types III–VI, with nonsegmental vitiligo", "afamelanotide 16 mg implant monthly for 4 months plus NB-UVB, or NB-UVB alone", "168 days", "randomized, multicenter"], body: "At day 168, repigmentation was 48.6% with the combination against 33.3% with UVB alone, and it started sooner on the face and arms. The benefit appeared in skin types IV–VI, not type III. Nausea and minor infections occurred with the combination.", note: "Off-label; not an approved use.", refs: [732] },
       { title: "First human tanning study", evidence: "human rct", meta: ["healthy volunteers, skin types I–IV", "subcutaneous [Nle4, D-Phe7]-α-MSH (NDP) or placebo", "short course", "placebo-controlled"], body: "Skin darkened in a dose-related way in all skin types given the peptide, peaking 1–3 weeks after the course ended. There was no darkening on placebo.", refs: [731] },
     ],
-    k: [["Route", "Subcutaneous implant (approved); injection (informal)"], ["Duration", "Implant releases drug over about 2 months"], ["Half-life", "Short for free peptide"]], ke: "established",
+    k: [["Route", "Subcutaneous implant (approved); injection (informal)"], ["Time to peak", "Median about 36 hours after implant"], ["Half-life", "About 15 hours (apparent, from the implant)"], ["Duration", "Implant is given about every 2 months, but blood levels were last measurable at about 4 days in most people"], ["Metabolism", "May be hydrolysed; not fully characterized"], ["Kidney or liver impairment", "Effect unknown"]], ke: "established", kr: [4235],
     related: ["melanotan-2", "bremelanotide"] });
 
-  A.add({ slug: "melanotan-2", updated: "2026-10-17", name: "Melanotan II", aliases: ["MT-2", "MT-II"], category: "melanocortin", status: "Research only",
+  A.add({ slug: "melanotan-2", updated: "2026-12-11", name: "Melanotan II", aliases: ["MT-2", "MT-II"], category: "melanocortin", status: "Research only",
     class: "Nonselective cyclic melanocortin agonist", developer: "University of Arizona (1990s)", tags: ["tanning", "libido", "MC4R"],
     summary: "A cyclic α-MSH analog that tans skin and raises libido. It acts on several melanocortin receptors and was never approved. Moles changing and new moles are a real concern.",
     names: "Developed alongside Melanotan I. Bremelanotide (PT-141) is its metabolite and was developed separately. Melanotan II itself was never approved, and several countries have issued warnings about unlicensed tanning injections.",
@@ -675,7 +675,7 @@
       { title: "Organic erectile dysfunction", evidence: "human rct", meta: ["10 men with organic erectile dysfunction", "melanotan II 0.025 mg/kg or vehicle, each injected twice", "6-hour monitoring per dose", "double-blind, placebo-controlled crossover"], body: "Erections followed 12 of 19 melanotan II injections against 1 of 21 placebo doses. Sexual desire was higher after the drug. 4 of 19 injections caused severe nausea.", refs: [736] },
       { title: "Melanoma after self-injection (case report)", evidence: "human obs", meta: ["a 20-year-old woman, skin type II", "a 3–4 week self-injected course of melanotan II with sunbed use", "excision 3 months later", "case report"], body: "A new black lesion on the buttock was excised and confirmed as melanoma. Her skin was intensely pigmented all over.", note: "One case with sunbed exposure. It cannot show causation.", refs: [737] },
     ],
-    k: [["Route", "Subcutaneous injection; nasal sprays sold online"], ["Half-life", "About 1 hour or less"]], ke: "human obs",
+    k: [["Route", "Subcutaneous injection; nasal sprays sold online"], ["Half-life", "Not established in humans; rat studies show a two-phase decline after IV dosing"], ["Human data", "No published human pharmacokinetic study found"]], ke: "animal", kr: [4236, 4237],
     related: ["melanotan-1", "bremelanotide"] });
 
   /* ================================================================ Bioregulators */

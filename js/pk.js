@@ -70,13 +70,13 @@
       ["Metabolism", "Broken down rapidly into smaller peptides and amino acids"],
       ["Excretion", "Mainly urine and bile as metabolites"] ],
       note: "Effects reported in animals last far longer than the measured plasma half-life, a gap that has never been explained." },
-    "tb-500": { evidence: "unknown", rows: [
+    "tb-500": { evidence: "animal", refs: [4228, 4229, 610], rows: [
       ["Route", "Subcutaneous or intramuscular injection (informal use)"],
       ["Bioavailability", NE],
       ["Half-life", NE],
-      ["Metabolism", "Expected proteolysis to amino acids"],
-      ["Excretion", NE] ],
-      note: "Full-length thymosin β4 has been dosed in human trials, but those data do not transfer to the short fragment sold as TB-500." },
+      ["Metabolism", "Broken down to short fragments: Ac-LK was the main urinary metabolite in rats, Ac-LKK detectable up to 72 hours"],
+      ["Excretion", "Not established in humans; parent and fragments found in rat and horse urine"] ],
+      note: "Full-length thymosin beta-4 has been dosed intravenously in human trials (half-life rises with dose), but those data do not transfer to the short fragment sold as TB-500." },
     "ghk-cu": { evidence: "in vitro", refs: [13], rows: [
       ["Route", "Topical (cosmetics); injection in informal use"],
       ["Skin penetration", "Limited through intact skin; improved by penetration enhancers and microneedling"],
@@ -115,24 +115,25 @@
       note: "\"CJC-1295 without DAC\" (Modified GRF 1-29) has a half-life of about 30 minutes. These values do not apply to it." },
 
     /* ------------------------------------------------------------ longevity / immune / melanocortin */
-    epitalon: { evidence: "unknown", rows: [
+    epitalon: { evidence: "unknown", refs: [4230], rows: [
       ["Route", "Injection or intranasal in informal use"],
-      ["Bioavailability", NE],
-      ["Half-life", "Not established; expected to be short for a tetrapeptide"],
-      ["Metabolism", "Expected peptidase cleavage to amino acids"],
-      ["Excretion", NE] ] },
+      ["Bioavailability", "Not established; oral effects do not show intact peptide reaches the blood"],
+      ["Half-life", "Not established"],
+      ["Metabolism", "Not established"],
+      ["Excretion", "Not established"],
+      ["Human data", "No human pharmacokinetic data"] ] },
     "mots-c": { evidence: "animal", refs: [20], rows: [
       ["Route", "Intraperitoneal injection in mouse studies"],
       ["Bioavailability", NE],
       ["Half-life", NE],
       ["Endogenous levels", "Circulates naturally in human plasma and rises with exercise"],
       ["Excretion", NE] ] },
-    "thymosin-alpha-1": { evidence: "human rct", rows: [
+    "thymosin-alpha-1": { evidence: "human obs", refs: [4231, 4232], rows: [
       ["Route", "Subcutaneous injection"],
-      ["Time to peak", "About 1–2 hours"],
-      ["Half-life", "About 2 hours"],
-      ["Metabolism", "Proteolysis"],
-      ["Excretion", "Renal"] ] },
+      ["Time to peak", "Within 2 hours"],
+      ["Half-life", "About 2 hours; blood levels back to baseline within 24 hours"],
+      ["Metabolism", "Not established in the sources checked"],
+      ["Excretion", "Not established in the sources checked"] ] },
     bremelanotide: { evidence: "human rct", refs: [24], rows: [
       ["Route", "Subcutaneous autoinjector, as needed"],
       ["Bioavailability", "About 100% subcutaneous"],

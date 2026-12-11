@@ -97,7 +97,7 @@
       { title: "Cytisine against nicotine replacement", evidence: "human rct", meta: ["1,310 smokers in New Zealand", "25 days of cytisine or 8 weeks of nicotine replacement, both with phone support", "6 months", "randomized, open-label, non-inferiority"], body: "Continuous abstinence at one month was 40% with cytisine and 31% with nicotine replacement, meeting the test for non-inferiority and suggesting it may be better. Mild nausea, vomiting and sleep disturbance were more common with cytisine.", refs: [110] },
       { title: "ORCA-2: cytisinicline", evidence: "human rct", meta: ["810 adult smokers in the US", "cytisinicline 3 mg three times daily for 6 or 12 weeks, or placebo", "24 weeks", "randomized, double-blind, placebo-controlled"], body: "Both courses beat placebo on biochemically verified abstinence. With the 12-week course, 32.6% were abstinent over weeks 9 to 12 against 7.0% with placebo, and 21.1% against 4.8% through week 24. Tolerability was good.", note: "Uses a simpler three-times-daily schedule than the traditional Tabex course.", refs: [111] }
     ],
-    k: [["Route", "Oral tablet"], ["Time to peak", "About 1–2 hours"], ["Half-life", "About 4.8 hours"], ["Metabolism", "Minimal"], ["Excretion", "Mostly unchanged in urine"]], ke: "human rct",
+    k: [["Route", "Oral tablet"], ["Time to peak", "1-2 hours"], ["Half-life", "About 4.8 hours"], ["Metabolism", "None detected in plasma or urine"], ["Excretion", "Kidney, as unchanged drug"]], ke: "human rct", kr: [4239, 4240],
     related: ["varenicline", "nicotine", "quitting-nicotine-tropisetron"] });
 
   /* ------------------------------------------------------------ bupropion */

@@ -453,6 +453,8 @@ ${newsletterBlock("footer")}
     const d = (A.dosing || {})[e.slug];
     if (d) parts.push("Dosing. " + d.rows.map(([k, v]) => `${k}: ${v}.`).join(" "));
     if (e.pk) parts.push("Pharmacokinetics. " + e.pk.rows.map(([k, v]) => `${k}: ${v}.`).join(" ") + " " + (e.pk.note || ""));
+    ((A.pkReported || {})[e.slug] || []).forEach((r) => parts.push(`Reported pharmacokinetics, per ${(r.source || {}).name || "a named source"}. `
+      + (r.rows || []).map(([k, v]) => `${k}: ${v}.`).join(" ") + " " + (r.note || "")));
     [...((A.anecdotes || {})[e.slug] || []), ...((A.readerReports || {})[e.slug] || [])].forEach((a) => parts.push(`Reported: ${a.text}.`));
     return strip(parts.filter(Boolean).join(" \n "));
   }
@@ -955,42 +957,53 @@ ${newsletterBlock("footer")}
           </div>`));
       }
 
+      // What a named source reports, under the record and never merged into it. Used by dosing and by
+      // pharmacokinetics, which each pass their own closing caveat and their own empty-block wording.
+      const CONF = {
+        wide: ["Widely reported", "t-weak"], some: ["Some reports", "t-weak"],
+        thin: ["Thinly reported", "t-plain"], none: ["No human use on record", "t-plain"]
+      };
+      const REPORTED_CAVEAT = {
+        dosing: "These are anecdotes from real-world use: amounts people say they take, not amounts anyone has tested. The tier words are the source's own and describe where an amount sits among people running it, not whether it is safe or whether it works. A record of practice, not a recommendation.",
+        pk: "These are figures a named source gives, not measurements anyone has published. Where the table above states a gap, this does not close it: a figure in circulation is not a figure that has been measured."
+      };
+      const REPORTED_EMPTY = {
+        dosing: "<strong>Nothing to report.</strong> No human use of this compound is on record, so there is no reported amount to give. That absence is the finding.",
+        pk: "<strong>Nothing to report.</strong> No source gives a figure for how long this compound lasts. That absence is the finding."
+      };
+      // One block per source, so two sources that disagree are both shown rather than one winning.
+      const reportedBlock = (kind) => (r) => {
+        const [label, tone] = CONF[r.confidence] || CONF.thin;
+        const rows = r.rows || [], x = r.source || {};
+        const where = x.name ? (x.href
+          ? `<a class="link-plain" href="${esc(x.href)}" target="_blank" rel="noopener">${esc(x.name)}</a>${x.year ? `, <span class="nums">${esc(x.year)}</span>` : ""}`
+          : esc(x.name) + (x.year ? `, ${esc(x.year)}` : "")) : "";
+        return `
+          <div class="sheet reported-dose">
+            <p class="anec-kind">${where || "Reported use"} <span class="ev ${tone}">${esc(label)}</span></p>
+            ${rows.length
+              ? `<table class="table"><tbody>${rows.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${sent(v)}</td></tr>`).join("")}</tbody></table>`
+              : `<p>${REPORTED_EMPTY[kind]}</p>`}
+            ${r.note ? `<p class="caveat">${sent(r.note)}</p>` : ""}
+          </div>`;
+      };
+      const reportedRun = (list, kind) => {
+        if (!list || !list.length) return "";
+        return list.map(reportedBlock(kind)).join("") + `
+            <p class="caveat reported-caveat">${REPORTED_CAVEAT[kind]}</p>`;
+      };
+
       // dosing: labels and trials first, then what people report taking, graded and kept apart
       if (isCompound) {
         const d = (A.dosing || {})[e.slug];
         const fixed = "These are the amounts studied or approved, recorded for reference. They are not a recommendation, and they are not adjusted for any individual.";
-        const CONF = {
-          wide: ["Widely reported", "t-weak"], some: ["Some reports", "t-weak"],
-          thin: ["Thinly reported", "t-plain"], none: ["No human use on record", "t-plain"]
-        };
-        // One block per source, so two sources that disagree are both shown rather than one winning.
-        const block = (r) => {
-          const [label, tone] = CONF[r.confidence] || CONF.thin;
-          const rows = r.rows || [], x = r.source || {};
-          const where = x.name ? (x.href
-            ? `<a class="link-plain" href="${esc(x.href)}" target="_blank" rel="noopener">${esc(x.name)}</a>${x.year ? `, <span class="nums">${esc(x.year)}</span>` : ""}`
-            : esc(x.name) + (x.year ? `, ${esc(x.year)}` : "")) : "";
-          return `
-            <div class="sheet reported-dose">
-              <p class="anec-kind">${where || "Reported use"} <span class="ev ${tone}">${esc(label)}</span></p>
-              ${rows.length
-                ? `<table class="table"><tbody>${rows.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${sent(v)}</td></tr>`).join("")}</tbody></table>`
-                : `<p><strong>Nothing to report.</strong> No human use of this compound is on record, so there is no reported amount to give. That absence is the finding.</p>`}
-              ${r.note ? `<p class="caveat">${sent(r.note)}</p>` : ""}
-            </div>`;
-        };
-        const reported = (list) => {
-          if (!list || !list.length) return "";
-          return list.map(block).join("") + `
-            <p class="caveat reported-caveat">These are anecdotes from real-world use: amounts people say they take, not amounts anyone has tested. The tier words are the source's own and describe where an amount sits among people running it, not whether it is safe or whether it works. A record of practice, not a recommendation.</p>`;
-        };
         if (d) {
           out.push(sec("dosing", "Dosing", `${esc(d.source || "Source")} ${badge(d.evidence)}`, `
             ${(d.rows || []).length ? `<div class="sheet">
               <table class="table"><tbody>${d.rows.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${sent(v)}</td></tr>`).join("")}</tbody></table>
               <p class="caveat">${d.note ? sent(d.note) + " " : ""}${fixed}</p>${refsLine(d.refs)}
             </div>` : ""}
-            ${reported(d.reported)}`));
+            ${reportedRun(d.reported, "dosing")}`));
         } else {
           const special = (A.site.noDoseBySlug || {})[e.slug];
           out.push(sec("dosing", "Dosing in labels and trials", "Only regulator labels and doses a published trial gave are recorded here.", `
@@ -1000,11 +1013,13 @@ ${newsletterBlock("footer")}
 
       // pharmacokinetics
       if (e.pk) {
+        const pkr = (A.pkReported || {})[e.slug];
         out.push(sec("pk", "Pharmacokinetics", `Source quality ${badge(e.pk.evidence)}`, `
           <div class="sheet">
             <table class="table"><tbody>${e.pk.rows.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${sent(v)}</td></tr>`).join("")}</tbody></table>
             ${e.pk.note ? `<p class="soft" style="margin-top:1rem;font-size:1rem">${sent(e.pk.note)}</p>` : ""}${refsLine(e.pk.refs)}
-          </div>`));
+          </div>
+          ${reportedRun(pkr, "pk")}`));
       }
 
       // activity

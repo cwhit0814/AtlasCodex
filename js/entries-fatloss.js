@@ -529,7 +529,7 @@
       slug: "tesofensine", type: "compound", name: "Tesofensine",
       aliases: ["NS2330"], category: "fatloss", status: "Investigational",
       class: "Triple monoamine reuptake inhibitor", developer: "NeuroSearch; later Saniona",
-      added: "2026-10-06", updated: "2026-10-17",
+      added: "2026-10-06", updated: "2026-12-11",
       tags: ["appetite", "dopamine", "serotonin", "norepinephrine"],
       summary: "A drug that blocks reuptake of serotonin, norepinephrine and dopamine. Originally developed for Parkinson's and Alzheimer's, it produced strong weight loss in a phase 2 obesity trial, along with raised heart rate.",
       names: "First developed by NeuroSearch for Parkinson's and Alzheimer's disease, where researchers noticed weight loss. Saniona later took over development for obesity. It is not approved in the US or Europe.",
@@ -551,9 +551,11 @@
         { title: "Phase 2 in obesity (TIPO-1)", evidence: "human rct", meta: ["203 adults with obesity on a diet", "tesofensine 0.25, 0.5 or 1.0 mg daily, or placebo", "24 weeks", "randomized, double-blind, placebo-controlled"], body: "Mean weight loss was 4.5%, 9.2% and 10.6% across the three doses against 2.0% with diet and placebo. Dry mouth, nausea, constipation, hard stools, diarrhea and insomnia were the common adverse events. At 0.25 and 0.5 mg blood pressure did not differ from placebo, but heart rate rose by 7.4 bpm at 0.5 mg.", note: "These are large effects for a short trial, but they come from a single phase 2 study, and the authors wrote that they needed phase 3 confirmation. That confirmation does not appear in the published literature. The 1.0 mg dose was dropped because of side effects.", refs: [92] },
         { title: "Weight loss noticed in Parkinson's and Alzheimer's trials", evidence: "human rct", meta: ["adults with Parkinson's or Alzheimer's disease", "tesofensine at doses used for the neurological indications, or placebo", "14 weeks in the reported analyses", "pooled analysis of randomized trials"], body: "Weight loss during trials for the original neurological indications was what prompted its development as an obesity drug.", note: "The weight data came from people who had not been selected for wanting to lose weight.", refs: [468] }
       ],
-      pk: { evidence: "human rct", rows: [
-        ["Route", "Oral"], ["Half-life", "About 8–9 days"], ["Steady state", "Reached only after several weeks"],
-        ["Metabolism", "Liver, by CYP3A4"], ["Excretion", "Mainly as metabolites"] ],
+      pk: { evidence: "human rct", refs: [4209, 4210], rows: [
+        ["Route", "Oral"],
+        ["Half-life", "Very long, measured in days"],
+        ["Metabolism", "Liver, partly by CYP3A4 (itraconazole cut clearance by about 38%)"],
+        ["Excretion", "Mainly as metabolites in urine; still detectable up to about 500 hours after a small dose"] ],
         note: "Its very long half-life means side effects can take weeks to appear and to clear." },
       related: ["ephedrine", "semaglutide"]
     }
