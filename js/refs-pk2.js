@@ -221,6 +221,12 @@
     4431: "Ceredist (taltirelin hydrate) approval review documents: absorption, distribution, metabolism and excretion. PMDA, 2000. https://www.pmda.go.jp/drugs/2000/g000710/32ctdp_1-218.pdf",
     4432: "Horimoto S et al. Determination of taltirelin, a new stable thyrotropin-releasing hormone analogue, in human plasma by high-performance liquid chromatography turbo-ionspray ionization tandem mass spectrometry. J Pharm Biomed Anal 2002;30(4):1361-9.",
     4433: "Pitocin (oxytocin) injection, prescribing information, Par Health USA. DailyMed, Clinical Pharmacology section (set ID 6e5a66fc-e507-497c-b5ce-44a8c95898ad). https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e5a66fc-e507-497c-b5ce-44a8c95898ad",
-    4434: "Gonser M. Labor induction and augmentation with oxytocin: pharmacokinetic considerations. Arch Gynecol Obstet 1995;256(2):63-6."
+    4434: "Gonser M. Labor induction and augmentation with oxytocin: pharmacokinetic considerations. Arch Gynecol Obstet 1995;256(2):63-6.",
+    4490: "Betamethasone valerate cream 0.1% prescribing information, Pharmacokinetics section. Proficient Rx, revised 6/2022. US FDA label via DailyMed: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=036706f1-0a24-4765-9a62-820ad64934be",
+    4491: "Lidocaine and prilocaine cream 2.5%/2.5% prescribing information, Pharmacokinetics section. Viona Pharmaceuticals, revised 12/2025. US FDA label via DailyMed: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a3b26d3-7a32-4403-88ab-0924356b5214",
+    4492: "Lidocaine topical prescribing information, Pharmacokinetics and metabolism section. Direct Rx, revised 3/2026. US FDA label via DailyMed: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00725e5b-694c-b9e1-e063-6294a90a4182",
+    4493: "Tangphao O et al. Pharmacokinetics of intravenous and oral L-arginine in normal volunteers. Br J Clin Pharmacol 1999;47:261-6.",
+    4494: "Moinard C et al. Dose-ranging effects of citrulline administration on plasma amino acids and hormonal patterns in healthy subjects: the Citrudose pharmacokinetic study. Br J Nutr 2008;99:855-62.",
+    4495: "Schwedhelm E et al. Pharmacokinetic and pharmacodynamic properties of oral L-citrulline and L-arginine: impact on nitric oxide metabolism. Br J Clin Pharmacol 2008;65:51-9."
   });
 })(window.ATLAS);
