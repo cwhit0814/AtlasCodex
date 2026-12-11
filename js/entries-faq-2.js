@@ -11,7 +11,7 @@
   const hairNote = "Scored relative to other hair loss treatments in the codex.";
 
   /* ================================================================ Nootropics */
-  A.add({ slug: "noopept", updated: "2026-10-17", name: "Noopept", aliases: ["Omberacetam", "GVS-111"], category: "nootropic", status: "Approved",
+  A.add({ slug: "noopept", updated: "2026-12-11", name: "Noopept", aliases: ["Omberacetam", "GVS-111"], category: "nootropic", status: "Approved",
     class: "Dipeptide nootropic (racetam-like)", developer: "Russian Academy of Medical Sciences", tags: ["racetam-like", "cognition", "BDNF"],
     summary: "A Russian prescription nootropic that is potent per milligram. Its effects may come mainly from its metabolite, cycloprolylglycine.",
     names: "Sold in Russia as Noopept for cognitive impairment. Not approved in the US, where the FDA does not consider it a lawful supplement ingredient.",
@@ -22,10 +22,10 @@
     t: [
       { title: "Noopept for mild cognitive impairment after stroke", evidence: "human obs", meta: ["60 patients with stroke and mild cognitive impairment, with a control group", "noopept 20 mg a day", "2 months of treatment within a 12-month study", "open, prospective, non-blinded"], body: "MMSE scores and verbal fluency improved significantly after 2 months in the noopept group compared with controls. Global efficacy was rated as mild improvement.", note: "Open and unblinded, with no placebo, so expectation effects cannot be excluded.", refs: [520] },
     ],
-    k: [["Route", "Oral"], ["Time to peak", "About 15–20 minutes"], ["Half-life", "Under an hour for the parent drug"], ["Metabolism", "Converted to cycloprolylglycine"], ["Excretion", "Urine as metabolites"]], ke: "human obs",
+    k: [["Route", "Oral"], ["Bioavailability", "Reported as high (about 99.7% relative) in the Russian label; an absolute figure in humans has not been published"], ["Time to peak", "About 15 minutes"], ["Half-life", "About 0.4 hours for the parent drug"], ["Metabolism", "Partly converted to phenylacetic acid, phenylacetylproline and cycloprolylglycine"], ["Brain penetration", "Yes; found in the brain at higher levels than in blood"], ["Excretion", "Partly unchanged and partly as metabolites; route not detailed in the label"]], ke: "established", kr: [4131, 4132, 4133], kn: "The label's figures are not tied to a specific human study, and they resemble published rat and rabbit data, so treat them as approximate.",
     related: ["piracetam", "semax"] });
 
-  A.add({ slug: "bromantane", updated: "2026-10-17", name: "Bromantane", aliases: ["Ladasten", "Bromantan"], category: "nootropic", status: "Approved",
+  A.add({ slug: "bromantane", updated: "2026-12-11", name: "Bromantane", aliases: ["Ladasten", "Bromantan"], category: "nootropic", status: "Approved",
     class: "Adamantane derivative (actoprotector)", developer: "Russian Academy of Medical Sciences", tags: ["dopamine", "fatigue", "WADA prohibited"],
     summary: "A Russian drug for fatigue and low motivation that increases dopamine production rather than release. It is banned in sport after positive tests at the 1996 Olympics.",
     names: "Sold in Russia as Ladasten for neurasthenia and fatigue. Not approved elsewhere. WADA lists it as a prohibited stimulant.",
@@ -37,7 +37,7 @@
       { title: "Ladasten (bromantane) for asthenic disorders: Russian multicentre study", evidence: "human obs", meta: ["728 analysed patients with asthenic disorders and psychoautonomic syndrome, at 28 centres", "bromantane 50–100 mg a day", "28 days, with follow-up 1 month after stopping", "open, uncontrolled multicentre study"], body: "Responder rates were 76% on CGI-S and 91% on CGI-I, with effects reported from day 3 and lasting a month after stopping. Adverse effects occurred in 3% and led to stopping in 0.8%. No serious adverse effects were reported.", note: "Large but without a control group, so the responder rates cannot be separated from placebo response or natural recovery.", refs: [522] },
       { title: "Ladasten against placebo in neurasthenia", evidence: "human rct", meta: ["patients with neurasthenia (number not reported)", "single test doses of bromantane 15 mg or placebo, followed by course treatment", "course length not reported", "randomized, placebo-controlled; two reports from one research group"], body: "Patients rated tolerability of single 15 mg doses as comparable to placebo. Self-rated effects of both drug and placebo were stronger in patients with low EEG alpha activity, and course treatment effects matched objective measures in that group.", note: "These reports analyse who perceives a drug effect. They do not give a clear drug-versus-placebo efficacy result.", refs: [523, 524] },
     ],
-    k: [["Route", "Oral"], ["Half-life", "About 11 hours"], ["Metabolism", "Liver, hydroxylation"], ["Excretion", "Urine"]], ke: "human obs",
+    k: [["Route", "Oral"], ["Time to peak", "About 2 to 4 hours"], ["Half-life", "About 11 hours"], ["Metabolism", "Not described in the Russian label"], ["Excretion", "Not described in the Russian label"]], ke: "established", kr: [4134],
     related: ["phenylpiracetam", "semax"] });
 
   A.add({ slug: "cerebroprotein-hydrolysate", updated: "2026-10-17", name: "Cerebroprotein Hydrolysate", aliases: ["Cerebrolysin"], category: "nootropic", status: "Approved",
@@ -55,7 +55,7 @@
     k: [["Route", "Intravenous or intramuscular"], ["Bioavailability", "Not applicable orally"], ["Half-life", "Not defined (peptide mixture)"]], ke: "human rct",
     related: ["semax", "noopept"] });
 
-  A.add({ slug: "emoxypine", updated: "2026-10-17", name: "Emoxypine", aliases: ["Mexidol", "Emoxypine succinate", "Mexicor"], category: "nootropic", status: "Approved",
+  A.add({ slug: "emoxypine", updated: "2026-12-11", name: "Emoxypine", aliases: ["Mexidol", "Emoxypine succinate", "Mexicor"], category: "nootropic", status: "Approved",
     class: "3-hydroxypyridine antioxidant", developer: "Russian research (1980s)", tags: ["antioxidant", "anxiolytic", "neuroprotection"],
     summary: "A Russian antioxidant drug prescribed for anxiety, stroke and alcohol withdrawal. It is widely used there but barely known or studied elsewhere.",
     names: "Sold in Russia and neighboring countries as Mexidol (succinate salt). Not approved in the US or the EU.",
@@ -66,10 +66,10 @@
     t: [
       { title: "EPICA: Mexidol in acute and early recovery ischemic stroke", evidence: "human rct", meta: ["150 patients aged 40–79 with hemispheric ischemic stroke", "emoxypine succinate 500 mg a day by IV infusion for 10 days, then 125 mg three times a day by mouth for 8 weeks, or placebo on the same schedule", "about 10 weeks", "randomized, double-blind, multicentre, placebo-controlled"], body: "At the end of treatment, modified Rankin and NIHSS scores were lower with Mexidol (p = 0.04 and p = 0.035), and more patients scored 0–2 on the Rankin scale. Side effect rates did not differ.", note: "Russian-language, small for a stroke trial, and with modest p-values on several outcomes. It has not been replicated outside Russia.", refs: [527] },
     ],
-    k: [["Route", "Oral or injection"], ["Half-life", "About 2–3 hours"], ["Metabolism", "Liver, glucuronidation"], ["Excretion", "Urine"]], ke: "human obs",
+    k: [["Route", "Oral or injection"], ["Half-life", "About 2 to 2.6 hours after oral dosing"], ["Metabolism", "Liver, by glucuronide conjugation; five metabolites, one of them active"], ["Excretion", "Mainly urine, mostly as metabolites with little unchanged drug; most is excreted in the first 4 hours"]], ke: "established", kr: [4140],
     related: ["semax", "selank"] });
 
-  A.add({ slug: "fladrafinil", updated: "2026-10-17", name: "Fladrafinil", aliases: ["CRL-40,941", "Fluorafinil"], category: "nootropic", status: "Research only",
+  A.add({ slug: "fladrafinil", updated: "2026-12-11", name: "Fladrafinil", aliases: ["CRL-40,941", "Fluorafinil"], category: "nootropic", status: "Research only",
     class: "Modafinil analog (eugeroic)", developer: "Laboratoire L. Lafon (1970s)", tags: ["eugeroic", "wakefulness", "modafinil analog"],
     summary: "A bis-fluorinated analog of adrafinil, related to modafinil. It was never developed as a drug. The only human data come from an anti-doping excretion study, with no safety or efficacy testing.",
     names: "Synthesized by Lafon alongside adrafinil and modafinil. Never developed. Sold online as a research chemical.",
@@ -79,7 +79,7 @@
       ["Sport", "high", "Prohibited in competition by WADA as a class S6 stimulant", "established", "Anti-doping labs have published urine and blood detection methods after controlled human dosing.", [528]], vendor],
     a: [["Wakefulness", "animal", "Wake-promoting in animals; may be partly a prodrug like adrafinil"]],
     t: [], noTrials: "It has never been tested for safety or effect in humans. The only human data are from an anti-doping excretion study, which showed it is converted to flmodafinil.", noTrialsRefs: [528],
-    k: [["Route", "Oral"], ["Half-life", NE], ["Metabolism", NE]], ke: "unknown",
+    k: [["Route", "Oral"], ["Time to peak", "Slightly later than flmodafinil, because it is first converted to it"], ["Half-life", "Not established; detection windows in urine and blood are long"], ["Metabolism", "Acts as a prodrug of flmodafinil; metabolites include flmodafinil acid and flmodafinil sulfone"], ["Excretion", "Urine; after 20 mg, peak urine levels of the intact drug were about 52 to 111 ng/mL"]], ke: "human obs", kr: [4148], kn: "Based on six volunteers given 20 mg in an anti-doping study; peak blood levels of fladrafinil were about 11 to 35 ng/mL.",
     related: ["phenylpiracetam", "bromantane"] });
 
   A.add({ slug: "adamax", name: "Adamax", aliases: ["Adamantane-Semax"], category: "nootropic", status: "Research only",
@@ -185,7 +185,7 @@
     k: [["Route", "Oral"], ["Half-life", "Longer than TRH"], ["Excretion", "Urine"]], ke: "established",
     related: ["semax"] });
 
-  A.add({ slug: "phenibut", updated: "2026-10-17", name: "Phenibut", aliases: ["β-Phenyl-GABA", "Anvifen", "Noofen"], category: "nootropic", status: "Approved",
+  A.add({ slug: "phenibut", updated: "2026-12-11", name: "Phenibut", aliases: ["β-Phenyl-GABA", "Anvifen", "Noofen"], category: "nootropic", status: "Approved",
     class: "GABA-B agonist (GABA analog)", developer: "Soviet research (1960s)", tags: ["GABA-B", "anxiety", "dependence"],
     summary: "A Soviet-era anxiety and sleep drug that acts like baclofen. Tolerance and dependence develop quickly, and withdrawal can be severe.",
     names: "Prescribed in Russia and some Eastern European countries for anxiety and insomnia. It is sold as a supplement in the US despite FDA warnings, and is a controlled substance in Australia and several European countries.",
@@ -200,10 +200,10 @@
       { title: "Systematic review of phenibut toxicity and withdrawal cases", evidence: "human obs", meta: ["62 cases from 36 reports; 80.7% male, mean age 30.9", "phenibut, mostly bought online (86.8%), often with other drugs (63.2%)", "case reports to early 2022", "systematic review of case reports"], body: "Of the toxicity cases, 48.7% needed intubation. Withdrawal cases (95.7% daily users) showed anxiety, agitation, insomnia and psychosis, and 69.6% needed several medicines. Mean hospital stay was 5.0 days for toxicity and 7.7 days for withdrawal.", note: "Case reports select for severe presentations. A separate review of 22 withdrawal cases found that signs can mimic serotonin or neuroleptic malignant syndrome.", refs: [540, 543] },
       { title: "Phenibut calls to a regional poison centre (Minnesota)", evidence: "human obs", meta: ["56 exposure calls, 85.7% in the last 5 years", "phenibut, with co-ingestants in 35.7%", "2000–2018", "retrospective poison-centre series"], body: "Over half had CNS effects and 10.7% had withdrawal concerns. 48% used it recreationally and 23% for anxiety. 11 patients (19.6%) were intubated, and no deaths were attributed to phenibut.", refs: [542] },
     ],
-    k: [["Route", "Oral"], ["Onset", "Slow; peak effects after several hours"], ["Half-life", "About 5 hours"], ["Excretion", "Mostly unchanged in urine"]], ke: "human obs",
+    k: [["Route", "Oral"], ["Time to peak", "Not stated in the Russian label"], ["Half-life", "Not stated in the Russian label"], ["Metabolism", "Mostly in the liver (80 to 95%); the metabolites are inactive"], ["Brain penetration", "Yes, but only about 0.1% of a dose reaches brain tissue"], ["Excretion", "Kidney excretion starts about 3 hours after a dose; only about 5% is unchanged, with some in bile"]], ke: "established", kr: [4135, 4136], kn: "Phenibut does not accumulate in the label's account. Half-lives quoted elsewhere were not verified here.",
     related: ["picamilon", "selank"] });
 
-  A.add({ slug: "picamilon", updated: "2026-10-17", name: "Picamilon", aliases: ["Nicotinoyl-GABA", "Pikamilon"], category: "nootropic", status: "Approved",
+  A.add({ slug: "picamilon", updated: "2026-12-11", name: "Picamilon", aliases: ["Nicotinoyl-GABA", "Pikamilon"], category: "nootropic", status: "Approved",
     class: "GABA–niacin conjugate", developer: "Soviet research (1960s–70s)", tags: ["GABA", "niacin", "anxiety"],
     summary: "GABA bonded to niacin, designed to cross into the brain and release GABA. Prescribed in Russia; the FDA says it is not a lawful supplement ingredient.",
     names: "Prescribed in Russia for anxiety, migraine and cerebrovascular conditions. In 2015 the FDA said it does not qualify as a dietary ingredient.",
@@ -214,7 +214,7 @@
     t: [
       { title: "Picamilon in chronic cerebral ischemia, two regimens", evidence: "human obs", meta: ["44 patients aged 46–67 with stage I chronic cerebral ischemia", "picamilon 50 mg three times a day by mouth for 60 days, or 100 mg IM for 10 days then 50 mg three times a day for 50 days", "60 days, with follow-up 1.5 months later", "open-label randomized comparison of two picamilon regimens; no placebo"], body: "MoCA scores, neurological scale scores and sleep improved over time in both groups. Tolerability was rated good in 98% and adverse events were under 8.6%.", note: "There was no placebo or untreated control, so the improvements cannot be credited to the drug. 'Chronic cerebral ischemia' is a diagnosis used mainly in Russian practice.", refs: [544] },
     ],
-    k: [["Route", "Oral"], ["Half-life", NE], ["Metabolism", "Hydrolyzed to GABA and niacin"]], ke: "human obs",
+    k: [["Route", "Oral (also injected)"], ["Bioavailability", "About 50 to 88%"], ["Half-life", "About 30 minutes"], ["Metabolism", "Not described in the Russian label"], ["Brain penetration", "Yes; crosses the blood-brain barrier and stays in tissues for a long time"], ["Excretion", "Mainly by the kidneys, largely unchanged"]], ke: "established", kr: [4137, 4138, 4139], kn: "The label's half-life and bioavailability match an older rat study, so they may not reflect humans. Vidal lists the registration as expired on 31.12.2025.",
     related: ["phenibut"] });
 
   A.add({ slug: "methylene-blue", updated: "2026-12-11", name: "Methylene Blue", aliases: ["Methylthioninium chloride", "ProvayBlue"], category: "nootropic", status: "Approved",

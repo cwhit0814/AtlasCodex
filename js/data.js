@@ -668,7 +668,7 @@ window.ATLAS = {
       slug: "selank", type: "compound", name: "Selank",
       aliases: ["TP-7"], category: "nootropic", status: "Approved",
       class: "Synthetic analog of tuftsin", developer: "Institute of Molecular Genetics, Russian Academy of Sciences",
-      added: "2026-04-02", updated: "2026-10-17",
+      added: "2026-04-02", updated: "2026-12-11",
       tags: ["anxiolytic", "tuftsin", "intranasal"],
       summary: "A heptapeptide derived from the immunomodulatory peptide tuftsin. It is registered in Russia as an anxiolytic nasal spray.",
       names: "Registered in Russia as an anxiolytic nasal spray. It is not approved by the FDA or EMA, so the \"Approved\" status here applies to Russia only.",

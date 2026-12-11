@@ -143,12 +143,15 @@
       note: "The label limits use to one dose per 24 hours and eight doses per month." },
 
     /* ------------------------------------------------------------ nootropics */
-    selank: { evidence: "animal", rows: [
+    selank: { evidence: "established", refs: [4141], rows: [
       ["Route", "Intranasal"],
-      ["Bioavailability", "Reaches the brain after intranasal dosing in animals"],
-      ["Half-life", "Minutes in blood; effects are reported to outlast plasma levels"],
-      ["Metabolism", "Peptidase cleavage into shorter active fragments"],
-      ["Excretion", NE] ] },
+      ["Bioavailability", "About 93% by the nasal route"],
+      ["Time to peak", "Appears in blood within about 30 seconds"],
+      ["Half-life", "Blood levels fall away within about 5 minutes"],
+      ["Metabolism", "Broken down quickly by tissue peptidases; no metabolites were detected after nasal use"],
+      ["Brain penetration", "Yes; reaches brain tissue and spreads to organs"],
+      ["Excretion", "Neither the drug nor its metabolites were found in urine"] ],
+      note: "The label does not say which species or study its numbers come from, and I found no independent human data." },
     semax: { evidence: "animal", refs: [19], rows: [
       ["Route", "Intranasal"],
       ["Bioavailability", "Reaches the brain after intranasal dosing in animals"],
@@ -168,37 +171,41 @@
       ["Half-life", "About 5 hours in plasma; about 8.5 hours in cerebrospinal fluid"],
       ["Metabolism", "Not metabolized"],
       ["Excretion", "Almost entirely unchanged in urine. Dose adjustment is needed in kidney impairment"] ] },
-    aniracetam: { evidence: "human obs", rows: [
+    aniracetam: { evidence: "human obs", refs: [4117, 4118, 4119, 4120], rows: [
       ["Route", "Oral"],
-      ["Bioavailability", "About 0.2% as the parent drug"],
-      ["Half-life", "Under an hour for the parent drug"],
-      ["Metabolism", "Extensive first-pass metabolism to N-anisoyl-GABA, p-anisic acid and 2-pyrrolidinone"],
-      ["Excretion", "Mainly urine as metabolites"] ],
+      ["Bioavailability", "Very low as the parent drug (about 0.2% reached the bloodstream in an early report); a 400 mg dose gave peaks of only about 9 ng/mL"],
+      ["Time to peak", "About 0.4 hours for the parent drug"],
+      ["Half-life", "About 0.5 hours for the parent drug"],
+      ["Metabolism", "Extensive first-pass metabolism; N-anisoyl-GABA is the main metabolite in humans, with p-anisic acid and 2-pyrrolidinone also formed in rats"],
+      ["Excretion", "Mainly urine, as metabolites"] ],
       note: "Because so little parent drug survives, its metabolites probably account for much of any effect after oral dosing." },
-    oxiracetam: { evidence: "human obs", rows: [
+    oxiracetam: { evidence: "human obs", refs: [4121, 4122, 4123, 4124], rows: [
       ["Route", "Oral or intravenous"],
-      ["Bioavailability", "Roughly 55–80% oral"],
-      ["Half-life", "About 8 hours in healthy adults; much longer in kidney impairment"],
+      ["Bioavailability", "High: about 84% of an oral dose was recovered unchanged in urine within 24 hours (small elderly study)"],
+      ["Time to peak", "About 1 to 3 hours; food delays it"],
+      ["Half-life", "About 8 hours in healthy adults, about 12 hours in older people, and 11 to 68 hours in kidney impairment"],
       ["Metabolism", "Little or none"],
-      ["Excretion", "Mainly unchanged in urine"] ] },
-    pramiracetam: { evidence: "human obs", rows: [
+      ["Excretion", "Mainly unchanged in urine (in a study of the pure S form, about 55% in urine and 36% in feces)"] ] },
+    pramiracetam: { evidence: "human obs", refs: [4125, 4126], rows: [
       ["Route", "Oral"],
-      ["Time to peak", "About 2–3 hours"],
-      ["Half-life", "Roughly 5–6 hours"],
+      ["Time to peak", "About 2 to 3 hours"],
+      ["Half-life", "About 4.5 to 6.5 hours (varies widely between people, 2 to 8 hours)"],
       ["Metabolism", "Not well characterized"],
-      ["Excretion", "Not well characterized"] ] },
-    phenylpiracetam: { evidence: "established", rows: [
+      ["Excretion", "Partly kidney; renal clearance is roughly 40 to 60% of total clearance"] ] },
+    phenylpiracetam: { evidence: "established", refs: [4127], rows: [
       ["Route", "Oral"],
       ["Bioavailability", "About 100%"],
       ["Time to peak", "About 1 hour"],
-      ["Half-life", "About 3–5 hours"],
+      ["Half-life", "About 3 to 5 hours"],
       ["Metabolism", "Not metabolized"],
-      ["Excretion", "Unchanged, about 40% in urine and the remainder in bile and sweat (per Russian labeling)"] ] },
-    nefiracetam: { evidence: "human obs", rows: [
+      ["Brain penetration", "Yes; crosses the blood-brain barrier readily"],
+      ["Excretion", "Unchanged, about 40% in urine and the remainder in bile and sweat"] ] },
+    nefiracetam: { evidence: "human obs", refs: [4128, 4129, 4130], rows: [
       ["Route", "Oral"],
-      ["Half-life", "Roughly 3–5 hours"],
-      ["Metabolism", "Hepatic hydroxylation"],
-      ["Excretion", "Mainly urine as metabolites"] ] },
+      ["Time to peak", "About 1.5 to 2 hours; food delays absorption"],
+      ["Half-life", "About 3 to 5 hours"],
+      ["Metabolism", "Liver; hydroxylation of the pyrrolidine ring and ring opening, giving three main metabolites"],
+      ["Excretion", "Mainly urine, largely as metabolites; only about 5% is unchanged, and almost none appears in feces"] ] },
     "prl-8-53": { evidence: "unknown", rows: [
       ["Route", "Oral (single 5 mg dose in the only human study)"],
       ["Bioavailability", NE],
@@ -336,24 +343,27 @@
       ["Half-life", NE],
       ["Metabolism", NE],
       ["Excretion", NE] ] },
-    isrib: { evidence: "unknown", rows: [
-      ["Route", "Animal studies only; no human use has been published"],
+    isrib: { evidence: "animal", refs: [4147], rows: [
+      ["Route", "Injection (intraperitoneal) in mouse studies; no human use published"],
       ["Bioavailability", NE],
-      ["Half-life", NE],
-      ["Metabolism", NE],
-      ["Excretion", NE] ] },
-    "j-147": { evidence: "unknown", rows: [
-      ["Route", "Animal studies only; a phase 1 trial is registered but unpublished"],
-      ["Bioavailability", NE],
-      ["Half-life", NE],
-      ["Metabolism", NE],
-      ["Excretion", NE] ] },
-    "cms-121": { evidence: "unknown", rows: [
-      ["Route", "Not established; the only human data are an unreviewed preprint"],
-      ["Bioavailability", NE],
-      ["Half-life", NE],
-      ["Metabolism", NE],
-      ["Excretion", NE] ] },
+      ["Half-life", "About 8 hours in mouse plasma; not established in humans"],
+      ["Metabolism", "Not established"],
+      ["Brain penetration", "Yes in mice; crosses the blood-brain barrier and equilibrates quickly"],
+      ["Excretion", "Not established"] ] },
+    "j-147": { evidence: "animal", refs: [4144, 4145], rows: [
+      ["Route", "Oral in mouse studies; no human data published (a phase 1 trial is registered)"],
+      ["Bioavailability", "About 28% in mice; not established in humans"],
+      ["Half-life", "About 1.5 hours in mouse plasma and 2.5 hours in mouse brain; not established in humans"],
+      ["Metabolism", "Oxidative metabolites in human and mouse liver microsomes; not converted to aromatic amines or hydrazines (lab study)"],
+      ["Brain penetration", "Yes in mice; brain level about half the blood level"],
+      ["Excretion", "Not established"] ] },
+    "cms-121": { evidence: "human rct", refs: [4146], rows: [
+      ["Route", "Oral, taken with food in the phase 1 study"],
+      ["Bioavailability", "Not reported; exposure was about 50% higher after food"],
+      ["Half-life", "Longer in older adults than in young adults (values not given in the abstract)"],
+      ["Metabolism", "Several metabolites; the C2 metabolite makes up most of the circulating drug-related material"],
+      ["Excretion", "Urinary excretion of metabolites was minimal, so urine is not a major route"] ],
+      note: "These data are from an unreviewed preprint of a phase 1 trial in healthy volunteers." },
     acd856: { evidence: "human rct", refs: [3333, 3334], rows: [
       ["Route", "Oral solution in the multiple-dose study; oral and intravenous microdose in the single-dose study"],
       ["Bioavailability", "Almost complete after oral dosing, measured against an intravenous microdose"],
@@ -382,16 +392,20 @@
       ["Metabolism", "Liver, to androsterone and etiocholanolone. Converted to estradiol by aromatase and to DHT by 5α-reductase"],
       ["Excretion", "About 90% in urine as glucuronide and sulfate conjugates"] ],
       note: "An ester only controls how slowly testosterone is released from the injection site. Once freed, the hormone is identical whatever the ester." },
-    masteron: { evidence: "anecdotal", rows: [
+    masteron: { evidence: "human obs", refs: [4162], rows: [
+      ["Route", "Intramuscular injection (propionate or enanthate esters)"],
+      ["Half-life", "Not established; no human pharmacokinetic study has been published"],
+      ["Metabolism", "Liver; main urinary metabolite is 3α-hydroxy-2α-methyl-5α-androstan-17-one"],
+      ["Excretion", "Urine as glucuronide and sulfate conjugates"],
+      ["Detection window", "Urine: up to 29 days (glucuronide marker) or 24 days (sulfate marker) in excretion studies"] ],
+      note: "The only human data are doping-control excretion studies; the earlier ester half-life estimates have no source and were removed." },
+    equipoise: { evidence: "animal", refs: [4163, 4164], rows: [
       ["Route", "Intramuscular injection"],
-      ["Half-life", "Propionate: roughly 2 days. Enanthate: roughly 5 days. Both are estimates from ester chemistry, not human studies"],
-      ["Metabolism", "Hepatic; not aromatized and not further 5α-reduced"],
-      ["Excretion", "Urine as conjugated metabolites"] ] },
-    equipoise: { evidence: "anecdotal", rows: [
-      ["Route", "Intramuscular injection"],
-      ["Half-life", "Roughly 14 days for the undecylenate ester; an estimate, not a human measurement"],
-      ["Metabolism", "Hepatic; partly aromatized to an estrogen and 5α-reduced to a weak androgen"],
-      ["Excretion", "Urine. Metabolites are detectable in doping tests for months after the last dose"] ] },
+      ["Half-life", "Not established; no human or published pharmacokinetic half-life for the undecylenate ester"],
+      ["Metabolism", "Liver; mainly 5β-reduction and conjugation (oral boldenone in men)"],
+      ["Excretion", "Urine, over 95% as stable conjugates (oral boldenone in men)"],
+      ["Detection window", "Calves: boldenone sulfate measurable in urine for 30 days after one intramuscular boldenone undecylenate injection; no equivalent human study"] ],
+      note: "Human data are for oral boldenone, not the injected undecylenate; the injectable detection window is from calves." },
     anavar: { evidence: "established", refs: [79], rows: [
       ["Route", "Oral"],
       ["Bioavailability", "About 97%"],
@@ -400,16 +414,20 @@
       ["Metabolism", "Unusually limited for an oral steroid"],
       ["Excretion", "About 28% excreted unchanged in urine"] ],
       note: "Its relatively small reliance on liver metabolism is part of why it is milder on the liver than other 17α-alkylated steroids." },
-    anadrol: { evidence: "anecdotal", rows: [
+    anadrol: { evidence: "human obs", refs: [4165, 4166, 4167], rows: [
       ["Route", "Oral"],
-      ["Half-life", "Not well characterized; roughly 8–9 hours is commonly cited"],
-      ["Metabolism", "Hepatic"],
-      ["Excretion", "Urine as metabolites"] ] },
-    superdrol: { evidence: "unknown", rows: [
+      ["Time to peak", "About 3.5 hours after a 50 mg dose"],
+      ["Half-life", "Not stated on the FDA label; no verified published figure"],
+      ["Metabolism", "Liver; includes ring-opened (seco) acid metabolites"],
+      ["Excretion", "Urine as metabolites"] ],
+      note: "The FDA label for Anadrol-50 has no pharmacokinetic section; the 8–9 hour half-life that circulates online could not be traced to a source and was removed." },
+    superdrol: { evidence: "human obs", refs: [4168], rows: [
       ["Route", "Oral"],
-      ["Half-life", "Not established; roughly 8 hours is commonly cited without a source"],
-      ["Metabolism", "Hepatic; metabolites characterized by anti-doping labs"],
-      ["Excretion", "Urine as metabolites"] ] }
+      ["Half-life", NE],
+      ["Metabolism", "Liver; at least 15 metabolites (hydroxylated, glucuronide and sulfate conjugates) found in one volunteer"],
+      ["Excretion", "Urine as metabolites"],
+      ["Detection window", "Urine: best marker (a glucuronide) detectable up to 10 days in one volunteer"] ],
+      note: "Evidence is a single-volunteer doping-control study; no pharmacokinetic study exists." },
   };
 
   Object.entries(PK).forEach(([slug, pk]) => {

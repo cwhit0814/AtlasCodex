@@ -14,7 +14,7 @@
       slug: "tak-653", type: "compound", name: "TAK-653",
       aliases: ["Osavampator", "NBI-1065845"], category: "nootropic", status: "Investigational",
       class: "AMPA receptor positive allosteric modulator", developer: "Takeda; licensed to Neurocrine Biosciences",
-      added: "2026-10-06", updated: "2026-10-17",
+      added: "2026-10-06", updated: "2026-12-11",
       tags: ["AMPA", "ampakine", "depression", "cognition"],
       summary: "An AMPA receptor potentiator designed to boost glutamate signaling without directly switching the receptor on. It is in clinical development as an add-on treatment for depression.",
       names: "Discovered by Takeda as TAK-653 and licensed to Neurocrine Biosciences, which develops it as NBI-1065845 (INN osavampator) as an add-on treatment for major depressive disorder. It is not approved anywhere. Material sold online is unregulated research chemical.",
@@ -37,9 +37,15 @@
         { title: "SAVITRI: osavampator (TAK-653 / NBI-1065845) in major depression", evidence: "human rct", meta: ["183 adults with major depressive disorder and an inadequate response to current antidepressants", "low-dose or high-dose osavampator once daily by mouth, or placebo (dose amounts not given in the registry or the topline release)", "56 days, primary endpoint at day 28", "randomized, double-blind, placebo-controlled phase 2 (NCT05203341)"], body: "One dose beat placebo on MADRS by 4.3 points at day 28 (p = 0.016) and 7.5 points at day 56 (p = 0.002). The other dose showed a non-significant trend (−3.0 and −3.6). Headache was the most common adverse event, with no serious adverse events reported.", note: "Sponsor topline data, not yet a peer-reviewed paper. The lower dose did better than the higher one. Phase 3 adjunctive trials are now recruiting (for example NCT06911112 and NCT06963021).", refs: [518, 519] },
         { title: "CNS effects of TAK-653 in healthy volunteers", evidence: "human rct", meta: ["24 healthy volunteers", "single oral doses of TAK-653 0.5 mg and 6 mg, and placebo", "single-dose sessions, tested 3.5–4 hours after dosing", "randomized, double-blind, placebo-controlled, three-way crossover"], body: "Neither dose changed body sway or subjective drug effects. Both doses raised saccadic peak velocity, and 6 mg improved adaptive tracking. The authors describe a psychostimulant-like profile.", note: "A pharmacodynamic study, not an efficacy trial. Funded by Takeda.", refs: [517] }
       ],
-      pk: { evidence: "human rct", rows: [
-        ["Route", "Oral"], ["Dosing interval", "Once daily in clinical studies"],
-        ["Half-life", "Not published"], ["Metabolism", "Not published"], ["Excretion", "Not published"] ] },
+      pk: { evidence: "human rct", refs: [4142, 4143], rows: [
+        ["Route", "Oral"],
+        ["Dosing interval", "Once daily in clinical studies"],
+        ["Time to peak", "About 1.25 to 5 hours"],
+        ["Half-life", "About 33 to 48 hours"],
+        ["Metabolism", "Not published in detail; it does not induce CYP3A in humans"],
+        ["Brain penetration", "Appears rapid, based on spinal fluid levels in early healthy-volunteer work"],
+        ["Excretion", "Not published"] ],
+        note: "The half-life and peak figures come from the first healthy-volunteer study as summarized in a later paper, not from the original report." },
       related: ["aniracetam", "piracetam", "nsi-189"]
     },
 
@@ -451,7 +457,7 @@
       slug: "aod-9604", type: "compound", name: "AOD-9604",
       aliases: ["Tyr-hGH(177-191)", "Advanced Obesity Drug"], category: "fatloss", status: "Research only",
       class: "Growth hormone fragment analog", developer: "Metabolic Pharmaceuticals (Australia)",
-      added: "2026-10-06", updated: "2026-10-17",
+      added: "2026-10-06", updated: "2026-12-11",
       tags: ["GH fragment", "lipolysis", "peptide"],
       summary: "A fragment of growth hormone designed to keep its fat-burning effect without its other effects. It failed to beat placebo in a large phase 2b weight-loss trial and development stopped.",
       names: "Developed by Metabolic Pharmaceuticals as an obesity drug. After the phase 2b trial failed in 2007, the company stopped developing it for obesity. It is still sold by peptide vendors and compounding pharmacies.",
@@ -477,9 +483,13 @@
         { title: "Oral dosing in rodents and in rodent and human adipose tissue", evidence: "animal", meta: ["ob/ob obese mice, obese Zucker rats, and isolated adipose tissue from obese rodents and humans", "AOD-9401 orally for 20-30 days, or applied to tissue in vitro", "up to 30 days", "controlled animal and ex vivo experiments"], body: "Oral treatment slowed body weight gain from day 16 without changing food intake, reduced lipogenic and raised lipolytic activity in adipose tissue, and raised energy expenditure and fat oxidation acutely. Adipocyte diameter fell from about 110 to 80 µm in Zucker rats. Unlike intact growth hormone, it did not induce insulin resistance or glucose intolerance.", note: "This preclinical package is why the compound went into trials, and it predicted the one thing that held up in humans: no effect on glucose or IGF-1. The fat loss did not transfer.", refs: [346, 347] },
         { title: "Does not interfere with the WADA GH isoform test", evidence: "human obs", meta: ["laboratory analysis", "AOD-9604", "not applicable", "analytical validation study"], body: "AOD-9604 does not influence the WADA human GH isoform immunoassay.", note: "Narrow but factual: a positive GH isoform test cannot be explained by AOD-9604 use, and AOD-9604 use is not detected by it.", refs: [351] }
       ],
-      pk: { evidence: "human rct", rows: [
-        ["Route", "Oral in obesity trials; injection in informal use"], ["Bioavailability", "Not published"],
-        ["Half-life", "Short, as for other small peptides"], ["Metabolism", "Proteolysis"], ["Excretion", "Not published"] ] },
+      pk: { evidence: "animal", refs: [4114, 4115], rows: [
+        ["Route", "Oral and intravenous in the obesity trials; injection in informal use"],
+        ["Bioavailability", "Not published for humans; high in pigs, though the estimate was unreliable"],
+        ["Half-life", "Not established in humans; about 3 minutes after an intravenous dose in pigs"],
+        ["Metabolism", "Broken into smaller peptides (shown in human serum in the lab)"],
+        ["Excretion", "Not published"] ],
+        note: "FDA reviewers found no human pharmacokinetic studies of AOD-9604 by any route." },
       related: ["growth-hormone", "5-amino-1mq"]
     },
 
