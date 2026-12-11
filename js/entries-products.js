@@ -22,7 +22,7 @@
       ["Evidence base", "high", "No ingredient has controlled human data in the injected form sold here", "established", "BPC-157's human record is three uncontrolled studies totaling 30 people. Thymosin β4 trials used the full-length protein in eye drops, gel or IV infusion, not the fragment. GHK-Cu trials were topical.", [603, 606, 610, 612]]],
     a: [["BPC-157", "animal", "Tissue repair and angiogenesis in rodent injury models"], ["GHK-Cu", "in vitro", "Collagen and glycosaminoglycan synthesis in skin cells"], ["TB-500", "animal", "Cell migration and wound repair via actin regulation"]],
     t: [], noTrials: "The blend has never been tested in humans. No ingredient has a controlled human trial in the injected form sold here: BPC-157's human studies are uncontrolled, the thymosin β4 trials used the full-length protein rather than the TB-500 fragment, and the GHK-Cu trials were topical.", noTrialsRefs: [603, 606, 610, 612],
-    k: [["Route", "Subcutaneous injection (informal)"], ["Components", "Each peptide keeps its own pharmacokinetics; BPC-157 has a plasma half-life under 30 minutes in animals"], ["Half-life", NE]], ke: "animal",
+    k: [["Route", "Subcutaneous injection (informal)"], ["The blend itself", "No pharmacokinetic study of the mixture has been published. Each part behaves as it does on its own, so a blend has no single half-life"], ["BPC-157", "Under 30 minutes in plasma in rats and dogs"], ["GHK-Cu", "Not established; small peptides like this are typically degraded in plasma within minutes"], ["TB-500", "Not established in humans"]], ke: "animal", kr: [73, 13, 4228, 4229, 610], kn: "Every figure here is the part's own, measured on that part alone and carried over with its source.",
     related: ["bpc-157", "ghk-cu", "tb-500", "klow"], updated: "2026-10-17" });
 
   A.add({ slug: "klow", name: "KLOW", aliases: ["KLOW blend", "GLOW + KPV"], category: "blends", parts: ["bpc-157", "ghk-cu", "tb-500", "kpv"], status: "Research only",
@@ -35,7 +35,7 @@
       ["Evidence base", "high", "No ingredient has controlled human data in the injected form sold here, and KPV has never been given to a human", "established", "KPV's evidence is mouse colitis models. The other three ingredients are as for GLOW.", [603, 610, 639]]],
     a: [["KPV", "animal", "Anti-inflammatory effects in mouse colitis models"], ["BPC-157, GHK-Cu, TB-500", "animal", "As described for GLOW"]],
     t: [], noTrials: "The blend has never been tested in humans, and KPV, the ingredient it adds to GLOW, has only been studied in mice and cells.", noTrialsRefs: [639],
-    k: [["Route", "Subcutaneous injection (informal)"], ["Components", "Each peptide keeps its own pharmacokinetics"], ["Half-life", NE]], ke: "animal",
+    k: [["Route", "Subcutaneous injection (informal)"], ["The blend itself", "No pharmacokinetic study of the mixture has been published. Each part behaves as it does on its own, so a blend has no single half-life"], ["BPC-157", "Under 30 minutes in plasma in rats and dogs"], ["GHK-Cu", "Not established; small peptides like this are typically degraded in plasma within minutes"], ["TB-500", "Not established in humans"], ["KPV", "Not established"]], ke: "animal", kr: [73, 13, 4228, 4229, 610, 639], kn: "Every figure here is the part's own, measured on that part alone and carried over with its source.",
     related: ["glow", "kpv", "bpc-157"], updated: "2026-10-17" });
 
   // Blends added 2026-10-18 from the Half Nattys catalogue; compositions are as the vendor lists them.
@@ -53,7 +53,7 @@
       ["Evidence base", "high", "IGF-1 LR3 has never been given to humans, and the two GH releasers have only short dosing studies in healthy adults", "established", "", [339, 306, 16]]],
     a: [["IGF-1 LR3", "animal", "Acts on the IGF-1 receptor directly and binds IGF binding proteins poorly, so more of it stays free"], ["Ipamorelin", "human rct", "Releases GH through the ghrelin receptor"], ["CJC-1295 with DAC", "human rct", "Raises GH and IGF-1 for days through the GHRH receptor"]],
     t: [], noTrials: "The blend has never been tested in humans. IGF-1 LR3 has never been given to people in a published study; ipamorelin and CJC-1295 each have short dose-finding studies in healthy adults.", noTrialsRefs: [339, 306, 16],
-    k: [["Route", "Subcutaneous injection (informal)"], ["Components", "CJC-1295 with DAC lasts days; ipamorelin and IGF-1 LR3 act for hours"], ["Half-life", NE]], ke: "human rct",
+    k: [["Route", "Subcutaneous injection (informal)"], ["The blend itself", "No pharmacokinetic study of the mixture has been published. Each part behaves as it does on its own, so a blend has no single half-life"], ["IGF-1 LR3", "Not established in humans; in rats it clears from the blood faster than ordinary IGF-1"], ["Ipamorelin", "About 2 hours intravenous"], ["CJC-1295", "About 5.8–8.1 days (DAC version)"]], ke: "human rct", kr: [4111, 74, 16], kn: "Every figure here is the part's own, measured on that part alone and carried over with its source.",
     related: ["igf-1-lr3", "ipamorelin", "cjc-1295", "ipamorelin-cjc"], added, updated: added });
 
   A.add({ slug: "glow-3", name: "Glow 3.0", aliases: ["Glow 3", "SNAP-8 + KPV + Epithalon + GHK-Cu"], category: "blends", parts: ["snap-8", "kpv", "epitalon", "ghk-cu"], status: "Research only",
@@ -67,7 +67,7 @@
       ["Evidence base", "high", "No ingredient has controlled human data in the injected form sold here", "established", "KPV has only mouse data, and epithalon's human reports are uncontrolled Russian studies.", [639, 614, 616]]],
     a: [["GHK-Cu", "in vitro", "Collagen and glycosaminoglycan synthesis in skin cells"], ["SNAP-8", "human rct", "A cosmetic peptide that mimics part of the SNARE complex to soften expression lines, studied topically"], ["KPV", "animal", "Anti-inflammatory effects in mouse colitis models"], ["Epithalon", "contested", "Claimed telomerase activation and anti-aging effects from one Russian research school"]],
     t: [], noTrials: "The blend has never been tested in humans, and none of its ingredients has a controlled human trial by injection.", noTrialsRefs: [612, 728, 639, 614],
-    k: [["Route", "Subcutaneous injection (informal)"], ["Components", "Each peptide keeps its own pharmacokinetics"], ["Half-life", NE]], ke: "unknown",
+    k: [["Route", "Subcutaneous injection (informal)"], ["The blend itself", "No pharmacokinetic study of the mixture has been published. Each part behaves as it does on its own, so a blend has no single half-life"], ["SNAP-8", "Not measured"], ["KPV", "Not established"], ["Epitalon", "Not established"], ["GHK-Cu", "Not established; small peptides like this are typically degraded in plasma within minutes"]], ke: "animal", kr: [639, 4230, 13], kn: "Every figure here is the part's own, measured on that part alone and carried over with its source.",
     related: ["glow", "klow", "ghk-cu", "snap-8", "epitalon", "kpv"], added, updated: added });
 
   A.add({ slug: "ipamorelin-cjc", name: "Ipamorelin + CJC-1295", aliases: ["Ipamorelin/CJC-1295 with DAC", "Ipa/CJC"], category: "blends", parts: ["ipamorelin", "cjc-1295"], status: "Research only",
@@ -81,7 +81,7 @@
       ["Evidence base", "high", "Neither ingredient has a trial longer than a few weeks", "established", "", [16, 306, 308]]],
     a: [["Ipamorelin", "human rct", "Releases GH through the ghrelin receptor"], ["CJC-1295 with DAC", "human rct", "Raises GH and IGF-1 for days through the GHRH receptor; GH pulses persist"]],
     t: [], noTrials: "The pair has never been tested together. Each ingredient has short dose-finding studies in healthy adults.", noTrialsRefs: [306, 16, 308],
-    k: [["Route", "Subcutaneous injection (informal)"], ["Components", "CJC-1295 with DAC lasts days; ipamorelin acts for hours"], ["Half-life", NE]], ke: "human rct",
+    k: [["Route", "Subcutaneous injection (informal)"], ["The blend itself", "No pharmacokinetic study of the mixture has been published. Each part behaves as it does on its own, so a blend has no single half-life"], ["Ipamorelin", "About 2 hours intravenous"], ["CJC-1295", "About 5.8–8.1 days (DAC version)"]], ke: "human rct", kr: [74, 16], kn: "Every figure here is the part's own, measured on that part alone and carried over with its source.",
     related: ["ipamorelin", "cjc-1295", "mod-grf-1-29", "grow", "ipamorelin-tesamorelin"], added, updated: added });
 
   A.add({ slug: "ipamorelin-tesamorelin", name: "Ipamorelin + Tesamorelin", aliases: ["Ipamorelin/Tesamorelin", "Ipa/Tesa"], category: "blends", parts: ["ipamorelin", "tesamorelin"], status: "Research only",
@@ -94,7 +94,7 @@
       ["Hypersensitivity", "low", "Tesamorelin caused reactions such as itching, flushing or rash in 4% of trial patients", "human rct", "", [336]], vendor],
     a: [["Tesamorelin", "human rct", "A stabilized GHRH analog that raises GH and IGF-1 and reduced visceral fat in phase 3 trials"], ["Ipamorelin", "human rct", "Releases GH through the ghrelin receptor"]],
     t: [], noTrials: "The pair has never been tested together. Tesamorelin alone was tested at 2 mg daily in phase 3 trials in HIV-associated abdominal fat; ipamorelin has short pharmacology studies.", noTrialsRefs: [331, 332, 306],
-    k: [["Route", "Subcutaneous injection (informal)"], ["Components", "Each peptide keeps its own pharmacokinetics"], ["Half-life", NE]], ke: "human rct",
+    k: [["Route", "Subcutaneous injection (informal)"], ["The blend itself", "No pharmacokinetic study of the mixture has been published. Each part behaves as it does on its own, so a blend has no single half-life"], ["Ipamorelin", "About 2 hours intravenous"], ["Tesamorelin", "About 8 minutes (Egrifta SV); about 11 minutes (Egrifta WR)"]], ke: "established", kr: [74, 335, 336], kn: "Every figure here is the part's own, measured on that part alone and carried over with its source.",
     related: ["tesamorelin", "ipamorelin", "ipamorelin-cjc"], added, updated: added });
 
   A.add({ slug: "cag-mots-c", name: "Cagrilintide + MOTS-c", aliases: ["CAG + MOTS-c"], category: "blends", parts: ["cagrilintide", "mots-c"], status: "Research only",
@@ -107,7 +107,7 @@
       ["Evidence base", "high", "MOTS-c has never been tested as a treatment in humans", "established", "Its evidence is injection studies in mice, with measurements only in human exercise samples.", [437, 438]], vendor],
     a: [["Cagrilintide", "human rct", "A long-acting amylin analog that reduces appetite; trialed weekly, alone and with semaglutide"], ["MOTS-c", "animal", "Improved insulin sensitivity and exercise capacity in mice"]],
     t: [], noTrials: "The pair has never been tested together. Cagrilintide has phase 2 and phase 3 trials as a weekly injection; MOTS-c has only mouse studies.", noTrialsRefs: [414, 415, 437],
-    k: [["Route", "Subcutaneous injection (informal)"], ["Components", "Cagrilintide was trialed once weekly; MOTS-c has no human pharmacokinetic data"], ["Half-life", NE]], ke: "unknown",
+    k: [["Route", "Subcutaneous injection (informal)"], ["The blend itself", "No pharmacokinetic study of the mixture has been published. Each part behaves as it does on its own, so a blend has no single half-life"], ["Cagrilintide", "About 7-8 days (159-195 hours)"], ["MOTS-c", "Not established in humans"]], ke: "human rct", kr: [4200, 4201, 20], kn: "Every figure here is the part's own, measured on that part alone and carried over with its source.",
     related: ["cagrilintide", "mots-c", "semaglutide"], added, updated: added });
 
   A.add({ slug: "wolverine", name: "Wolverine (BPC-157 + TB-500)", aliases: ["Wolverine stack", "BPC-157 + TB-500 blend"], category: "blends", parts: ["bpc-157", "tb-500"], status: "Research only",
@@ -120,7 +120,7 @@
       ["Evidence base", "high", "Neither ingredient has controlled human data in the form sold here", "established", "BPC-157's human record is uncontrolled studies totaling about 30 people. Thymosin β4 trials used the full-length protein in eye drops or gel.", [603, 606]]],
     a: [["BPC-157", "animal", "Tissue repair and angiogenesis in rodent injury models"], ["TB-500", "animal", "Cell migration and wound repair via actin regulation"]],
     t: [], noTrials: "The combination has never been tested in humans. BPC-157's human studies are uncontrolled, and the thymosin β4 trials used the full-length protein rather than the TB-500 fragment. Neither has been studied as a nasal spray.", noTrialsRefs: [603, 606],
-    k: [["Route", "Subcutaneous injection or nasal spray (informal)"], ["Components", "BPC-157 has a plasma half-life under 30 minutes in animals"], ["Half-life", NE]], ke: "animal",
+    k: [["Route", "Subcutaneous injection or nasal spray (informal)"], ["The blend itself", "No pharmacokinetic study of the mixture has been published. Each part behaves as it does on its own, so a blend has no single half-life"], ["BPC-157", "Under 30 minutes in plasma in rats and dogs"], ["TB-500", "Not established in humans"]], ke: "animal", kr: [73, 4228, 4229, 610], kn: "Every figure here is the part's own, measured on that part alone and carried over with its source.",
     related: ["bpc-157", "tb-500", "glow"], added, updated: added });
 
   A.add({ slug: "semax-selank", name: "Semax + Selank", aliases: ["Semax + Selank blend"], category: "blends", parts: ["semax", "selank"], status: "Research only",
@@ -133,7 +133,7 @@
       ["Evidence base", "moderate", "Each peptide's human data are small Russian studies, several unblinded", "established", "", [500, 501, 502, 503]]],
     a: [["Semax", "human obs", "Studied in Russia for stroke recovery, with rises in BDNF"], ["Selank", "human rct", "Studied in Russia as an add-on for anxiety disorders"]],
     t: [], noTrials: "The pair has never been tested together. Semax's human data are Russian stroke studies, and selank's are small Russian anxiety trials.", noTrialsRefs: [500, 501, 502, 503],
-    k: [["Route", "Nasal spray"], ["Components", "Each peptide keeps its own pharmacokinetics"], ["Half-life", NE]], ke: "unknown",
+    k: [["Route", "Nasal spray"], ["The blend itself", "No pharmacokinetic study of the mixture has been published. Each part behaves as it does on its own, so a blend has no single half-life"], ["Semax", "Minutes in blood; effects on BDNF last many hours"], ["Selank", "Blood levels fall away within about 5 minutes"]], ke: "established", kr: [19, 4141], kn: "Every figure here is the part's own, measured on that part alone and carried over with its source.",
     related: ["semax", "selank", "selank-semax-dihexa", "adamax"], added, updated: added });
 
   A.add({ slug: "selank-semax-dihexa", name: "Selank + Semax + Dihexa", aliases: ["Tri Blend nasal spray", "Nootropic tri-blend"], category: "blends", parts: ["selank", "semax", "dihexa"], status: "Research only",
@@ -146,7 +146,7 @@
       ["Evidence base", "high", "Dihexa has no human data at all, by any route", "established", "", [30]]],
     a: [["Dihexa", "animal", "Potentiates HGF/c-Met signaling and improved memory in rodent models"], ["Semax and selank", "human obs", "As described for the semax and selank blend"]],
     t: [], noTrials: "The blend has never been tested in humans, and dihexa has never been given to a person in a published study.", noTrialsRefs: [30],
-    k: [["Route", "Nasal spray"], ["Components", "Each compound keeps its own pharmacokinetics; dihexa's in humans are unknown"], ["Half-life", NE]], ke: "unknown",
+    k: [["Route", "Nasal spray"], ["The blend itself", "No pharmacokinetic study of the mixture has been published. Each part behaves as it does on its own, so a blend has no single half-life"], ["Selank", "Blood levels fall away within about 5 minutes"], ["Semax", "Minutes in blood; effects on BDNF last many hours"], ["Dihexa", "Not established in humans"]], ke: "established", kr: [4141, 19, 28], kn: "Every figure here is the part's own, measured on that part alone and carried over with its source.",
     related: ["dihexa", "semax", "selank", "semax-selank"], added, updated: added });
 
   A.add({ slug: "oxy-pt", name: "Oxytocin + PT-141", aliases: ["OXY + PT", "Oxytocin + bremelanotide"], category: "blends", parts: ["oxytocin", "bremelanotide"], status: "Research only",
@@ -159,7 +159,7 @@
       ["Blood pressure", "moderate", "Bremelanotide raises blood pressure briefly after each dose", "human rct", "", [24]], vendor],
     a: [["Bremelanotide", "human rct", "A melanocortin agonist approved as an as-needed injection for low sexual desire in premenopausal women"], ["Oxytocin", "human rct", "Studied as a nasal spray for social function, with mixed results"]],
     t: [], noTrials: "The pair has never been tested together. Bremelanotide's approval trials used injection, not a nasal spray; oxytocin's trials were nasal.", noTrialsRefs: [22, 551, 552],
-    k: [["Route", "Nasal spray"], ["Components", "Each peptide keeps its own pharmacokinetics"], ["Half-life", NE]], ke: "unknown",
+    k: [["Route", "Nasal spray"], ["The blend itself", "No pharmacokinetic study of the mixture has been published. Each part behaves as it does on its own, so a blend has no single half-life"], ["Oxytocin", "About 1 to 6 minutes in plasma; shorter in late pregnancy and during breastfeeding"], ["Bremelanotide", "About 2.7 hours"]], ke: "established", kr: [4433, 4434, 24], kn: "Every figure here is the part's own, measured on that part alone and carried over with its source.",
     related: ["oxytocin", "bremelanotide", "melanotan-2"], added, updated: added });
 
   /* ================================================================ Supplies */
@@ -232,7 +232,12 @@
       ...(o.skinRisk === false ? [] : [["Skin irritation", "low", "Any skincare product can irritate sensitive skin; patch-test first", "established"]]), ...(extraRisk || [])],
     a: o.a || [["Claimed effect", "unknown", `Marketed for ${purpose}; there are no independent studies of this product`]],
     t: o.t || [], noTrials: o.noTrials || "There are no independent studies of this product.", noTrialsRefs: o.noTrialsRefs,
-    k: o.k || [["Route", "Topical"], ["Systemic absorption", "Not applicable for typical cosmetic use"]], ke: o.ke || "unknown",
+    /* Pharmacokinetics: nothing has been measured on any of these products, so a table here describes the
+     * active ingredient and says so. The default no longer claims absorption is "not applicable for
+     * cosmetic use", which asserted a conclusion nobody has tested; o.k/ke/kn/kr carry the active's own
+     * cited data where there is any. */
+    k: o.k || [["Route", "Topical"], ["The product itself", "No study of this product has been published"],
+      ["Systemic absorption", "Not measured for a cosmetic applied this way"]], ke: o.ke || "unknown", kn: o.kn, kr: o.kr,
     related: o.related || ["ghk-cu", "throne-thr001", "throne-thr004"].filter((s) => s !== slug), ...(o.added ? { added: o.added } : {}), updated: checked });
 
   const niacinamideAging = (note) => ({ title: "Ingredient evidence: niacinamide 5% for facial aging", evidence: "human rct", meta: ["50 white women with facial photoaging", "5% niacinamide on one half of the face, vehicle on the other, twice daily", "12 weeks", "double-blind, split-face, randomized"], body: "Fine lines, wrinkles, dark spots, red blotchiness and sallowness improved, and elasticity increased on the niacinamide side.", note, refs: [791] });
@@ -244,6 +249,8 @@
     [["Rinse-off limits", "low", "Active ingredients in rinse-off products have limited contact time with skin", "established"],
       ["Fragrance", "low", "Contains an unnamed essential oil blend; essential oils are a common cause of contact allergy", "established"]],
     { formula: "distilled water, activated charcoal, GHK-Cu, ascorbic acid, amino acids, hyaluronic acid, lauric acid, castor oil, an essential oil blend, glycerin and sucrose",
+    k: [["Route", "Topical, rinsed off"], ["The product itself", "No study of this product has been published; what is known is about its active, GHK-Cu"], ["Contact time", "A wash-off product leaves the active on the skin briefly, which is less contact than a leave-on serum; the difference has not been measured"], ["Skin penetration", "GHK-Cu crosses intact skin only to a limited extent"], ["Half-life", "Not established for GHK-Cu in people"]],
+    ke: "in vitro", kn: "Replaces the earlier claim that systemic absorption is “not applicable”, which asserted a conclusion no one has tested. The figures here are GHK-Cu's own, carried over with its source.", kr: [13],
       noTrials: "There are no studies of this soap. The peer-reviewed human trials of GHK-Cu are one wound-gel trial in diabetic ulcers and one 13-patient laser-resurfacing study, both with leave-on products. No controlled human data were found for charcoal in cleansers.", noTrialsRefs: [612, 613] });
 
   throne("throne-thr001", "Throne THR001", ["THR001 BHA + Copper Clarity Face Wash", "THR001", "Throne cleanser"], "Facial cleanser (salicylic acid + gluconolactone + niacinamide)",
@@ -283,6 +290,8 @@
       noTrials: "There are no independent studies of this product. The human evidence is for its ingredients in other formulations.",
       t: [niacinamideAging("This is evidence for niacinamide alone, at the same 5% strength as this serum. The trial was sponsor-run (Procter & Gamble), and its vehicle was not this formula."),
         ghkLaser("The objective endpoints were negative; only the unblinded patient questionnaire favored GHK-Cu. It was healing skin after laser, not daily use on intact skin.")],
+    k: [["Route", "Topical, applied to the face"], ["The product itself", "No study of this product has been published; what is known is about its active, GHK-Cu"], ["Skin penetration", "GHK-Cu crosses intact skin only to a limited extent; penetration enhancers and microneedling increase it"], ["Systemic absorption", "Not measured for a cosmetic applied this way"], ["Half-life", "Not established for GHK-Cu in people"]],
+    ke: "in vitro", kn: "Replaces the earlier claim that systemic absorption is “not applicable”, which asserted a conclusion no one has tested. The figures here are GHK-Cu's own, carried over with its source.", kr: [13],
       related: ["ghk-cu", "throne-thr004", "throne-ghk-hair-serum"] });
 
   throne("throne-ghk-hair-serum", "Throne GHK-Cu Hair Serum", ["GHK-Cu + Zinc Thymulin Hair Serum", "Throne scalp serum"], "Leave-in scalp serum (GHK-Cu)",
@@ -292,6 +301,8 @@
     { formula: "water, GHK-Cu, glycerin and hyaluronic acid", tags: ["hair loss", "scalp", "cosmetic"], added: checked,
       a: [["GHK-Cu", "in vitro", "Lengthened human hair follicles in culture and raised dermal papilla cell growth", "The study used isolated follicles and cells; no scalp trial has followed."]],
       noTrials: "There are no studies of this product, and the codex found no controlled human trial of topical GHK-Cu for hair loss. The evidence is one laboratory study of human hair follicles and dermal papilla cells.", noTrialsRefs: [727],
+    k: [["Route", "Topical, left on the scalp"], ["The product itself", "No study of this product has been published; what is known is about its active, GHK-Cu"], ["Skin penetration", "GHK-Cu crosses intact skin only to a limited extent; penetration enhancers and microneedling increase it"], ["Systemic absorption", "Not measured for a cosmetic applied this way"], ["Half-life", "Not established for GHK-Cu in people"]],
+    ke: "in vitro", kn: "Replaces the earlier claim that systemic absorption is “not applicable”, which asserted a conclusion no one has tested. The figures here are GHK-Cu's own, carried over with its source.", kr: [13],
       related: ["ghk-cu", "throne-ptd-dbm-serum", "minoxidil"] });
 
   throne("throne-ptd-dbm-serum", "Throne PTD-DBM Serum", ["THRONE PTD-DBM Hair Serum", "PTD-BDM hair serum"], "Scalp serum (PTD-DBM + methyl vanillate)",
@@ -303,6 +314,8 @@
       a: [["PTD-DBM", "animal", "Blocks CXXC5 from binding Dishevelled, releasing Wnt signaling; sped up hair regrowth in mice"], ["Methyl vanillate", "human obs", "A plant-derived Wnt activator; raised WNT10B expression in scalp biopsies of women with pattern hair loss"]],
       noTrials: "There are no independent studies of this product. PTD-DBM has never been tested in humans.", noTrialsRefs: [726],
       t: [{ title: "Ingredient evidence: methyl vanillate spray in female pattern hair loss", evidence: "human obs", meta: ["20 white women aged 25–57 with Sinclair grade 1–2 pattern hair loss", "alcohol-free spray with 0.2% methyl vanillate", "6 months", "open-label, uncontrolled pilot"], body: "Hair count rose 6% and hair mass index 12% from baseline, and WNT10B expression in scalp biopsies rose 32%. No one stopped because of side effects.", note: "There was no placebo group, so the change can't be separated from chance or seasonal shedding. It tested methyl vanillate alone, and Throne doesn't publish how much its serum contains.", refs: [901] }],
+    k: [["Route", "Topical, left on the scalp"], ["The product itself", "No study of this product has been published; what is known is about its active, PTD-DBM"], ["Skin penetration", "A fluorescent-labelled PTD-DBM was reported to reach cells in mouse skin, but the amount was never measured"], ["Systemic absorption", "No blood levels have been reported"], ["Half-life", "Not measured in any species"]],
+    ke: "animal", kn: "Replaces the earlier claim that systemic absorption is “not applicable”. The cell-penetrating tag exists to carry the peptide into cells, so the question of how much gets in is open rather than settled.", kr: [4306],
       related: ["ptd-dbm", "throne-ghk-hair-serum", "minoxidil"] });
 
   throne("throne-bpc", "Throne BPC", ["THRONE BPC (30 caps)", "BPC-157 arginate capsules"], "Oral capsule (BPC-157 arginate, 500 mcg)",
@@ -320,7 +333,8 @@
       a: [["BPC-157", "animal", "Tissue repair and angiogenesis in rodent injury models, including when given by mouth"], ["Arginate salt", "unknown", "Sold as a more stable salt form for oral use; no human comparison with other forms has been published"]],
       noTrials: "There are no studies of this product. BPC-157's published human record is three uncontrolled studies totaling 30 people.", noTrialsRefs: [603],
       t: [{ title: "Registered trial without results: oral BPC-157 tablets", evidence: "unknown", meta: ["42 healthy volunteers planned (PCO-02, PharmaCotherapia, Zagreb)", "oral 1 mg BPC-157 tablets: single doses of 1, 3 or 6 tablets, then 3 tablets every 8 hours for 2 weeks, against placebo", "registered start October 2015; status unknown", "phase 1, placebo-controlled"], body: "No results have been posted or published.", note: "This is the only registered human study of oral BPC-157, and it is the closest thing to this capsule. Its safety and absorption findings are unknown.", refs: [604] }],
-      k: [["Route", "Oral"], ["Human absorption", "Not published; the only oral human trial never reported"], ["Half-life", NE]], ke: "unknown",
+    k: [["Route", "Oral capsule"], ["The product itself", "No study of this product has been published; what is known is about its active, BPC-157"], ["Oral bioavailability", "Not established: measured in rats and dogs after injection, never established for an oral dose in people"], ["Half-life", "Under 30 minutes in plasma in rats and dogs; not measured in people"], ["Metabolism", "Broken down rapidly into smaller peptides and amino acids in animals"]],
+    ke: "animal", kn: "The arginate salt is sold on the premise that it survives the gut, which no published human measurement supports. Figures are BPC-157's own, from animals, carried over with their source.", kr: [73],
       related: ["bpc-157", "glow"] });
 
   throne("throne-one", "Throne One Microneedling Pen", ["THRONE ONE Advanced Microneedling System", "Throne microneedling pen"], "Home microneedling pen (motorized, adjustable depth)",

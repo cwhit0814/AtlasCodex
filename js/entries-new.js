@@ -349,8 +349,8 @@
       { title: "Strength training in young men", evidence: "human rct", meta: ["57 young men new to resistance training","root extract 300 mg twice daily or placebo","8 weeks","randomized, double-blind, placebo-controlled"], body: "Bench press rose 46.0 kg against 26.4 kg on placebo, with larger arm and chest size gains, a larger testosterone rise (96 against 18 ng/dL) and more fat loss.", note: "Large effects in a small trial of beginners. Treat as unconfirmed.", refs: [844] },
       { title: "Hormones in aging overweight men", evidence: "human rct", meta: ["57 overweight men aged 40 to 70 with mild fatigue","Shoden extract (21 mg withanolide glycosides daily) or placebo","8 weeks per arm","randomized, double-blind, crossover"], body: "DHEA-S rose 18% and testosterone 14.7% more than on placebo. Fatigue, vigor and sexual well-being did not differ from placebo.", refs: [845] }
     ],
-    k: [["Route","Oral"],["Bioavailability","Not established in humans"],["Half-life","Not established in humans"],["Metabolism","Not established in humans"],["Excretion","Not established in humans"]],
-    ke: "unknown",
+    k: [["Route", "Oral"], ["What was measured", "Individual withanolides in blood (withaferin A, withanolide A, withanoside IV, 12-deoxywithastramonolide), not the whole extract"], ["Time to peak", "About 1–1.6 hours for those markers (single 400–500 mg doses)"], ["Half-life", "About 1.7–4.4 hours, depending on the marker (one 400 mg study)"], ["Blood levels", "Very low, roughly 0.5–5.5 ng/mL at peak"], ["Bioavailability", "Not established against an intravenous dose; it varies enormously between extracts"], ["Excretion", "Little reaches urine unchanged: in older adults given 240–480 mg, recovery of withaferin A, sominone and viscosalactone B over 12 hours was generally under 3% of the amount in the extract"], ["Metabolism", "Altered before excretion (for example withanoside IV appears in urine as its aglycone, sominone; an unidentified withaferin A-like metabolite was abundant)"]],
+    ke: "human obs", kr: [4336, 4337, 4338, 4339], kn: "These figures belong to named marker compounds from specific extracts, not to ashwagandha as a whole. In one crossover study an extract rich in withanolide glycosides gave several hundred times more exposure per mg than a 2.5% withanolide extract, so brands are not interchangeable.",
     related: ["tongkat-ali","dhea","selank"],
     added: "2026-10-17",
     updated: "2026-10-17"
@@ -385,8 +385,8 @@
       { title: "Stress hormones and mood", evidence: "human rct", meta: ["63 moderately stressed adults (32 men, 31 women)","standardized hot-water root extract or placebo","4 weeks","randomized, placebo-controlled"], body: "Tension, anger and confusion scores improved. Salivary cortisol fell 16% and salivary testosterone rose 37%.", refs: [849] },
       { title: "Active older adults", evidence: "human obs", meta: ["25 physically active adults aged 57 to 72","400 mg extract daily","5 weeks","uncontrolled pilot"], body: "Total and free testosterone and grip strength rose in both men and women.", refs: [850] }
     ],
-    k: [["Route","Oral"],["Bioavailability","Not established in humans"],["Half-life","Not established in humans"],["Metabolism","Not established in humans"],["Excretion","Not established in humans"]],
-    ke: "unknown",
+    k: [["Route", "Oral"], ["What was measured", "Eurycomanone, the main quassinoid, in rodent plasma"], ["Human data", "None found: no human PK study of eurycomanone or the extract was located"], ["Bioavailability", "Low in rats (about 10–12%), higher in mice (about 55%) for eurycomanone, so rodent results cannot be carried over to people"], ["Time to peak", "About 4 hours in rats after an oral extract"], ["Half-life", "About 0.3 hours in rats and mice; about 1 hour after an intravenous extract in rats"], ["Metabolism", "Stable in lab tests with liver enzymes, so it does not appear to be broken down quickly once absorbed"], ["Excretion", "Not established"]],
+    ke: "animal", kr: [4340, 4341], kn: "All figures are for the single marker compound eurycomanone in rodents. Other quassinoids and the whole extract were not characterised.",
     related: ["ashwagandha","dhea","clomiphene","enclomiphene"],
     added: "2026-10-17",
     updated: "2026-10-17"
@@ -494,8 +494,8 @@
       { title: "Women with adrenal insufficiency", evidence: "human rct", meta: ["24 women with adrenal insufficiency","DHEA 50 mg each morning or placebo","4 months each, with a washout","randomized, double-blind, crossover"], body: "Well-being, depression and anxiety scores improved, as did sexual thoughts, interest and satisfaction.", refs: [864] },
       { title: "Intravaginal DHEA after menopause", evidence: "human rct", meta: ["482 postmenopausal women with moderate to severe painful sex","intravaginal DHEA 6.5 mg daily or placebo","12 weeks","randomized, double-blind, placebo-controlled, phase 3"], body: "Vaginal cell measures and pH improved, and pain during sex fell 0.36 points more than on placebo. Vaginal discharge, in about 6%, was the only related side effect.", refs: [865] }
     ],
-    k: [["Route","Oral; vaginal insert (Intrarosa)"],["Metabolism","Sulfated to DHEA-S, and converted in tissues to androgens and estrogens"],["Half-life","DHEA itself clears quickly; DHEA-S lasts much longer and is what blood tests measure"],["Excretion","Urine, as steroid metabolites"]],
-    ke: "established",
+    k: [["Route", "Oral; vaginal insert (Intrarosa)"], ["Vaginal insert", "On day 7 of daily use, blood prasterone peaked at about 4.4 ng/mL (placebo 1.6); testosterone and estradiol rose only slightly"], ["Metabolism", "Turned into androgens and estrogens in tissues by the body's own steroid enzymes; after oral doses a large amount becomes DHEA-S, some of which converts back"], ["Half-life", "Oral dosing: blood DHEA shows an apparent terminal half-life of over 20 hours in older adults, similar to DHEA-S, because of back-conversion from DHEA-S"], ["Steady state", "No accumulation over 8 days of 25–50 mg in older adults; 6 months of daily dosing raised baseline DHEA and DHEA-S in young men without changing the PK pattern"], ["Excretion", "Urine, as steroid metabolites (mainly androsterone and etiocholanolone, plus some DHEA)"]],
+    ke: "established", kr: [4342, 4343, 4344, 4345], kn: "The label (established) covers only the vaginal insert; oral figures come from small human studies.",
     related: ["testosterone","anastrozole","ashwagandha","tongkat-ali"],
     added: "2026-10-17",
     updated: "2026-10-17"

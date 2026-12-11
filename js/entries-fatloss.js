@@ -93,7 +93,7 @@
       slug: "1-4-dmaa", type: "compound", name: "1,4-DMAA",
       aliases: ["1,4-Dimethylamylamine", "5-methylhexan-2-amine"], category: "fatloss", status: "Banned",
       class: "Aliphatic amine stimulant", developer: "No pharmaceutical origin; appeared in supplements in the 2010s",
-      added: "2026-10-06", updated: "2026-10-17",
+      added: "2026-10-06", updated: "2026-12-11",
       tags: ["stimulant", "pre-workout", "designer stimulant", "FDA banned"],
       summary: "A close chemical cousin of 1,3-DMAA that appeared in supplements after DMAA was banned. It has never been tested in humans.",
       names: "It began appearing in pre-workout and weight-loss supplements as a replacement for 1,3-DMAA after the FDA crackdown, sometimes under botanical-sounding names. The FDA has stated it is not a lawful dietary ingredient. Researchers have found it in commercial supplements alongside other untested stimulants.",
@@ -115,9 +115,13 @@
       trials: [
         { title: "Identification in supplements, with no human data", evidence: "human obs", meta: ["sports and weight loss supplements bought on the US market", "chemical analysis of product content", "not applicable", "analytical survey"], body: "1,4-DMAA was found at 21 to 94 mg per serving. The authors state it has never been approved for human consumption and that its safety in humans is unknown.", note: "This is the only published record of human exposure to the compound. It establishes the amounts people were taking, not any effect, and no study has given it to a person.", refs: [84] }
       ],
-      pk: { evidence: "unknown", rows: [
-        ["Route", "Oral (supplements)"], ["Half-life", "Not established in humans"],
-        ["Metabolism", "Not established in humans"], ["Excretion", "Not established in humans"] ] },
+      pk: { evidence: "unknown", refs: [448], rows: [
+        ["Route", "Oral (supplements)"],
+        ["Human data", "None found for the 1,4 isomer: no human PK, metabolism or excretion study was located"],
+        ["Half-life", "Not established in humans"],
+        ["Metabolism", "Not established in humans"],
+        ["Excretion", "Not established in humans"] ],
+        note: "The only human PK published is for a different compound, 1,3-DMAA (4-methylhexan-2-amine): after a single 25 mg oral dose in 7 men it peaked at 3–5 hours with a terminal half-life of about 8.5 hours. Do not assume 1,4-DMAA behaves the same." },
       related: ["1-3-dmaa", "ephedrine"]
     },
 
@@ -126,7 +130,7 @@
       slug: "clenbuterol", type: "compound", name: "Clenbuterol",
       aliases: ["Clen", "Spiropent", "Ventipulmin"], category: "fatloss", status: "Approved",
       class: "Long-acting β2-adrenergic agonist", developer: "Boehringer Ingelheim (1960s)",
-      added: "2026-10-06", updated: "2026-10-17",
+      added: "2026-10-06", updated: "2026-12-11",
       tags: ["β2 agonist", "repartitioning", "thermogenic", "WADA prohibited"],
       summary: "A long-acting asthma drug that, in livestock, shifts the body toward more muscle and less fat. People use it for fat loss, but there are no human trials for that purpose, and its long half-life and effects on the heart are a concern.",
       names: "Sold for asthma in some countries (e.g. Spiropent). In the US it is approved only for horses (Ventipulmin) and is not approved for humans. Its use to promote leanness in livestock is banned in the US, EU and China after outbreaks of poisoning from contaminated meat. It is prohibited in sport at all times, and several athletes have blamed positive tests on contaminated meat.",
@@ -154,10 +158,16 @@
         { title: "Adverse events among athletes using it", evidence: "human obs", meta: ["24 athletes described in 23 published case reports and case series, 1990 to 2021", "clenbuterol, mostly taken orally and outside medical supervision", "not applicable", "systematic review of case reports"], body: "The review catalogues the reported harms in athletes using clenbuterol, most of it after oral ingestion.", note: "A systematic review of case reports is still case reports: it shows what has been reported, not how often it happens.", refs: [450] },
         { title: "Inhaled β2 agonist and muscle in young men", evidence: "human rct", meta: ["young men", "inhaled β2 agonist or placebo during training", "weeks", "randomized controlled trial"], body: "A muscle hypertrophic effect of an inhaled β2 agonist was associated with greater insulin-stimulated whole-body glucose disposal.", note: "Different drug and route, included because it is the closest controlled evidence for the repartitioning claim in people.", refs: [454] }
       ],
-      pk: { evidence: "established", rows: [
-        ["Route", "Oral tablets or liquid"], ["Bioavailability", "High, roughly 70–80%"], ["Time to peak", "About 2–3 hours"],
-        ["Half-life", "About 25–39 hours"], ["Metabolism", "Limited"], ["Excretion", "Mainly unchanged in urine"] ],
-        note: "Its long half-life means levels and side effects build over several days, and stopping doesn't clear it quickly." },
+      pk: { evidence: "human obs", refs: [4346, 4347, 4348], rows: [
+        ["Route", "Oral"],
+        ["Time to peak", "About 2.5 hours"],
+        ["Half-life", "About 27–35 hours after a single dose"],
+        ["Protein binding", "About 89–98%"],
+        ["Steady state", "Reached within about 4 days of twice-daily dosing; blood levels accumulate with repeated doses"],
+        ["Metabolism", "Not well characterised in the human sources reviewed"],
+        ["Excretion", "About a fifth of an oral dose is excreted unchanged in urine within 72 hours"],
+        ["Detection window", "Urine: at least 7–10 days after a single 80 µg dose; dried blood spots: about 3 days"] ],
+        note: "Its long half-life means levels and side effects build over several days of dosing and fall slowly after stopping." },
       related: ["albuterol", "mirabegron", "ephedrine"]
     },
 
@@ -240,7 +250,7 @@
       slug: "gc-1", type: "compound", name: "GC-1",
       aliases: ["Sobetirome", "QRX-431"], category: "fatloss", status: "Investigational",
       class: "Thyroid hormone receptor β-selective agonist", developer: "UCSF (Scanlan lab, 1998); QuatRx",
-      added: "2026-10-06", updated: "2026-10-17",
+      added: "2026-10-06", updated: "2026-12-11",
       tags: ["thyroid", "THR-β", "cholesterol", "thyromimetic"],
       summary: "A thyroid hormone mimic that prefers the β form of the thyroid receptor, found mainly in the liver. The aim was to get thyroid hormone's fat-burning and cholesterol-lowering effects without straining the heart.",
       names: "Designed at UC San Francisco in 1998 as one of the first receptor-selective thyromimetics. QuatRx took it into phase 1 trials for high cholesterol, where it lowered LDL, but stopped development. It has since been studied for X-linked adrenoleukodystrophy and, as a brain-targeted prodrug, for remyelination.",
@@ -264,10 +274,14 @@
       trials: [],
       noTrials: "Phase 1 trials in people with high cholesterol were completed but not published in full. There are no fat loss trials in humans.",
       noTrialsRefs: [475],
-      pk: { evidence: "human rct", rows: [
-        ["Route", "Oral"], ["Half-life", "Not published"],
-        ["Distribution", "Concentrates in the liver, which suits its THR-β target"],
-        ["Metabolism", "Not published"], ["Excretion", "Not published"] ] },
+      pk: { evidence: "animal", refs: [4349, 4350], rows: [
+        ["Route", "Not stated in the sources reviewed; phase 1 human trials were run"],
+        ["Human PK", "Phase 1 trials are reported to have been completed, but no human PK figures were found"],
+        ["Distribution", "Preferentially accumulates in the liver, which suits its THR-β target (preclinical)"],
+        ["Brain entry", "Poor for the parent drug in mice; a prodrug (Sob-AM2) raised brain levels about 60-fold"],
+        ["Half-life", "Not published"],
+        ["Metabolism", "Not published"],
+        ["Excretion", "Not published"] ] },
       related: ["resmetirom", "t3", "atx-304"]
     },
 
@@ -382,7 +396,7 @@
       slug: "yohimbine", type: "compound", name: "Yohimbine",
       aliases: ["Yohimbine HCl", "Yohimbe"], category: "fatloss", status: "Supplement",
       class: "α2-adrenergic antagonist", developer: "Alkaloid from Pausinystalia yohimbe bark",
-      added: "2026-10-06", updated: "2026-10-17",
+      added: "2026-10-06", updated: "2026-12-11",
       tags: ["α2 antagonist", "stubborn fat", "stimulant", "supplement"],
       summary: "A bark alkaloid that blocks α2-adrenergic receptors, which normally act as a brake on fat breakdown. Fat loss evidence is limited to a few small studies, and side effects such as anxiety and blood pressure spikes are common.",
       names: "Yohimbine hydrochloride was once prescribed for erectile dysfunction in the US but was never formally approved. Yohimbe bark extract is sold as a dietary supplement, and studies have found many products do not contain the labeled amount.",
@@ -405,11 +419,15 @@
       trials: [
         { title: "Body composition in soccer players", evidence: "human rct", meta: ["20 top-level male soccer players", "yohimbine 20 mg daily in two divided doses, or cellulose placebo", "21 days", "randomized, placebo-controlled"], body: "Body fat fell from 9.3% to 7.1% in the yohimbine group and was lower than placebo at the end (7.1% against 9.2%). Body mass, muscle mass and every performance measure were unchanged, and no participant reported side effects.", note: "Twenty already-lean athletes for three weeks is the entire controlled evidence for yohimbine and fat loss. The men were at 9% body fat to begin with, and the trial is too small to say anything about the anxiety and blood pressure effects seen elsewhere.", refs: [94] }
       ],
-      pk: { evidence: "human obs", rows: [
-        ["Route", "Oral"], ["Bioavailability", "Highly variable between people, from under 10% to over 80%"],
-        ["Time to peak", "Under 1 hour"], ["Half-life", "Under 1 hour"],
-        ["Metabolism", "Liver, by CYP2D6 and CYP3A4, to an active hydroxy metabolite"], ["Excretion", "Urine"] ],
-        note: "The huge variation in absorption means the same dose can do very little in one person and cause marked side effects in another." },
+      pk: { evidence: "human obs", refs: [4351, 4352, 4353, 4354, 4355, 4356], rows: [
+        ["Route", "Oral"],
+        ["Bioavailability", "Highly variable between people: 7–87% in one study (average 33%), and 22% on average in another"],
+        ["Absorption", "Fast: absorption half-time about 10 minutes after a 10 mg dose"],
+        ["Half-life", "About 35 minutes after oral doses in two studies; an intravenous study ranged from 15 minutes to 2.5 hours"],
+        ["Metabolism", "Liver, mainly CYP2D6 with CYP3A4 also involved, to hydroxylated metabolites (10- and 11-hydroxy-yohimbine); the 11-hydroxy metabolite lasts longer, about 6 hours"],
+        ["Excretion", "Under 1% unchanged in urine; about 14% of a dose appears as 11-hydroxy-yohimbine"],
+        ["Steady state", "No accumulation over 6 days of dosing, though blood levels vary a lot between and within people"] ],
+        note: "The huge variation in absorption and metabolism means the same dose can do very little in one person and cause marked side effects in another. In 172 people given yohimbine intravenously, 17 showed no conversion to 11-hydroxy-yohimbine." },
       related: ["ephedrine", "1-3-dmaa"]
     },
 

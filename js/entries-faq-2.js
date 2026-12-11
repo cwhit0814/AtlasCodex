@@ -40,7 +40,7 @@
     k: [["Route", "Oral"], ["Time to peak", "About 2 to 4 hours"], ["Half-life", "About 11 hours"], ["Metabolism", "Not described in the Russian label"], ["Excretion", "Not described in the Russian label"]], ke: "established", kr: [4134],
     related: ["phenylpiracetam", "semax"] });
 
-  A.add({ slug: "cerebroprotein-hydrolysate", updated: "2026-10-17", name: "Cerebroprotein Hydrolysate", aliases: ["Cerebrolysin"], category: "nootropic", status: "Approved",
+  A.add({ slug: "cerebroprotein-hydrolysate", updated: "2026-12-11", name: "Cerebroprotein Hydrolysate", aliases: ["Cerebrolysin"], category: "nootropic", status: "Approved",
     class: "Porcine brain peptide mixture", developer: "EVER Pharma (Cerebrolysin); various Chinese manufacturers", tags: ["neurotrophic", "stroke", "dementia"],
     summary: "A mixture of peptides derived from pig brain, given by injection after stroke and for dementia in parts of Europe, Russia and Asia. A Cochrane review found no clear benefit after stroke.",
     names: "Sold as Cerebrolysin in over 40 countries and as cerebroprotein hydrolysate in China. Not approved in the US. It must be injected or infused.",
@@ -52,7 +52,7 @@
       { title: "Cochrane review: acute ischemic stroke", evidence: "human rct", meta: ["randomized trials of Cerebrolysin after acute ischemic stroke", "systematic review"], body: "Cerebrolysin did not reduce death and probably did not improve functional outcome. There may have been more non-fatal serious adverse events.", refs: [525] },
       { title: "Cochrane review: vascular dementia", evidence: "human rct", meta: ["6 RCTs, 597 participants with mostly mild to moderate vascular dementia", "courses of intravenous Cerebrolysin at varying doses", "15 days to 3 years", "systematic review and meta-analysis (2019 update)"], body: "Pooled cognitive scores favoured Cerebrolysin (SMD 0.36), and global function response was more common (RR 2.69). Both results were graded very low certainty. Adverse event rates did not differ.", note: "All trials with known funding were industry-supported and at high risk of bias. The reviewers say any benefit may be too small to matter clinically.", refs: [526] },
     ],
-    k: [["Route", "Intravenous or intramuscular"], ["Bioavailability", "Not applicable orally"], ["Half-life", "Not defined (peptide mixture)"]], ke: "human rct",
+    k: [["Route", "Intramuscular injection (up to 5 mL) or intravenous injection or infusion (infusion over 15 to 60 minutes for larger doses)"], ["Bioavailability", "Not defined; given by injection only"], ["Half-life", "Not defined; the label says the peptide mixture is too complex for ordinary pharmacokinetic analysis of its parts"], ["Brain penetration", "The label states its low-molecular-weight peptides cross the blood-brain barrier; it gives no measurements"], ["Metabolism", "Not defined"], ["Excretion", "Not defined"]], ke: "established", kr: [4420],
     related: ["semax", "noopept"] });
 
   A.add({ slug: "emoxypine", updated: "2026-12-11", name: "Emoxypine", aliases: ["Mexidol", "Emoxypine succinate", "Mexicor"], category: "nootropic", status: "Approved",
@@ -91,10 +91,10 @@
     r: [noHuman, ["Identity", "high", "No standard structure or published characterization", "established"], vendor],
     a: [["Mechanism", "unknown", "Presumed similar to Semax; not studied"]],
     t: [], noTrials: "There are no published studies of any kind.",
-    k: [["Route", "Intranasal or injection (informal)"], ["Half-life", NE]], ke: "unknown",
+    k: [["Route", "Not established"], ["Bioavailability", "Not established"], ["Half-life", "No pharmacokinetic study in any species was found"], ["Metabolism", "Not established"], ["Excretion", "Not established"]], ke: "unknown", kr: [4421], kn: "No peer-reviewed publication on Adamax itself was found in PubMed or Europe PMC. Its parent peptide, Semax, is degraded quickly after intranasal dosing in rats (about 0.09% of the dose per gram of brain at 2 minutes, 80% of it intact), but that cannot be assumed for an adamantane-modified analog.",
     related: ["semax", "selank"] });
 
-  A.add({ slug: "p-21", updated: "2026-10-17", name: "P-21", aliases: ["P021", "Peptide 021"], category: "nootropic", status: "Research only",
+  A.add({ slug: "p-21", updated: "2026-12-11", name: "P-21", aliases: ["P021", "Peptide 021"], category: "nootropic", status: "Research only",
     class: "CNTF-derived peptidergic compound", developer: "New York State Institute for Basic Research (Iqbal lab)", tags: ["neurogenesis", "Alzheimer's", "CNTF"],
     summary: "A small, brain-penetrant compound based on ciliary neurotrophic factor. It improved memory and neurogenesis in Alzheimer's mouse models. There are no human studies.",
     names: "Developed by Khalid Iqbal's group as an orally active neurotrophic compound. Not in clinical development.",
@@ -103,10 +103,10 @@
     r: [noHuman, vendor],
     a: [["Neurogenesis", "animal", "Increased hippocampal neurogenesis and synaptic markers in mice"], ["Alzheimer's models", "animal", "Reduced cognitive deficits and tau pathology in mouse models"]],
     t: [], noTrials: "It has never been tested in humans. In animal studies of the published compound P021, 12 months of oral treatment reduced tau pathology and rescued cognition in Alzheimer's model mice, and aged rats showed less decline in learning and memory, with more neurogenesis and higher BDNF. Whether vendor \"P21\" is the same molecule is unverified.", noTrialsRefs: [529, 530],
-    k: [["Route", "Oral in animal studies"], ["Half-life", NE]], ke: "animal",
+    k: [["Route", "Oral (mixed into the diet) in mouse and rat studies; no human use"], ["Half-life", "More than 3 hours in plasma, as reported by the developing lab (species not stated); not established in humans"], ["Stability in the gut", "About 90% intact in artificial gastric juice at 30 minutes and about 100% in artificial intestinal juice at 2 hours (lab test)"], ["Brain penetration", "Reported to cross the blood-brain barrier in a commercial laboratory assay; no brain concentration was found"], ["Bioavailability", "Not established"], ["Metabolism", "Not established"], ["Excretion", "Not established"]], ke: "animal", kr: [4422, 4423, 4424], kn: "These figures are the developers' own statements, repeated in their later papers; the original data were not found. P-21 is the peptide Ac-DGGLAG-NH2 (with an adamantane group).",
     related: ["dihexa", "semax"] });
 
-  A.add({ slug: "pe-22-28", updated: "2026-10-17", name: "PE-22-28", aliases: ["Spadin analog"], category: "nootropic", status: "Research only",
+  A.add({ slug: "pe-22-28", updated: "2026-12-11", name: "PE-22-28", aliases: ["Spadin analog"], category: "nootropic", status: "Research only",
     class: "TREK-1 channel inhibitor (spadin analog)", developer: "Academic research (France)", tags: ["TREK-1", "depression", "peptide"],
     summary: "A short analog of spadin, a peptide that blocks the TREK-1 potassium channel. It produced fast antidepressant-like effects in mice. There are no human studies.",
     names: "Derived from spadin research in France. Not in clinical development. Sold as a research peptide.",
@@ -115,10 +115,10 @@
     r: [noHuman, vendor],
     a: [["TREK-1", "animal", "Blocks TREK-1 channels, a target linked to depression resistance in knockout mice"], ["Neurogenesis", "animal", "Increased hippocampal neurogenesis within days in mice"]],
     t: [], noTrials: "It has never been tested in humans. In cells it blocked the TREK-1 channel far more potently than spadin, and in mice it reduced immobility in the forced-swim test and induced neurogenesis after 4 days.", noTrialsRefs: [531],
-    k: [["Route", "Injection or intranasal in animal studies"], ["Half-life", "Longer than spadin in mice; not established in humans"]], ke: "animal",
+    k: [["Route", "Intraperitoneal injection in mice; no human use"], ["Half-life", "Not measured; the antidepressant-like effect in mice lasted up to 23 hours, versus 7 hours for spadin (a duration of effect, not a half-life)"], ["Metabolism", "Not measured for PE 22-28; designed from the fragments that spadin breaks into in mouse serum"], ["Bioavailability", "Not established"], ["Excretion", "Not established"]], ke: "animal", kr: [531], kn: "The 'better in vivo stability' claim rests on how long the behavioural effect lasted, not on measured blood levels.",
     related: ["nemifitide", "selank"] });
 
-  A.add({ slug: "nemifitide", updated: "2026-10-17", name: "Nemifitide", aliases: ["INN 00835"], category: "nootropic", status: "Research only",
+  A.add({ slug: "nemifitide", updated: "2026-12-11", name: "Nemifitide", aliases: ["INN 00835"], category: "nootropic", status: "Research only",
     class: "Pentapeptide antidepressant", developer: "Innapharma", tags: ["depression", "peptide", "MSH-related"],
     summary: "A small peptide antidepressant that reached phase 2 trials in the 2000s. Results were mixed and development stopped.",
     names: "Developed by Innapharma as an injectable antidepressant with a reportedly fast onset. Development was discontinued.",
@@ -129,10 +129,10 @@
     t: [
       { title: "Nemifitide (INN 00835) pilot trial in major depression", evidence: "human rct", meta: ["52 patients with major depression (26 drug, 26 placebo)", "nemifitide 0.2 mg/kg subcutaneously, or placebo", "5 consecutive days, with 4 weeks of follow-up", "double-blind, placebo-controlled pilot"], body: "Response tracked plasma concentration. Patients above about 5 ng/mL improved significantly more than placebo, and the effect lasted through follow-up. The published report does not give a positive whole-group drug-versus-placebo result.", note: "Positive only in a concentration-defined subgroup, with a large placebo response. Written by the developer. Later phase 2 trials were not fully published.", refs: [532] },
     ],
-    k: [["Route", "Subcutaneous injection"], ["Half-life", "Short"]], ke: "human obs",
+    k: [["Route", "Subcutaneous injection (a needle-free injector gave similar exposure in a small study)"], ["Time to peak", "About 10 minutes (the first sample taken)"], ["Half-life", "About 15 to 30 minutes in most healthy volunteers"], ["Accumulation", "None after 5 daily doses"], ["Bioavailability", "Not stated"], ["Metabolism", "Not reported in the published human studies found"], ["Excretion", "Not reported in the published human studies found"]], ke: "human obs", kr: [4425, 4426], kn: "Exposure rose roughly in proportion to dose over 18 to 320 mg in healthy volunteers.",
     related: ["pe-22-28", "nsi-189"] });
 
-  A.add({ slug: "dnsp-11", updated: "2026-10-17", name: "DNSP-11", aliases: ["Dopamine neuron stimulating peptide-11"], category: "nootropic", status: "Research only",
+  A.add({ slug: "dnsp-11", updated: "2026-12-11", name: "DNSP-11", aliases: ["Dopamine neuron stimulating peptide-11"], category: "nootropic", status: "Research only",
     class: "GDNF prodomain peptide", developer: "University of Kentucky (Gerhardt lab)", tags: ["dopamine", "Parkinson's", "GDNF"],
     summary: "An 11-amino-acid peptide from the precursor of GDNF, a growth factor for dopamine neurons. It protected dopamine neurons in rodents. There are no human studies.",
     names: "Discovered in academic Parkinson's research. Not in clinical development.",
@@ -141,10 +141,10 @@
     r: [noHuman, vendor],
     a: [["Dopamine neurons", "animal", "Increased dopamine function and protected neurons in rodent Parkinson's models"]],
     t: [], noTrials: "It has never been tested in humans. In a rat Parkinson's model, a single injection into the substantia nigra raised dopamine for up to 28 days, and in rhesus macaques repeated intranasal dosing over 10 weeks engaged striatal dopamine with no observed adverse behaviour.", noTrialsRefs: [534, 535],
-    k: [["Route", "Direct brain or intranasal delivery in animal studies"], ["Half-life", NE]], ke: "animal",
+    k: [["Route", "Intranasal in rats and rhesus macaques; direct brain infusion in rats"], ["Brain penetration", "A radio-labelled form spread through the brain, including the striatum, within 30 minutes of one intranasal dose in rats; similar spread in macaques"], ["Half-life", "Not established in any species"], ["Bioavailability", "Not established"], ["Metabolism", "Not established"], ["Excretion", "Not established"]], ke: "animal", kr: [4427, 535], kn: "Tracer studies show where the peptide goes, not how long it lasts or how much arrives.",
     related: ["9-me-bc", "semax"] });
 
-  A.add({ slug: "fgl", updated: "2026-10-17", name: "FGL", aliases: ["FG loop peptide", "NCAM mimetic"], category: "nootropic", status: "Research only",
+  A.add({ slug: "fgl", updated: "2026-12-11", name: "FGL", aliases: ["FG loop peptide", "NCAM mimetic"], category: "nootropic", status: "Research only",
     class: "NCAM-derived FGF receptor agonist peptide", developer: "University of Copenhagen / Enkam Pharmaceuticals", tags: ["synaptic plasticity", "NCAM", "FGFR"],
     summary: "A 15-amino-acid peptide copied from the NCAM adhesion molecule. It activates FGF receptors and improved memory and plasticity in rodents.",
     names: "Developed by Danish researchers and Enkam as a neuroprotective and memory peptide. It reached early clinical testing but has no approval.",
@@ -156,10 +156,10 @@
     t: [
       { title: "First-in-human safety study of intranasal FGL(L)", evidence: "human obs", meta: ["24 healthy men aged 24–55", "single intranasal doses of 25, 100 or 200 mg in ascending cohorts", "8 days", "open-label phase 1"], body: "All doses were well tolerated, with no notable changes in ECG, vital signs or laboratory tests. Brief nasal burning at 200 mg and watery eyes were the only drug-related events. Plasma levels were measurable only at 100 and 200 mg.", note: "A safety and pharmacokinetic study only, with no efficacy measure. The planned Alzheimer's trials have not been published.", refs: [536] },
     ], noTrials: "No published efficacy trials in humans.",
-    k: [["Route", "Subcutaneous or intranasal in animal studies"], ["Half-life", NE]], ke: "animal",
+    k: [["Route", "Intranasal in the human study (25, 100 and 200 mg); parenteral or intranasal in animals"], ["Bioavailability", "Not calculated; blood levels were very low (peak about 0.5 ng/mL after 100 mg and 1.4 ng/mL after 200 mg; undetectable after 25 mg)"], ["Half-life", "Not reported; detectable in plasma for about 1 hour after 100 mg and up to 4 hours after 200 mg"], ["Brain penetration", "Spinal fluid levels tracked plasma levels after peripheral dosing in rats and monkeys"], ["Metabolism", "Not established"], ["Excretion", "Not established"]], ke: "human obs", kr: [4428, 4429], kn: "The human study used the linear form, FGL(L), in 24 healthy men.",
     related: ["dihexa", "p-21"] });
 
-  A.add({ slug: "epobis", updated: "2026-10-17", name: "Epobis", aliases: ["EPO-derived peptide"], category: "nootropic", status: "Research only",
+  A.add({ slug: "epobis", updated: "2026-12-11", name: "Epobis", aliases: ["EPO-derived peptide"], category: "nootropic", status: "Research only",
     class: "Erythropoietin-mimetic peptide", developer: "University of Copenhagen", tags: ["EPO", "neuroprotection", "anti-inflammatory"],
     summary: "A small EPO-derived peptide designed to keep EPO's protective effects on nerves without raising red blood cells. It has only been studied in animals.",
     names: "Developed in Danish academic research. Not in clinical development.",
@@ -168,10 +168,10 @@
     r: [noHuman, vendor],
     a: [["EPO receptor", "animal", "Neuroprotective and anti-inflammatory in rodent models, without increasing red blood cells"]],
     t: [], noTrials: "It has never been tested in humans. In cell culture it bound the EPO receptor and promoted neurite outgrowth and neuron survival. In rats it reached the cerebrospinal fluid without raising red cell counts, delayed experimental autoimmune encephalomyelitis and improved social memory.", noTrialsRefs: [537, 538],
-    k: [["Route", "Injection in animal studies"], ["Half-life", NE]], ke: "animal",
+    k: [["Route", "Subcutaneous injection in rats (10 mg/kg); no human data"], ["Time to peak", "About 2 hours in rat plasma"], ["Half-life", "Not calculated; plasma levels fell quickly between 2 and 4 hours, but the peptide stayed detectable for at least 24 hours"], ["Brain penetration", "Reaches spinal fluid in rats: 0.2 micrograms/mL at 2 hours, about 20 times lower than plasma"], ["Metabolism", "Not established"], ["Excretion", "Not established"]], ke: "animal", kr: [537],
     related: ["ara-290", "fgl"] });
 
-  A.add({ slug: "taltirelin", updated: "2026-10-17", name: "Taltirelin", aliases: ["Ceredist", "TA-0910"], category: "nootropic", status: "Approved",
+  A.add({ slug: "taltirelin", updated: "2026-12-11", name: "Taltirelin", aliases: ["Ceredist", "TA-0910"], category: "nootropic", status: "Approved",
     class: "TRH analog", developer: "Tanabe Seiyaku", tags: ["TRH", "spinocerebellar ataxia", "neuroprotection"],
     summary: "A longer-acting analog of thyrotropin-releasing hormone, approved in Japan for spinocerebellar degeneration. It acts mainly on the brain with less effect on the thyroid than TRH.",
     names: "Sold in Japan as Ceredist for ataxia in spinocerebellar degeneration. Not approved elsewhere.",
@@ -182,7 +182,7 @@
     t: [
       { title: "Taltirelin for ataxia in spinocerebellar degeneration (Korea)", evidence: "human rct", meta: ["149 patients with hereditary (86) or non-hereditary (63) spinocerebellar degeneration, at 8 centres", "taltirelin hydrate 5 mg twice daily after meals, or placebo", "24 weeks", "randomized, double-blind, placebo-controlled phase 4"], body: "K-SARA ataxia scores changed by −0.51 on taltirelin against +0.36 on placebo (p = 0.032), with gains in stance and speech. No other secondary outcome differed at 24 weeks. Adverse events affected 28.6% against 22.5% (p = 0.38).", note: "A small difference of under one point on a 40-point scale. Approval in Japan rests on 1990s Japanese placebo-controlled trials, which are cited in this paper but not indexed on PubMed. An erratum was published in 2026.", refs: [539] },
     ],
-    k: [["Route", "Oral"], ["Half-life", "Longer than TRH"], ["Excretion", "Urine"]], ke: "established",
+    k: [["Route", "Oral (tablet or orally disintegrating tablet)"], ["Bioavailability", "Not stated in the label"], ["Time to peak", "About 3 hours"], ["Half-life", "About 2 hours"], ["Food effect", "Taking it after a meal lowers the peak to about 77% and total exposure to about 75% of the fasting level"], ["Protein binding", "None detected in plasma 3 and 6 hours after a dose"], ["Brain penetration", "Reaches the brain in rats and stays longer than TRH (brain half-life about 52 to 64 minutes versus 7); not measured in humans"], ["Metabolism", "One metabolite found in plasma and urine, the acid form (deamidated)"], ["Excretion", "The label calls the kidney the main route, but only 1 to 2% of an oral dose appeared in 24-hour urine as unchanged drug, and 1 to 2% as the acid"]], ke: "established", kr: [4430, 4431, 4432], kn: "No build-up over 14 days of dosing (2.5 mg twice a day or 5 mg once a day). In one patient with severe kidney impairment, plasma levels were about 4 times higher. Source label is the generic Taltirelin tablet insert hosted by PMDA, whose PK section matches Ceredist's.",
     related: ["semax"] });
 
   A.add({ slug: "phenibut", updated: "2026-12-11", name: "Phenibut", aliases: ["β-Phenyl-GABA", "Anvifen", "Noofen"], category: "nootropic", status: "Approved",
@@ -237,7 +237,7 @@
     k: [["Route", "Intravenous (approved); oral in informal use"], ["Bioavailability", "About 70–80% oral"], ["Half-life", "About 24 hours"], ["Metabolism", "Mainly UGT conjugation, with some CYP1A2, 2C19 and 2D6; reduced to colorless leukomethylene blue in tissues"], ["Excretion", "Urine, about 40% unchanged, colored blue-green"]], ke: "established", kr: [550],
     related: ["nad-plus", "ss-31"] });
 
-  A.add({ slug: "oxytocin", updated: "2026-10-17", name: "Oxytocin", aliases: ["Pitocin", "Syntocinon"], category: "nootropic", status: "Approved",
+  A.add({ slug: "oxytocin", updated: "2026-12-11", name: "Oxytocin", aliases: ["Pitocin", "Syntocinon"], category: "nootropic", status: "Approved",
     class: "Neuropeptide hormone", developer: "Endogenous hormone; synthesized by Vincent du Vigneaud (1953)", tags: ["social bonding", "intranasal", "labor"],
     summary: "The hormone of labor and bonding. It is approved to induce labor. Intranasal use for social and anxiety effects has produced inconsistent results.",
     names: "Sold as Pitocin (injection) to induce or augment labor. A nasal spray (Syntocinon) was used for milk letdown in some countries.",
@@ -250,7 +250,7 @@
       { title: "Meta-analysis: intranasal oxytocin and social cognition in neurodevelopmental disorders", evidence: "human rct", meta: ["17 RCTs, 466 participants with neurodevelopmental disorders", "intranasal oxytocin against placebo", "single and repeated dosing", "meta-analysis of RCTs to July 2017"], body: "Oxytocin had no significant effect on emotion recognition (g = 0.08) and a non-significant effect on empathy (g = 0.49). It had a small significant effect on theory of mind (g = 0.21). Dose, frequency, age and diagnosis did not moderate the effect.", note: "The authors call any promise tentative. A 2021 multilevel meta-analysis that pooled uncontrolled studies reported benefits on social functioning [553], but it predates and does not include SOARS-B.", refs: [552, 553] },
       { title: "Meta-analysis of adverse events with long-term intranasal oxytocin in autism", evidence: "human rct", meta: ["5 RCTs, 223 participants (123 oxytocin, 100 placebo)", "repeated intranasal oxytocin", "long-term (weeks to months)", "systematic review and meta-analysis"], body: "The commonest events were nasal discomfort (14.3%), irritability (9.0%) and tiredness (7.2%). None was linked to treatment allocation. Severe events were aggression (2 on oxytocin, 1 on placebo) and seizures (1 in each group).", refs: [554] },
     ],
-    k: [["Route", "Intravenous or intramuscular (approved); intranasal in research"], ["Half-life", "About 3–5 minutes in blood"], ["Metabolism", "Oxytocinase (liver, kidney, placenta)"], ["Excretion", "Urine"]], ke: "established",
+    k: [["Route", "Intravenous or intramuscular (approved); intranasal use is research only"], ["Onset", "Intravenous: almost immediate. Intramuscular: 3 to 5 minutes"], ["Duration", "Uterine response fades within 1 hour after intravenous use and lasts 2 to 3 hours after intramuscular use"], ["Half-life", "About 1 to 6 minutes in plasma; shorter in late pregnancy and during breastfeeding"], ["Distribution", "Spreads through the extracellular fluid; small amounts probably reach the fetus"], ["Metabolism", "Not described in the label; it is removed from plasma largely by the kidney and liver"], ["Excretion", "Cleared mainly by kidney and liver; only small amounts leave in urine unchanged"]], ke: "established", kr: [4433, 4434], kn: "A 1995 review of infusion regimens cites a half-life of about 15 minutes in pregnant women, so the figure depends on the setting.",
     related: ["kisspeptin", "bremelanotide"] });
 
   A.add({ slug: "dsip", updated: "2026-12-11", name: "DSIP", aliases: ["Delta sleep-inducing peptide", "Emideltide"], category: "nootropic", status: "Research only",
@@ -361,7 +361,7 @@
     k: [["Route", "Subcutaneous injection"], ["Half-life", "About 20 minutes after subcutaneous injection; about 2 minutes after IV"], ["Note on effect", "Clinical effects last far longer than blood levels"]], ke: "human rct", kr: [4238],
     related: ["epobis", "bpc-157"] });
 
-  A.add({ slug: "b7-33", updated: "2026-10-17", name: "B7-33", aliases: ["Single-chain relaxin analog"], category: "repair", status: "Research only",
+  A.add({ slug: "b7-33", updated: "2026-12-11", name: "B7-33", aliases: ["Single-chain relaxin analog"], category: "repair", status: "Research only",
     class: "Relaxin-2 mimetic peptide", developer: "University of Melbourne", tags: ["relaxin", "fibrosis", "heart"],
     summary: "A small single-chain version of relaxin-2 that keeps its anti-fibrotic effects. It reduced fibrosis in rodent heart and lung models.",
     names: "Designed by Australian researchers as a simpler, cheaper relaxin mimetic. Not in clinical development.",
@@ -370,7 +370,7 @@
     r: [noHuman, vendor],
     a: [["RXFP1", "animal", "Biased agonist of the relaxin receptor favoring anti-fibrotic signaling"], ["Fibrosis", "animal", "Reduced cardiac and lung fibrosis in rodents"]],
     t: [], noTrials: "It has never been tested in humans. In cell assays it activated the relaxin receptor RXFP1, and in rodent models it kept relaxin's anti-fibrotic and cardioprotective effects, reducing heart fibrosis faster than perindopril in one mouse study.", noTrialsRefs: [644, 645],
-    k: [["Route", "Injection in animal studies"], ["Half-life", NE]], ke: "animal",
+    k: [["Route", "Subcutaneous injection in mice (0.25 mg/kg/day in a heart-injury model)"], ["Stability in serum", "Half-life about 6 minutes in serum in vitro; a fatty-acid-modified version lasted about 60 minutes"], ["Half-life in the body", "Not measured; the authors list animal PK as future work"]], ke: "animal", kr: [4312, 4313], kn: "The serum figure is a test-tube stability measurement (species of serum not stated in the abstract), not a measured half-life in a living animal.",
     related: ["bpc-157", "tb-500"] });
 
   A.add({ slug: "teriparatide", updated: "2026-12-11", name: "Teriparatide", aliases: ["Forteo", "PTH (1-34)"], category: "repair", status: "Approved",
@@ -410,7 +410,7 @@
     k: [["Route", "Topical in trials; injection in informal use"], ["Half-life", "Not established in humans; a labelled version left mouse blood rapidly"], ["Distribution", "Mice: IV dose went mainly to liver and lungs; also lymph nodes and spleen"], ["Excretion", "Mice: mainly kidney after subcutaneous dosing"]], ke: "animal", kr: [4233, 651], kn: "Distribution data are from a gallium-67 labelled LL-37 variant in mice.",
     related: ["kpv", "thymosin-alpha-1"] });
 
-  A.add({ slug: "vip", updated: "2026-10-17", name: "VIP", aliases: ["Vasoactive intestinal peptide", "Aviptadil", "Invicorp"], category: "immune", status: "Approved",
+  A.add({ slug: "vip", updated: "2026-12-11", name: "VIP", aliases: ["Vasoactive intestinal peptide", "Aviptadil", "Invicorp"], category: "immune", status: "Approved",
     class: "Neuropeptide", developer: "Endogenous peptide (discovered by Said and Mutt, 1970)", tags: ["vasodilator", "lungs", "erectile dysfunction"],
     summary: "A gut and nerve peptide that relaxes blood vessels and smooth muscle. Combined with phentolamine it is approved for erectile dysfunction in some countries, but trials in lung disease were disappointing.",
     names: "Aviptadil with phentolamine (Invicorp) is approved for erectile dysfunction in some European countries. Inhaled and IV aviptadil was tested for COVID-19 respiratory failure without clear benefit.",
@@ -427,10 +427,10 @@
       { title: "Inhaled VIP in active sarcoidosis", evidence: "human obs", meta: ["20 patients with biopsy-proven active sarcoidosis", "nebulized VIP", "4 weeks", "open-label phase 2"], body: "Inhaled VIP was well tolerated. It reduced TNF-α production by lung lavage cells and increased regulatory T cells.", note: "Uncontrolled, with immune markers rather than clinical outcomes.", refs: [654] },
       { title: "Injected VIP with phentolamine for erectile dysfunction", evidence: "human rct", meta: ["236 men with mainly non-psychogenic erectile dysfunction; 171 in the placebo-controlled phase", "intracavernosal VIP 25 µg with phentolamine 1 or 2 mg by auto-injector, or placebo", "up to 12 injections over 6 months", "multicenter, randomized, double-blind, placebo-controlled"], body: "Erections suitable for intercourse occurred in 75% (1 mg phentolamine) and 66% (2 mg) against 12–18% on placebo. Transient facial flushing accompanied 40% of injections. There was one priapism in 1,711 injections.", refs: [655] },
     ],
-    k: [["Route", "Intravenous, inhaled or intracavernosal"], ["Half-life", "About 1–2 minutes in blood"]], ke: "established",
+    k: [["Route", "Intracavernosal injection (as Invicorp, aviptadil 25 micrograms with phentolamine 2 mg); IV in PK studies; inhaled in COVID-19 trials only"], ["Half-life, IV", "About 1.7 minutes (label); about 1 minute in four healthy volunteers"], ["Half-life, after penile injection", "About 5.3 minutes (label)"], ["Clearance and distribution", "IV: clearance about 987 L/h, volume of distribution about 50 L (label, healthy men)"], ["Peak", "About 1.4 minutes after IV and 4.3 minutes after penile injection"], ["Breakdown", "Cleared by enzymatic degradation after receptor binding"]], ke: "established", kr: [4308, 4309, 4310], kn: "Label values come from one crossover study (VP001) of the combination product, baseline-adjusted. Approved only as the combination for erectile dysfunction.",
     related: ["thymosin-alpha-1", "ll-37"] });
 
-  A.add({ slug: "pnc-27", updated: "2026-10-17", name: "PNC-27", aliases: ["p53-derived peptide"], category: "immune", status: "Research only",
+  A.add({ slug: "pnc-27", updated: "2026-12-11", name: "PNC-27", aliases: ["p53-derived peptide"], category: "immune", status: "Research only",
     class: "Anticancer membrane-active peptide", developer: "Academic research (SUNY Downstate)", tags: ["cancer", "p53", "HDM-2"],
     summary: "A peptide that punches holes in cancer cells in lab dishes by binding a protein on their surface. There are no human trials, and claims that it treats cancer are unproven.",
     names: "Developed in academic research. Not in clinical development. Promoted online for cancer, which the evidence does not support.",
@@ -439,7 +439,7 @@
     r: [["Delayed treatment", "high", "Using unproven peptides instead of proven cancer treatment can be fatal", "established"], noHuman, vendor],
     a: [["Membrane HDM-2", "in vitro", "Binds HDM-2 on cancer cell membranes and forms pores that kill the cell"]],
     t: [], noTrials: "It has never been tested in humans. Laboratory work from the developers reports that it binds HDM-2 on cancer cell membranes and kills cancer cells by disrupting their membranes and mitochondria, while sparing normal cells.", noTrialsRefs: [656],
-    k: [["Route", "Injection (informal)"], ["Half-life", NE]], ke: "in vitro",
+    k: [["Route", "Intraperitoneal injection in a mouse ovarian cancer model; cell culture otherwise"], ["Half-life", "No pharmacokinetic study found in any species"], ["Blood levels", "Not reported"]], ke: "animal", kr: [4311], kn: "Mouse work is efficacy only (tumour growth with paclitaxel). No human data of any kind were found.",
     related: ["ll-37"] });
 
   /* ================================================================ Skin & hair */
@@ -503,7 +503,7 @@
     k: [["Route", "Topical or oral"], ["Topical absorption", "About 1–2% reaches the bloodstream"], ["Oral bioavailability", "About 90%"], ["Half-life", "About 4 hours (oral)"], ["Metabolism", "About 90% metabolized, mainly by glucuronidation; sulfation in hair follicles forms the active minoxidil sulfate"], ["Excretion", "Urine, mostly as metabolites"]], ke: "established", kr: [4010],
     related: ["finasteride", "dutasteride", "tri-blend-topical"] });
 
-  A.add({ slug: "ketoconazole", updated: "2026-10-17", name: "Ketoconazole", aliases: ["Nizoral"], category: "skin", status: "Approved",
+  A.add({ slug: "ketoconazole", updated: "2026-12-11", name: "Ketoconazole", aliases: ["Nizoral"], category: "skin", status: "Approved",
     class: "Imidazole antifungal", developer: "Janssen", tags: ["antifungal", "shampoo", "hair loss"],
     summary: "An antifungal shampoo used for dandruff. Small studies suggest it modestly helps hair density in pattern hair loss, possibly through mild anti-androgen and anti-inflammatory effects.",
     names: "Sold as Nizoral shampoo (1% OTC, 2% prescription) and cream. Oral ketoconazole carries an FDA boxed warning for liver injury and should not be used for hair.",
@@ -514,10 +514,10 @@
     t: [
       { title: "Ketoconazole shampoo against minoxidil in androgenetic alopecia", evidence: "human rct", meta: ["men with androgenetic alopecia", "2% ketoconazole shampoo, or plain shampoo with or without 2% topical minoxidil", "long-term", "comparative study"], body: "Hair density, hair size and the share of hairs in the growth phase improved about as much with ketoconazole shampoo as with minoxidil. Scalp oil appeared to fall with ketoconazole.", note: "Small and old. The authors called for a larger controlled trial, which has not been done.", refs: [712] },
     ],
-    k: [["Route", "Topical shampoo"], ["Systemic absorption", "Negligible from shampoo"], ["Half-life (oral)", "About 8 hours"]], ke: "established",
+    k: [["Route", "Topical shampoo; oral tablets exist for systemic infections"], ["Systemic absorption", "Negligible from the shampoo"], ["Time to peak (oral)", "1 to 2 hours, taken with a meal"], ["Half-life (oral)", "Biphasic: about 2 hours over the first 10 hours, then about 8 hours"], ["Absorption (oral)", "Needs stomach acid: after a proton-pump inhibitor, exposure fell to 17% of normal"], ["Excretion (oral)", "About 57% in feces through the bile; about 13% in urine, of which 2 to 4% is unchanged"]], ke: "established", kr: [713, 4252], kn: "The oral figures are given for context. Almost nothing reaches the bloodstream from the shampoo, which is the form this entry covers.",
     related: ["finasteride", "minoxidil"] });
 
-  A.add({ slug: "clascoterone", updated: "2026-10-17", name: "Clascoterone", aliases: ["CB-03-01", "Winlevi", "Breezula"], category: "skin", status: "Approved",
+  A.add({ slug: "clascoterone", updated: "2026-12-11", name: "Clascoterone", aliases: ["CB-03-01", "Winlevi", "Breezula"], category: "skin", status: "Approved",
     class: "Topical androgen receptor antagonist", developer: "Cassiopea / Cosmo Pharmaceuticals", tags: ["acne", "hair loss", "anti-androgen"],
     summary: "A topical anti-androgen approved for acne in 2020. It breaks down to inactive cortexolone in the blood, so it acts locally. A higher-strength solution is being developed for hair loss.",
     names: "Sold as Winlevi 1% cream for acne. A solution (Breezula) is in late-stage trials for male pattern hair loss.",
@@ -530,10 +530,10 @@
       { title: "Long-term open-label extension in acne", evidence: "human obs", meta: ["609 patients from the phase 3 trials; 347 completed", "clascoterone 1% cream twice daily to face, trunk or both", "up to 9 months", "open-label extension"], body: "18.1% had a treatment-emergent adverse event, most often a cold. 14 patients had 19 events related to the cream, and 9 stopped because of them. None of the 7 serious events was judged treatment related.", refs: [715] },
       { title: "SCALP 1 and SCALP 2: male pattern hair loss", evidence: "human rct", meta: ["1,465 men with mild to moderate androgenetic alopecia at 51 centres in the US and Europe", "clascoterone 5% topical solution or vehicle", "6 months double-blind, then 6 months with responders re-randomized to continue or switch to vehicle", "two identical randomized, vehicle-controlled phase 3 trials"], body: "The company reports that both trials met their endpoints on target-area hair count at 6 months. Men who stayed on clascoterone for 12 months had a 2.39-fold greater improvement in hair count than those switched to vehicle. Safety was reported as comparable to vehicle, with no significant systemic hormonal effects.", note: "Company-reported (April 2026) and not peer reviewed. The release gives no absolute hair counts or p-values. The company plans an FDA filing in early 2027.", refs: [716] },
     ],
-    k: [["Route", "Topical"], ["Systemic exposure", "Low; rapidly hydrolyzed to cortexolone"], ["Half-life", "Short systemically"]], ke: "established",
+    k: [["Route", "Topical cream"], ["Systemic exposure", "Low: mean peak 4.5 ng/mL after two weeks of twice-daily use of about 6 g"], ["Protein binding", "84 to 89%"], ["Metabolism", "Hydrolyzed to cortexolone, which sits at or below the limit of measurement in plasma"], ["Half-life", "Not given in the label"], ["Drug interactions", "No meaningful effect on the major CYP enzymes at twice the maximum exposure"]], ke: "established", kr: [4253], kn: "Exposure was measured in 20 adults with moderate to severe acne, and separately in 22 adolescents.",
     related: ["pyrilutamide", "ru-58841", "finasteride"] });
 
-  A.add({ slug: "pyrilutamide", updated: "2026-10-17", name: "Pyrilutamide", aliases: ["KX-826"], category: "skin", status: "Investigational",
+  A.add({ slug: "pyrilutamide", updated: "2026-12-11", name: "Pyrilutamide", aliases: ["KX-826"], category: "skin", status: "Investigational",
     class: "Topical androgen receptor antagonist", developer: "Kintor Pharmaceutical", tags: ["hair loss", "anti-androgen", "topical"],
     summary: "A topical androgen receptor blocker developed in China for hair loss and acne. Early trials were encouraging; later-phase results have been mixed.",
     names: "Developed by Kintor in China and the US. Not approved.",
@@ -545,10 +545,10 @@
       { title: "First China phase 3, 0.5%", evidence: "human rct", meta: ["740 adult men with androgenetic alopecia in China", "pyrilutamide 0.5% solution, about 1 mL (7 sprays) twice daily, or placebo", "24 weeks", "multicenter, randomized, double-blind, placebo-controlled"], body: "Hair count rose from baseline (P < 0.0001), but the gain over placebo was not statistically significant at any visit. No serious adverse events were reported.", note: "A failed primary endpoint, by the company's own filing.", refs: [717, 719] },
       { title: "Pivotal China phase 2/3, 1.0% and 0.5%", evidence: "human rct", meta: ["666 men in the phase 3 stage", "pyrilutamide 1.0% or 0.5% twice daily, or placebo", "24 weeks of treatment, then 14 days of safety follow-up", "randomized, double-blind, vehicle-controlled, seamless phase 2/3"], body: "The company reported that both strengths increased target-area hair count significantly more than placebo at 24 weeks, with no drug-related serious adverse events.", note: "Company-reported topline from March 2026, not peer reviewed. A marketing application in China is reported to be in progress.", refs: [718] },
     ],
-    k: [["Route", "Topical"], ["Systemic exposure", "Low"]], ke: "human rct",
+    k: [["Route", "Topical solution applied to the scalp"], ["Systemic absorption", "Measured in two completed phase 1 trials (single and multiple ascending doses, healthy men), but no results have been published or posted"], ["Half-life", "No published value"]], ke: "unknown", kr: [4300, 4301], kn: "The earlier 'Low' systemic exposure could not be traced to any published source. Phase 1 PK outcomes (Cmax, AUC, half-life) were registered, but the data are not public.",
     related: ["clascoterone", "ru-58841", "topilutamide"] });
 
-  A.add({ slug: "topilutamide", updated: "2026-10-17", name: "Topilutamide", aliases: ["Fluridil", "Eucapil"], category: "skin", status: "Approved",
+  A.add({ slug: "topilutamide", updated: "2026-12-11", name: "Topilutamide", aliases: ["Fluridil", "Eucapil"], category: "skin", status: "Approved",
     class: "Topical androgen receptor antagonist", developer: "Interpharma Praha (Czech Republic)", tags: ["hair loss", "anti-androgen", "topical"],
     summary: "A topical anti-androgen registered as a cosmetic in the Czech Republic. A small trial found more hairs in the growth phase.",
     names: "Sold as Eucapil, registered as a cosmetic in the Czech Republic and some other European countries. Not approved as a drug.",
@@ -559,7 +559,7 @@
     t: [
       { title: "Fluridil: first clinical experience", evidence: "human rct", meta: ["43 men with androgenetic alopecia (Norwood II–Va); a separate patch test in 20 men", "2% fluridil topical or placebo", "3 months blinded, with phototrichograms continuing to 9 months", "double-blind, placebo-controlled"], body: "The share of growth-phase (anagen) hairs stayed the same on placebo and rose on fluridil, from 76% to 85% at 3 months and 87% at 9 months. Sexual function, blood counts and blood chemistry stayed normal. In the patch test, fluridil caused no sensitization or irritation.", note: "One small trial by the developer. It measured the anagen percentage, not hair counts.", refs: [720] },
     ],
-    k: [["Route", "Topical"], ["Systemic exposure", "Low; hydrolyzed to an inactive form"]], ke: "human obs",
+    k: [["Route", "Topical, 2% solution on the scalp in the trial"], ["Systemic absorption", "None detected: neither fluridil nor its breakdown product BP-34 was found in blood at baseline, 3 months or 90 days in 43 men"], ["Skin breakdown", "Fluridil is hydrolytically degraded; the degradation product is BP-34 (described by the authors as the decomposition product)"]], ke: "human rct", kr: [4302], kn: "Single small early study by the compound's developer; assay detection limit not given in the abstract.",
     related: ["pyrilutamide", "ru-58841"] });
 
   A.add({ slug: "ru-58841", updated: "2026-10-17", name: "RU-58841", aliases: ["PSK-3841", "HMR-3841"], category: "skin", status: "Research only",
@@ -574,7 +574,7 @@
     k: [["Route", "Topical"], ["Systemic absorption", NE], ["Half-life", NE]], ke: "animal", kr: [35],
     related: ["tri-blend-topical", "pyrilutamide", "clascoterone"] });
 
-  A.add({ slug: "pp405", updated: "2026-10-17", name: "PP405", aliases: ["JXL-069"], category: "skin", status: "Investigational",
+  A.add({ slug: "pp405", updated: "2026-12-11", name: "PP405", aliases: ["JXL-069"], category: "skin", status: "Investigational",
     class: "Topical LDH inhibitor (follicle stem cell activator)", developer: "Pelage Pharmaceuticals (UCLA research)", tags: ["hair loss", "stem cells", "topical"],
     summary: "A topical drug designed to reactivate dormant hair follicle stem cells by inhibiting lactate dehydrogenase. It is in early clinical trials.",
     names: "Developed by Pelage from UCLA research on follicle stem cell metabolism. In phase 2 trials. Not approved.",
@@ -585,10 +585,10 @@
     t: [
       { title: "Phase 2a in androgenetic alopecia", evidence: "human rct", meta: ["78 men and women with androgenetic alopecia", "PP405 0.05% topical gel once daily to the scalp, or vehicle gel", "4 weeks of treatment, follow-up to 12 weeks", "randomized, placebo-controlled phase 2 (NCT06393452)"], body: "The primary safety endpoint was met. The company reports that at week 8, 31% of men with more advanced hair loss had a hair-density increase above 20%, against none on placebo, and that no PP405 was detected in blood.", note: "Company-reported (June 2025) and not peer reviewed. The release gives no p-value or group sizes, and the 31% applies to a subgroup. The registry lists the trial as completed in October 2025 with no posted results.", refs: [721, 722] },
     ],
-    k: [["Route", "Topical"], ["Systemic exposure", "Low by design"]], ke: "human rct",
+    k: [["Route", "Topical gel, 0.05%, once daily to the scalp"], ["Systemic absorption", "Not detectable: plasma PP405 was 0 ng/mL at 2 hours after dosing on days 1, 14 and 28 in all 51 treated adults"], ["Longer use", "Also 0 ng/mL at 2 hours post-dose on days 1, 28, 56 and 84 of a 3-month open-label extension (20 people, 16 at day 84)"]], ke: "human rct", kr: [4303], kn: "Blood was sampled at one time point (2 hours after the dose), so a later peak cannot be ruled out. Results are posted on the registry; no peer-reviewed paper found.",
     related: ["sm04554", "ptd-dbm", "minoxidil"] });
 
-  A.add({ slug: "sm04554", updated: "2026-10-17", name: "SM04554", aliases: ["Dalosirvat"], category: "skin", status: "Investigational",
+  A.add({ slug: "sm04554", updated: "2026-12-11", name: "SM04554", aliases: ["Dalosirvat"], category: "skin", status: "Investigational",
     class: "Topical Wnt pathway activator", developer: "Samumed (now Biosplice)", tags: ["hair loss", "Wnt", "topical"],
     summary: "A topical Wnt pathway activator tested for male pattern hair loss. Its two registered controlled trials did not beat vehicle or placebo, and development appears to have stopped.",
     names: "Developed by Samumed for androgenetic alopecia. Not approved.",
@@ -600,10 +600,10 @@
       { title: "Phase 2, 0.15% and 0.25% (registry results)", evidence: "human rct", meta: ["302 men with androgenetic alopecia", "SM04554 0.15% or 0.25% topical solution once daily, or vehicle", "90 days of treatment (primary endpoint), follow-up to day 135", "randomized, double-blind, vehicle-controlled phase 2 (NCT02275351)"], body: "At day 90, non-vellus hair count rose by 4.2 (0.15%) and 3.2 (0.25%) against 6.2 on vehicle. Neither dose beat vehicle (P = 0.43 and 0.16). Self-assessed and investigator-assessed hair growth did not differ either.", refs: [724] },
       { title: "Phase 2/3, 48 weeks (registry results)", evidence: "human rct", meta: ["675 men with androgenetic alopecia", "SM04554 0.15% or 0.25% topical solution once daily, or placebo", "primary endpoint at week 48", "randomized, triple-blind, placebo-controlled phase 2/3 (NCT03742518)"], body: "Hair count at week 48 did not differ from placebo for either dose (rate ratios 1.02, P = 0.54, and 1.01, P = 0.75). Secondary hair counts at weeks 12–36 were also no different. Serious adverse events were rare and similar across arms.", note: "Both registered controlled trials missed their primary endpoints. Development appears to have stopped.", refs: [725] },
     ],
-    k: [["Route", "Topical"], ["Systemic exposure", "Low"]], ke: "human rct",
+    k: [["Route", "Topical solution, 0.15% or 0.25%, applied daily to the scalp"], ["Systemic absorption", "No blood-level result found: the registered phase 2 trials list no pharmacokinetic outcome and none is published"], ["Half-life", "No published value"]], ke: "unknown", kr: [4304, 4305], kn: "The earlier 'Low' systemic exposure could not be traced to any source. Registry records for the three trials were checked.",
     related: ["ptd-dbm", "pp405"] });
 
-  A.add({ slug: "ptd-dbm", updated: "2026-10-17", name: "PTD-DBM", aliases: ["PTD-DBM peptide"], category: "skin", status: "Research only",
+  A.add({ slug: "ptd-dbm", updated: "2026-12-11", name: "PTD-DBM", aliases: ["PTD-DBM peptide"], category: "skin", status: "Research only",
     class: "Wnt pathway–activating peptide (CXXC5 inhibitor)", developer: "Yonsei University (Korea)", tags: ["hair loss", "Wnt", "peptide"],
     summary: "A peptide that blocks CXXC5, a brake on Wnt signaling in hair follicles. It promoted hair regrowth in mice, especially with valproic acid. There are no human trials.",
     names: "Developed in Korean academic research. Not in clinical development.",
@@ -612,10 +612,10 @@
     r: [noHuman, vendor],
     a: [["CXXC5–Dishevelled", "animal", "Disrupts CXXC5 binding to Dishevelled, releasing Wnt signaling"], ["Hair regrowth", "animal", "Promoted hair regrowth and wound-induced hair neogenesis in mice"]],
     t: [], noTrials: "It has never been tested in humans. CXXC5 was raised in miniaturized follicles from human balding scalp, and in mice a peptide that blocks CXXC5 from binding Dishevelled switched on Wnt signaling and sped up hair regrowth.", noTrialsRefs: [726],
-    k: [["Route", "Topical in mouse studies"], ["Half-life", NE]], ke: "animal",
+    k: [["Route", "Applied topically each day to wounded skin of mice (100 micromolar) in the wound-healing study"], ["Skin penetration", "A fluorescent-labelled version was reported to reach cells in cultured cells and in mouse skin; the amount was not measured"], ["Systemic absorption", "No blood levels reported"], ["Half-life", "Not measured in any species"]], ke: "animal", kr: [4306], kn: "The cell-penetrating tag (PTD) was added so the peptide enters cells; delivery was shown by fluorescence only.",
     related: ["sm04554", "pp405"] });
 
-  A.add({ slug: "ahk-cu", updated: "2026-10-17", name: "AHK-Cu", aliases: ["Copper tripeptide AHK"], category: "skin", status: "Approved",
+  A.add({ slug: "ahk-cu", updated: "2026-12-11", name: "AHK-Cu", aliases: ["Copper tripeptide AHK"], category: "skin", status: "Approved",
     class: "Copper-binding tripeptide", developer: "Cosmetic peptide research", tags: ["copper peptide", "hair", "cosmetic"],
     summary: "A copper peptide related to GHK-Cu, used in hair and skin cosmetics. Cell studies suggest it supports hair follicle growth. Human evidence is minimal.",
     names: "Used as a cosmetic ingredient in hair and skin products. The \"Approved\" status refers to cosmetic use only.",
@@ -624,10 +624,10 @@
     r: [["Skin irritation", "low", "Occasional irritation", "anecdotal"], vendor],
     a: [["Dermal papilla cells", "in vitro", "Promoted dermal papilla cell growth and reduced apoptosis in culture"]],
     t: [], noTrials: "There are no controlled human trials. In the laboratory it lengthened isolated human hair follicles and increased dermal papilla cell growth.", noTrialsRefs: [727],
-    k: [["Route", "Topical; injection in informal use"], ["Half-life", NE]], ke: "in vitro",
+    k: [["Tested in", "Isolated human hair follicles and cultured dermal papilla cells, at 10^-12 to 10^-9 molar"], ["Skin penetration", "No data found for AHK-Cu"], ["Systemic absorption", "No data found"], ["Half-life", "Not measured in any species"]], ke: "in vitro", kr: [4307], kn: "Published skin-permeation work found concerns the different peptide GHK-Cu and was not carried over. The earlier 'injection in informal use' line has no source and was removed. 'Approved' status presumably means cosmetic use only; not checked here.",
     related: ["ghk-cu", "minoxidil"] });
 
-  A.add({ slug: "snap-8", updated: "2026-10-17", name: "SNAP-8", aliases: ["Acetyl octapeptide-3"], category: "skin", status: "Approved",
+  A.add({ slug: "snap-8", updated: "2026-12-11", name: "SNAP-8", aliases: ["Acetyl octapeptide-3"], category: "skin", status: "Approved",
     class: "SNARE-mimicking cosmetic peptide", developer: "Lipotec", tags: ["wrinkles", "cosmetic", "peptide"],
     summary: "A cosmetic peptide that mimics part of the SNAP-25 protein to reduce muscle contraction in expression lines, a \"topical Botox\" claim with modest evidence.",
     names: "Sold by Lipotec as a cosmetic ingredient (INCI: acetyl glutamyl heptapeptide-1 / acetyl octapeptide-3). An extended version of argireline. The \"Approved\" status refers to cosmetic use only.",
@@ -638,7 +638,7 @@
     t: [
       { title: "Microneedle patch combining acetyl octapeptide-3 with other actives", evidence: "human rct", meta: ["24 healthy adults", "dissolving hyaluronic acid microneedle patch with acetyl octapeptide-3, ascorbyl glucoside and cyclic lysophosphatidic acid, against a plain hyaluronic acid patch, overnight under the eyes", "28 days", "split-face, placebo-controlled comparison"], body: "Under-eye wrinkles, skin water loss, elasticity and lift improved more on the active patch side. No adverse effects were reported.", note: "Several actives were delivered by microneedle, so this does not isolate SNAP-8 and does not apply to an ordinary cream.", refs: [728] },
     ],
-    k: [["Route", "Topical"], ["Skin penetration", "Limited"]], ke: "in vitro",
+    k: [["Route", "Topical (cosmetic ingredient)"], ["Skin penetration", "No measurement found in PubMed, Europe PMC or regulator sources"], ["Systemic absorption", "No data found"], ["Half-life", "Not measured"]], ke: "unknown", kn: "Searches of PubMed and Europe PMC for acetyl octapeptide-3 and SNAP-8 returned no dermal-absorption or PK study. Only manufacturer material mentions penetration, and that was not used.",
     related: ["ghk-cu", "ahk-cu"] });
 
   /* ================================================================ Melanocortin */
@@ -681,6 +681,18 @@
   /* ================================================================ Bioregulators */
   const bioNote = "Khavinson peptide bioregulators: evidence comes almost entirely from one Russian research school, with little independent replication.";
   const bioRisks = [["Evidence base", "moderate", "Nearly all studies come from the St. Petersburg Institute of Bioregulation and Gerontology", "established"], ["Human safety", "unknown", "No independent controlled human safety data", "unknown"], vendor];
+  /* Pharmacokinetics for the whole class. Searched by name and by sequence in December 2026: not one of
+   * these peptides has a pharmacokinetic study in any species, so every table below says so rather than
+   * carrying the "minutes for short peptides" figure and the assumed peptidase cleavage it used to.
+   * BIO_CLASS is the group's own transporter review, which is the only source that covers all of them. */
+  const BIO_CLASS = 4270, BIO_DOCK = 4271, BIO_CELL = 4272;
+  const bioPkRows = (route) => [["Route", (route || "Oral capsules, injection or sublingual") + "; no approved product"],
+    ["Absorption", "Not measured: whether the intact peptide reaches the blood is unanswered"],
+    ["Half-life", "Not measured"], ["Metabolism", "Not measured"]];
+  const bioPkNote = "No pharmacokinetic study of this compound was found in any species, searching by name and by sequence. "
+    + "The only transport data for the class are computer-docking predictions of binding to the PEPT1 and LAT transporters, which measure nothing about absorption. "
+    + "The earlier “minutes” half-life and the assumption of peptidase cleavage both had no source and are gone: the same research group reports that stability "
+    + "differs between its peptides and that some resist hydrolysis, so neither outcome can be assumed.";
   const bio = (slug, name, target, seq, extra) => A.add({ slug, name, aliases: extra.aliases || [], category: "bioregulators", status: extra.status || "Research only",
     class: "Short peptide bioregulator", developer: "V. Khavinson, St. Petersburg Institute of Bioregulation and Gerontology", tags: ["bioregulator", "Khavinson", ...(extra.tags || [])],
     summary: extra.summary,
@@ -689,65 +701,81 @@
     pubchem: false, pnote: bioNote, p: [["Claimed organ effect", 2], ["Risk load", 1, 1], ["Evidence quality", 1]],
     r: [...bioRisks, ...(extra.r || [])], a: [["Gene expression", "in vitro", `Reported to change gene expression in ${target} cells in culture`], ...(extra.a || [])],
     t: extra.t || [], noTrials: extra.noTrials || "Clinical claims come from Russian studies that are small and mostly not independently replicated.", noTrialsRefs: extra.noTrialsRefs,
-    k: [["Route", extra.route || "Oral capsules, injection or sublingual"], ["Half-life", "Minutes for short peptides; not established"], ["Metabolism", "Peptidase cleavage"]], ke: "unknown",
+    k: extra.k || bioPkRows(extra.route), ke: extra.ke || "unknown", kn: extra.kn || bioPkNote, kr: extra.kr || [BIO_CLASS],
     related: ["epitalon", ...(extra.related || [])], ...(extra.added ? { added: extra.added } : {}), ...(extra.updated ? { updated: extra.updated } : {}) });
 
   bio("bronchogen", "Bronchogen", "the bronchial lining", "Ala-Asp-Glu-Leu (AEDL)", { tags: ["lungs"], summary: "A four-amino-acid bioregulator claimed to support the bronchial lining and reduce lung inflammation.", related: ["chonluten"],
     noTrials: "No human trial is indexed in PubMed. The strongest evidence is a rat study from the originating group, in which it reversed bronchial remodeling and reduced inflammation in a model of chronic obstructive lung disease.",
     noTrialsRefs: [669],
-    updated: "2026-10-17" });
+    kn: bioPkNote + " " + "The only uptake data are in vitro: a fluorescein-labelled version entered the cytoplasm, nucleus and nucleolus of cultured HeLa cells. That says nothing about oral absorption, blood levels, brain entry or clearance in an animal. A docking study ranks this sequence among the stronger predicted ligands of the LAT and PEPT transporters, which is a model result, not a measurement.",
+    kr: [BIO_CLASS, BIO_DOCK, BIO_CELL],
+    updated: "2026-12-11" });
   bio("chonluten", "Chonluten", "bronchial and gastric mucosa", "Glu-Asp-Gly (EDG)", { tags: ["lungs"], summary: "A three-amino-acid bioregulator claimed to support lung and stomach lining health.", related: ["bronchogen"],
     noTrials: "No human trial is indexed in PubMed. The strongest evidence is a cell-line study in which it reduced TNF release by human monocytes exposed to bacterial lipopolysaccharide.",
     noTrialsRefs: [670],
-    updated: "2026-10-17" });
+    updated: "2026-12-11" });
   bio("cardiogen", "Cardiogen", "heart muscle", "Ala-Glu-Asp-Arg (AEDR)", { tags: ["heart"], summary: "A four-amino-acid bioregulator claimed to support heart tissue repair.", related: ["vesugen"],
     noTrials: "No human trial is indexed in PubMed. In work from the originating group it stimulated cell growth in rat heart tissue cultures and slowed the growth of transplanted sarcoma in rats.",
     noTrialsRefs: [671],
-    updated: "2026-10-17" });
+    kn: bioPkNote + " " + "A docking study ranks this sequence among the stronger predicted ligands of the LAT and PEPT transporters, which is a model result, not a measurement. The sequence behind that match is the one commonly listed for this product, which could not be confirmed from a source.",
+    kr: [BIO_CLASS, BIO_DOCK],
+    updated: "2026-12-11" });
   bio("cortagen", "Cortagen", "the brain cortex", "Ala-Glu-Asp-Pro (AEDP)", { tags: ["brain"], summary: "A four-amino-acid bioregulator claimed to support brain cortex function, stress resilience and memory.", related: ["pinealon"],
     noTrials: "No human trial is indexed in PubMed. In cultured blood cells from people aged 75–88, it and related short peptides activated ribosomal genes and loosened condensed chromatin. Cortexin, a different brain-extract drug, has Russian clinical studies that do not apply here.",
     noTrialsRefs: [667],
-    updated: "2026-10-17" });
+    updated: "2026-12-11" });
   bio("crystagen", "Crystagen", "the immune system", "Glu-Asp-Pro (EDP)", { tags: ["immune"], summary: "A three-amino-acid bioregulator claimed to support immune function.", related: ["vilon", "thymalin"],
     noTrials: "No study of this peptide in humans is indexed in PubMed, and animal work is limited to a single Russian rodent study.",
-    updated: "2026-10-17" });
+    updated: "2026-12-11" });
   bio("livagen", "Livagen", "the liver", "Lys-Glu-Asp-Ala (KEDA)", { tags: ["liver"], summary: "A four-amino-acid bioregulator claimed to support liver function and to relax chromatin in aging cells.", related: ["ovagen"],
     noTrials: "No human trial is indexed in PubMed. In cultured lymphocytes from older donors it activated ribosomal genes and decondensed heterochromatin, which is not evidence of any effect on the liver.",
     noTrialsRefs: [668, 667],
-    updated: "2026-10-17" });
+    k: [["Route", "Oral capsules, injection or sublingual; no approved product"], ["Absorption", "Not measured: whether the intact peptide reaches the blood is unanswered"], ["Half-life", "Not measured"], ["Metabolism", "Not measured in a living animal; in rat intestine the peptide resisted hydrolysis rather than being cleaved"]],
+    ke: "in vitro",
+    kn: "Livagen is the only peptide in this class with any stability data: small-intestine peptide hydrolases in the rat did not hydrolyse it even slightly, which is the opposite of the peptidase cleavage this table used to assert. No absorption, blood-level, half-life or excretion study was found. The class review reports it resisting hydrolysis for 3 to 4 hours in several media, but its citation for that does not plainly match the claim, so it is treated as secondhand.",
+    kr: [BIO_CLASS, 4273],
+    updated: "2026-12-11" });
   bio("ovagen", "Ovagen", "the liver and gastrointestinal tract", "Glu-Asp-Leu (EDL)", { tags: ["liver"], summary: "A three-amino-acid bioregulator claimed to support the liver and digestive tract.", related: ["livagen"],
     noTrials: "No study of this peptide in humans or animals is indexed in PubMed.",
-    updated: "2026-10-17" });
+    updated: "2026-12-11" });
   bio("pinealon", "Pinealon", "the brain and pineal gland", "Glu-Asp-Arg (EDR)", { tags: ["brain", "sleep"], summary: "A three-amino-acid bioregulator claimed to protect neurons and normalize circadian rhythm.", related: ["cortagen", "dsip"],
     t: [
       { title: "Small Russian study in older adults with brain syndrome", evidence: "human obs", meta: ["32 adults aged 41–83 with multiple chronic conditions and organic brain syndrome in remission", "Pinealon or Vesugen (dose not reported)", "duration not reported", "clinical study; no comparator described"], body: "The authors report 'anabolic' effects and slower biological aging by their indices. They also found pro-oxidant activity and a fall in CD34+ blood stem cells, which they read as suppressed blood cell production.", note: "No comparator is described, and the outcomes are composite 'biological age' scores. The authors' own data include two unexplained adverse-direction signals.", refs: [666] },
     ],
     r: [["Blood stem cells", "unknown", "The only human study reported a fall in CD34+ blood stem cells and pro-oxidant activity", "human obs", "The authors read the CD34+ change as inhibition of blood cell production. It has not been followed up.", [666]]],
-    updated: "2026-10-17" });
+    kn: bioPkNote + " " + "The only uptake data are in vitro: a fluorescein-labelled version entered the cytoplasm, nucleus and nucleolus of cultured HeLa cells. That says nothing about oral absorption, blood levels, brain entry or clearance in an animal. A docking study ranks this sequence among the stronger predicted ligands of the LAT and PEPT transporters, which is a model result, not a measurement.",
+    kr: [BIO_CLASS, BIO_DOCK, BIO_CELL],
+    updated: "2026-12-11" });
   bio("cartalax", "Cartalax", "cartilage", "Ala-Glu-Asp (AED)", { tags: ["joints", "cartilage"], summary: "A three-amino-acid bioregulator claimed to support cartilage and slow joint aging.", related: ["chonluten"],
     r: [["Identity", "moderate", "Some sellers list it as Ala-Glu-Asp-Gly, which is the sequence of epitalon, not the Ala-Glu-Asp studied as cartalax", "established", "Half Nattys lists Ala-Glu-Asp-Gly. The published cartilage work uses the three-amino-acid AED peptide.", [885, 886]]],
     a: [["Chondrocyte aging", "in vitro", "In human chondrocyte cultures it normalized markers of the aging secretory phenotype, including p16, p21, p53, TNF-α and IL-1α"], ["Cartilage gene expression", "in vitro", "Raised SOX9, aggrecan, type II collagen and COMP in aging human mesenchymal stem cells"]],
     noTrials: "No human trial is indexed in PubMed. The strongest evidence is two cell studies from the originating group, in which AED normalized aging markers in human chondrocytes and stimulated cartilage-forming genes in aging stem cells.",
     noTrialsRefs: [885, 886],
-    added: "2026-10-18", updated: "2026-10-18" });
+    added: "2026-10-18", updated: "2026-12-11" });
   bio("prostamax", "Prostamax", "the prostate", "Lys-Glu-Asp-Pro (KEDP)", { tags: ["prostate"], summary: "A four-amino-acid bioregulator claimed to support prostate health.", related: ["testagen"],
     noTrials: "No human trial is indexed in PubMed. In cultured blood cells from people aged 75–88 it decondensed chromatin. Prostatilen, a bovine prostate extract with Russian trials, is a different product, and its data do not apply.",
     noTrialsRefs: [667, 675],
-    updated: "2026-10-17" });
+    kn: bioPkNote + " " + "A docking study ranks this sequence among the stronger predicted ligands of the LAT and PEPT transporters, which is a model result, not a measurement.",
+    kr: [BIO_CLASS, BIO_DOCK],
+    updated: "2026-12-11" });
   bio("testagen", "Testagen", "the testes", "Lys-Glu-Asp-Gly (KEDG)", { tags: ["testes"], summary: "A four-amino-acid bioregulator claimed to support testicular function. There is no controlled evidence that it raises testosterone.", related: ["prostamax"],
     noTrials: "No study of this peptide in humans or animals is indexed in PubMed.",
-    updated: "2026-10-17" });
+    kn: bioPkNote + " " + "The only uptake data are in vitro: a fluorescein-labelled version entered the cytoplasm, nucleus and nucleolus of cultured HeLa cells. That says nothing about oral absorption, blood levels, brain entry or clearance in an animal. A docking study ranks this sequence among the stronger predicted ligands of the LAT and PEPT transporters, which is a model result, not a measurement.",
+    kr: [BIO_CLASS, BIO_DOCK, BIO_CELL],
+    updated: "2026-12-11" });
   bio("vesugen", "Vesugen", "blood vessel walls", "Lys-Glu-Asp (KED)", { tags: ["blood vessels"], summary: "A three-amino-acid bioregulator claimed to support blood vessel health.", related: ["cardiogen"],
     t: [
       { title: "Small Russian study in older adults with brain syndrome", evidence: "human obs", meta: ["32 adults aged 41–83 with multiple chronic conditions and organic brain syndrome in remission", "Vesugen or Pinealon (dose not reported)", "duration not reported", "clinical study; no comparator described"], body: "The authors report a stronger effect on 'biological age' indices with Vesugen than with Pinealon. They also found pro-oxidant activity and a fall in CD34+ blood stem cells.", note: "There is no described comparator, and the outcomes are composite scores. It is the only human report on Vesugen.", refs: [666] },
     ],
     r: [["Blood stem cells", "unknown", "The only human study reported a fall in CD34+ blood stem cells and pro-oxidant activity", "human obs", "The authors read the CD34+ change as inhibition of blood cell production. It has not been followed up.", [666]]],
-    updated: "2026-10-17" });
+    updated: "2026-12-11" });
   bio("vilon", "Vilon", "the thymus and immune system", "Lys-Glu (KE)", { tags: ["immune", "thymus"], summary: "A two-amino-acid bioregulator, the shortest in the series, claimed to support thymus and immune function.", related: ["thymalin", "crystagen"],
     t: [
       { title: "Vilon in type 1 diabetes: clotting markers", evidence: "contested", meta: ["patients of different ages with destabilized type 1 diabetes (number not reported)", "Vilon (Lys-Glu) added to standard treatment", "duration not reported", "indexed as randomized; design not described"], body: "The authors report that Vilon reduced or abolished laboratory signs of low-grade intravascular clotting, with a weaker effect in older patients with severe disease.", note: "The outcomes are clotting markers, and the report comes from the developer's group with co-authors from the bioregulator institute.", refs: [665] },
     ],
-    updated: "2026-10-17" });
+    kn: bioPkNote + " " + "A docking study ranks this sequence among the stronger predicted ligands of the LAT and PEPT transporters, which is a model result, not a measurement. The class review also reports this dipeptide being hydrolysed more readily than the others, but gives no figures and no primary source.",
+    kr: [BIO_CLASS, BIO_DOCK],
+    updated: "2026-12-11" });
   bio("thymalin", "Thymalin", "the thymus and immune system", null, { status: "Approved", tags: ["immune", "thymus"], route: "Intramuscular injection",
     summary: "A polypeptide extract of calf thymus, prescribed in Russia as an immune modulator. It is the original product from which Vilon and other short peptides were derived.",
     names: "Approved in Russia as an immunomodulator since the 1980s. Not approved elsewhere.", related: ["vilon", "thymosin-alpha-1"],
@@ -755,7 +783,10 @@
       { title: "Thymalin and epithalamin in older adults", evidence: "contested", meta: ["older adults in St Petersburg and Kiev (group sizes not reported)", "thymalin, epithalamin, or both, given during the first 2–3 years", "6–8 years of observation", "reported as randomized and controlled"], body: "The authors report 2.0- to 2.1-fold lower mortality with thymalin, and 2.0- to 2.4-fold fewer acute respiratory infections, against controls.", note: "Implausibly large effects on all-cause mortality, from the originating institutes. They have not been reproduced elsewhere.", refs: [614] },
       { title: "Thymalin added to standard COVID-19 treatment", evidence: "human obs", meta: ["hospitalized COVID-19 patients (number not reported)", "thymalin added to standard therapy, against standard therapy alone", "hospital stay", "comparative clinical report; randomization not stated"], body: "IL-6, C-reactive protein and D-dimer fell faster with thymalin, and T-cell measures recovered faster.", note: "The outcomes are laboratory markers, not survival or recovery. The authors are the drug's developers.", refs: [664] },
     ],
-    updated: "2026-10-17" });
+    k: [["Route", "Intramuscular injection, 5 to 20 mg daily for 3 to 10 days"], ["What it is", "A calf-thymus extract, not one defined peptide, so no single half-life can be assigned"], ["Absorption", "Not studied: the Russian instruction has no pharmacokinetics section, and the Ukrainian one states none was done"], ["Half-life", "Not measured"], ["Metabolism", "Not measured"]],
+    kn: "The “short peptide” framing does not fit this product: it is a thymus extract, and the label gives the mass of extract rather than of any identified peptide. Two dipeptides, Lys-Glu and Glu-Trp, have been identified in it, but no study follows them after injection. The Russian instruction was read through Vidal's reproduction rather than the GRLS register itself.",
+    kr: [4274, 4275, 4276, 4277],
+    updated: "2026-12-11" });
 
   /* ================================================================ Health & support */
   A.add({ slug: "rosuvastatin", updated: "2026-12-11", name: "Rosuvastatin", aliases: ["Crestor"], category: "health", status: "Approved",
@@ -982,7 +1013,7 @@
     k: [["Route", "Oral"], ["Bioavailability", "Not determined"], ["Time to peak", "About 2 hours"], ["Half-life", "About 17.5 hours"], ["Protein binding", "About 94%"], ["Metabolism", "Liver, CYP3A4"], ["Excretion", "About 61% feces, 36% urine, as metabolites"]], ke: "established", kr: [799],
     related: ["sildenafil"] });
 
-  A.add({ slug: "dapoxetine", updated: "2026-10-17", name: "Dapoxetine", aliases: ["Priligy"], category: "health", status: "Approved",
+  A.add({ slug: "dapoxetine", updated: "2026-12-11", name: "Dapoxetine", aliases: ["Priligy"], category: "health", status: "Approved",
     class: "Short-acting SSRI", developer: "Eli Lilly; later Janssen / Menarini", tags: ["premature ejaculation", "SSRI"],
     summary: "A fast-acting, short-lived SSRI designed to be taken on demand for premature ejaculation. It is approved in many countries but not the US.",
     names: "Sold as Priligy in Europe, Asia and Latin America. The FDA did not approve it.",
@@ -995,7 +1026,7 @@
       { title: "Phase 3 in 22 countries", evidence: "human rct", meta: ["1,162 men with premature ejaculation; 618 completed", "dapoxetine 30 or 60 mg, or placebo, on demand", "24 weeks", "randomized, double-blind, placebo-controlled"], body: "Mean time to ejaculation rose from 0.9 minutes to 1.9 (placebo), 3.2 (30 mg) and 3.5 minutes (60 mg). Side effects led 1.3%, 3.9% and 8.2% to stop.", refs: [778] },
       { title: "Phase 3 in the Asia-Pacific region", evidence: "human rct", meta: ["1,067 men; 858 completed", "dapoxetine 30 or 60 mg, or placebo, 1–3 hours before sex", "12 weeks", "randomized, double-blind, placebo-controlled"], body: "Mean time to ejaculation rose from about 1.1 minutes to 2.4 (placebo), 3.9 (30 mg) and 4.2 minutes (60 mg).", refs: [779] },
     ],
-    k: [["Route", "Oral, 1–3 hours before sex"], ["Time to peak", "About 1 hour"], ["Half-life", "About 1.3 hours initially, then about 19 hours terminal"], ["Metabolism", "Liver, CYP2D6 and CYP3A4"], ["Excretion", "Urine"]], ke: "established",
+    k: [["Route", "Oral, 1–3 hours before sex"], ["Bioavailability", "About 42% (range 15–76%)"], ["Time to peak", "About 1–2 hours"], ["Protein binding", "Over 99%"], ["Half-life", "About 1.5 hours at first, then about 19 hours terminal; levels are under 5% of peak by 24 hours"], ["Metabolism", "Liver and kidneys, mainly CYP2D6, CYP3A4 and FMO1; one active metabolite (desmethyldapoxetine)"], ["Excretion", "Urine, as metabolites (conjugates); unchanged drug not detected in urine"], ["Steady state", "Repeat dosing raises exposure by about 50% over a single dose"], ["Food", "A high-fat meal changes absorption only slightly; can be taken with or without food"]], ke: "established", kr: [4330, 4331],
     related: ["tadalafil"] });
 
   A.add({ slug: "trazodone", updated: "2026-12-11", name: "Trazodone", aliases: ["Desyrel"], category: "health", status: "Approved",
@@ -1065,7 +1096,7 @@
     k: [["Route", "Intramuscular, subcutaneous, oral or sublingual"], ["Injection", "Rapidly absorbed; peak within about an hour, and much of a large dose leaves in urine within 8 hours"], ["Oral absorption", "Needs intrinsic factor; about 1% by passive absorption at high doses"], ["Storage", "Stored in the liver for years"], ["Excretion", "Excess cleared in urine"]], ke: "established", kr: [662],
     related: ["metformin", "glutathione"] });
 
-  A.add({ slug: "glutathione", updated: "2026-10-17", name: "Glutathione", aliases: ["GSH", "L-Glutathione"], category: "health", status: "Supplement",
+  A.add({ slug: "glutathione", updated: "2026-12-11", name: "Glutathione", aliases: ["GSH", "L-Glutathione"], category: "health", status: "Supplement",
     class: "Tripeptide antioxidant", developer: "Endogenous molecule", tags: ["antioxidant", "skin lightening", "detox"],
     summary: "The body's main internal antioxidant. Oral glutathione is poorly absorbed, and IV use for skin lightening has drawn regulatory warnings in several countries.",
     names: "Sold as a supplement and given by IV infusion at wellness clinics. Not approved as a drug for skin lightening or detoxification.",
@@ -1079,7 +1110,7 @@
       { title: "Oral glutathione for skin lightening", evidence: "human rct", meta: ["60 healthy medical students in Thailand", "oral glutathione 500 mg/day in two doses, or placebo", "4 weeks", "randomized, double-blind, placebo-controlled"], body: "Melanin index fell more than with placebo at 2 of 6 measured sites, the right face and the sun-exposed forearm. Both arms were well tolerated.", note: "A small, short trial with significance at only some sites. The authors noted that long-term safety has not been established.", refs: [658] },
       { title: "IV glutathione in Parkinson's disease", evidence: "human rct", meta: ["21 patients with Parkinson's disease not adequately controlled on medication", "IV glutathione 1,400 mg or placebo, three times a week", "4 weeks of treatment and 8 weeks of follow-up", "randomized, double-blind, placebo-controlled pilot"], body: "Motor and daily-living scores did not differ from placebo. It was well tolerated, with adverse events similar between groups.", refs: [659] },
     ],
-    k: [["Route", "Oral, intravenous or inhaled"], ["Oral bioavailability", "Low; mostly broken down in the gut"], ["Half-life", "Minutes in blood"]], ke: "human obs",
+    k: [["Route", "Oral, intravenous or inhaled"], ["Oral bioavailability", "Negligible after a single 3 g dose in 7 healthy volunteers: blood glutathione did not rise, as gut and liver enzymes (gamma-glutamyltransferase) break it down"], ["Repeated oral dosing", "In one 6-month trial, 1,000 mg a day raised glutathione by 30–35% in red cells, plasma and lymphocytes; levels fell back to baseline within a month of stopping"], ["Half-life", "Minutes in blood after an intravenous dose (one 1980 experiment)"]], ke: "human obs", kr: [4332, 4333, 4334, 4335], kn: "Oral results conflict: a single dose barely registers in blood, while daily dosing for months raised stores modestly in one trial.",
     related: ["nad-plus", "vitamin-b12"] });
 
   Object.assign(A.references, {
