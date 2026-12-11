@@ -3,4 +3,4 @@
  * Pages that need more (structures.js, the compare scripts) add their own tags after this one. */
 ["data", "entries-aas", "entries-noots", "entries-noots-2", "entries-metabolic", "entries-fatloss", "builder", "entries-faq-1", "entries-faq-2",
   "entries-cns", "entries-products", "entries-guides", "pk", "dosing", "dosing-reported", "monitoring", "interactions", "legal", "entries-new",
-  "refs-research", "refs-legal", "anecdotes", "buy", "uses", "stacks", "app"].forEach((f) => document.write(`<script src="js/${f}.js"><\/script>`));
+  "refs-research", "refs-legal", "refs-pk", "anecdotes", "buy", "uses", "stacks", "app"].forEach((f) => document.write(`<script src="js/${f}.js"><\/script>`));

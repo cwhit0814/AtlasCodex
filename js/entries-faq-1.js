@@ -202,7 +202,7 @@
 
   /* ================================================================ PCT & fertility */
   const aiRisks = (extra) => [["Low estrogen", "high", "Excess suppression causes joint pain, low libido, low mood and lower bone density, and worsens the lipid profile", "established"], ...(extra || [])];
-  A.add({ slug: "anastrozole", updated: "2026-10-17", name: "Anastrozole", aliases: ["Arimidex"], category: "pct", status: "Approved",
+  A.add({ slug: "anastrozole", updated: "2026-12-11", name: "Anastrozole", aliases: ["Arimidex"], category: "pct", status: "Approved",
     class: "Nonsteroidal aromatase inhibitor", developer: "AstraZeneca", tags: ["aromatase inhibitor", "estrogen", "breast cancer"],
     summary: "An aromatase inhibitor approved for breast cancer. It is used off-label on cycle to control estrogen, where overuse commonly drives estradiol too low.",
     names: "Sold as Arimidex for hormone receptor–positive breast cancer in postmenopausal women. Off-label use in men on testosterone is common but not an approved indication.",
@@ -217,7 +217,7 @@
       { title: "Pubertal gynecomastia", evidence: "human rct", meta: ["80 boys aged 11-18 with gynecomastia persisting at least 3 months", "anastrozole 1 mg daily or placebo", "6 months", "randomized, double-blind, placebo-controlled"], body: "A 50% or greater reduction in breast volume occurred in 38.5% on anastrozole and 31.4% on placebo, which was not a significant difference.", refs: [242] },
       { title: "Preventing gynecomastia from an antiandrogen: Against tamoxifen", evidence: "human rct", meta: ["114 men with prostate cancer on bicalutamide 150 mg daily", "added placebo, tamoxifen 20 mg daily or anastrozole 1 mg daily", "48 weeks", "randomized, double-blind, placebo-controlled"], body: "Gynecomastia developed in 73% on placebo, 51% on anastrozole and 10% on tamoxifen. Anastrozole did not significantly prevent it, and adverse events were reported in 69% on anastrozole against 35-37% in the other groups.", refs: [243] },
       { title: "Infertile men with a low testosterone-to-estradiol ratio", evidence: "human obs", meta: ["140 subfertile men with abnormal testosterone-to-estradiol ratios", "anastrozole 1 mg daily or testolactone 100-200 mg daily", "during treatment", "uncontrolled comparison"], body: "The testosterone-to-estradiol ratio rose from about 7 to 18 on anastrozole. In 25 oligospermic men with semen tests, sperm concentration rose from 5.5 to 15.6 million/mL.", note: "No placebo group, so the semen change cannot be separated from natural variation.", refs: [244] }],
-    k: [["Route", "Oral"], ["Bioavailability", "About 85%"], ["Half-life", "About 40–50 hours"], ["Metabolism", "Liver (N-dealkylation, hydroxylation, glucuronidation)"], ["Excretion", "Mostly urine as metabolites"]], ke: "established",
+    k: [["Route", "Oral"], ["Bioavailability", "Well absorbed; the label gives no absolute figure"], ["Time to peak", "About 2 hours fasting; about 5 hours after food"], ["Half-life", "About 50 hours"], ["Steady state", "About 7 days of daily dosing"], ["Protein binding", "About 40%"], ["Metabolism", "Liver, about 85% of elimination (N-dealkylation, hydroxylation, glucuronidation); the main metabolite, triazole, is inactive"], ["Excretion", "Mostly as metabolites; about 10% by the kidneys"]], ke: "established", kr: [4003],
     related: ["exemestane", "letrozole", "testosterone"] });
 
   A.add({ slug: "exemestane", updated: "2026-10-17", name: "Exemestane", aliases: ["Aromasin"], category: "pct", status: "Approved",
@@ -234,7 +234,7 @@
     k: [["Route", "Oral"], ["Absorption", "Increased by a fatty meal"], ["Half-life", "About 24 hours in postmenopausal women; about 9 hours in young men"], ["Metabolism", "Liver, CYP3A4"], ["Excretion", "Urine and feces as metabolites"]], ke: "established", kr: [245],
     related: ["anastrozole", "letrozole"] });
 
-  A.add({ slug: "letrozole", updated: "2026-10-17", name: "Letrozole", aliases: ["Femara"], category: "pct", status: "Approved",
+  A.add({ slug: "letrozole", updated: "2026-12-11", name: "Letrozole", aliases: ["Femara"], category: "pct", status: "Approved",
     class: "Nonsteroidal aromatase inhibitor", developer: "Novartis", tags: ["aromatase inhibitor", "estrogen", "fertility"],
     summary: "The most potent aromatase inhibitor. It is approved for breast cancer and is also used for ovulation induction. Its strength makes estrogen crashes easy.",
     names: "Sold as Femara for breast cancer. It is widely used off-label for ovulation induction in polycystic ovary syndrome.",
@@ -245,10 +245,10 @@
     t: [
       { title: "Young and older men: Gonadotropin response", evidence: "human rct", meta: ["10 young and 10 elderly healthy men", "letrozole 2.5 mg daily or placebo", "28 days each, 2-week washout", "placebo-controlled crossover"], body: "Estradiol fell 46% in young and 62% in older men. LH rose more than threefold and testosterone rose 146% and 99% respectively.", refs: [248] },
       { title: "Letrozole against clomiphene for ovulation in PCOS", evidence: "human rct", meta: ["750 infertile women with polycystic ovary syndrome", "letrozole or clomiphene", "up to 5 cycles", "randomized, double-blind, multicentre"], body: "Live births were 27.5% with letrozole against 19.1% with clomiphene. Fatigue and dizziness were more common with letrozole, hot flushes with clomiphene.", refs: [247] }],
-    k: [["Route", "Oral"], ["Bioavailability", "About 100%"], ["Half-life", "About 2 days"], ["Steady state", "2–6 weeks"], ["Metabolism", "Liver, CYP3A4 and CYP2A6"], ["Excretion", "Urine as metabolites"]], ke: "established",
+    k: [["Route", "Oral"], ["Bioavailability", "About 100%"], ["Half-life", "About 2 days"], ["Steady state", "2–6 weeks"], ["Protein binding", "Weak"], ["Metabolism", "Liver, CYP3A4 and CYP2A6, to an inactive carbinol metabolite"], ["Excretion", "About 90% in urine, mostly as that metabolite's glucuronide; about 6% unchanged"]], ke: "established", kr: [4004],
     related: ["anastrozole", "exemestane"] });
 
-  A.add({ slug: "tamoxifen", updated: "2026-10-17", name: "Tamoxifen", aliases: ["Nolvadex", "Nolva"], category: "pct", status: "Approved",
+  A.add({ slug: "tamoxifen", updated: "2026-12-11", name: "Tamoxifen", aliases: ["Nolvadex", "Nolva"], category: "pct", status: "Approved",
     class: "Selective estrogen receptor modulator (SERM)", developer: "ICI (now AstraZeneca)", tags: ["SERM", "PCT", "gynecomastia", "breast cancer"],
     summary: "A SERM that blocks estrogen in breast tissue and stimulates natural testosterone production in men. It is used off-label for post-cycle therapy and gynecomastia.",
     names: "Sold as Nolvadex for breast cancer treatment and prevention. Off-label it is used in men for gynecomastia and to restart the body's own testosterone production after AAS.",
@@ -261,10 +261,10 @@
       { title: "Preventing gynecomastia from an antiandrogen", evidence: "human rct", meta: ["114 men with prostate cancer on bicalutamide 150 mg daily", "added tamoxifen 20 mg daily, anastrozole 1 mg daily or placebo", "48 weeks", "randomized, double-blind, placebo-controlled"], body: "Gynecomastia developed in 10% on tamoxifen against 73% on placebo, and breast pain in 6% against 39%. Adverse events were not increased. Total testosterone rose, but free testosterone did not change because SHBG rose.", refs: [243] },
       { title: "Established gynecomastia", evidence: "human rct", meta: ["10 men with gynecomastia", "tamoxifen 10 mg twice daily or placebo", "1 month each", "double-blind crossover"], body: "Seven of ten had a decrease in breast size on tamoxifen, and all four with pain had relief. Reduction was partial. No toxicity was seen.", refs: [249] },
       { title: "Persistent pubertal gynecomastia", evidence: "human obs", meta: ["38 boys with persistent pubertal gynecomastia", "tamoxifen or raloxifene for 3 to 9 months, or reassurance", "3-9 months", "retrospective chart review"], body: "Breast nodule diameter fell by a mean of 2.1 cm on tamoxifen. A reduction of more than half was seen in 41% on tamoxifen against 86% on raloxifene. No side effects were recorded.", refs: [250] }],
-    k: [["Route", "Oral"], ["Half-life", "About 5–7 days (tamoxifen); about 14 days (N-desmethyltamoxifen)"], ["Steady state", "About 4 weeks"], ["Metabolism", "Liver, CYP2D6 and CYP3A4, to endoxifen"], ["Excretion", "Mainly feces"]], ke: "established",
+    k: [["Route", "Oral"], ["Time to peak", "About 5 hours"], ["Half-life", "About 5–7 days (tamoxifen); about 14 days (N-desmethyltamoxifen)"], ["Steady state", "About 4 weeks (tamoxifen); about 8 weeks (N-desmethyltamoxifen)"], ["Metabolism", "Liver, CYP3A, CYP2C9 and CYP2D6; N-desmethyltamoxifen is the main circulating metabolite, and CYP2D6 forms the more potent endoxifen"], ["Excretion", "Mainly feces, as polar conjugates"]], ke: "established", kr: [4005],
     related: ["raloxifene", "enclomiphene", "hcg"] });
 
-  A.add({ slug: "raloxifene", updated: "2026-10-17", name: "Raloxifene", aliases: ["Evista"], category: "pct", status: "Approved",
+  A.add({ slug: "raloxifene", updated: "2026-12-11", name: "Raloxifene", aliases: ["Evista"], category: "pct", status: "Approved",
     class: "Selective estrogen receptor modulator (SERM)", developer: "Eli Lilly", tags: ["SERM", "gynecomastia", "osteoporosis"],
     summary: "A SERM approved for osteoporosis. It is used off-label for established gynecomastia, where small studies suggest it may work better than tamoxifen.",
     names: "Sold as Evista for postmenopausal osteoporosis and breast cancer risk reduction.",
@@ -276,7 +276,7 @@
     t: [
       { title: "Healthy older men: Hormones", evidence: "human rct", meta: ["30 healthy men aged 60-70", "raloxifene 120 mg daily or placebo", "3 months", "randomized, double-blind, placebo-controlled"], body: "LH rose 29%, FSH 21% and total testosterone 20%; estradiol also rose 21%. Total cholesterol fell slightly. HDL tended to fall, and PSA rose 17%.", refs: [251] },
       { title: "Persistent pubertal gynecomastia", evidence: "human obs", meta: ["38 boys with persistent pubertal gynecomastia", "raloxifene or tamoxifen for 3 to 9 months, or reassurance", "3-9 months", "retrospective chart review"], body: "Nodule diameter fell by a mean of 2.5 cm on raloxifene. A reduction of more than half was seen in 86% on raloxifene against 41% on tamoxifen.", note: "Retrospective and not randomized; the authors say a true treatment effect is still unproven.", refs: [250] }],
-    k: [["Route", "Oral"], ["Bioavailability", "About 2% (extensive glucuronidation)"], ["Half-life", "About 27–32 hours"], ["Metabolism", "Glucuronidation"], ["Excretion", "Mainly feces"]], ke: "established",
+    k: [["Route", "Oral"], ["Bioavailability", "About 2% (extensive glucuronidation)"], ["Half-life", "About 27–32 hours, prolonged by enterohepatic cycling"], ["Protein binding", "About 95%"], ["Metabolism", "Glucuronidation; not metabolized by CYP450"], ["Excretion", "Mainly feces; under 0.2% unchanged in urine"]], ke: "established", kr: [4006],
     related: ["tamoxifen"] });
 
   A.add({ slug: "enclomiphene", updated: "2026-10-17", name: "Enclomiphene", aliases: ["Enclomiphene citrate", "Androxal", "trans-clomiphene"], category: "pct", status: "Investigational",
@@ -309,7 +309,7 @@
     k: [["Route", "Subcutaneous or intramuscular injection"], ["Time to peak", "About 6 hours IM; up to a day SC"], ["Half-life", "About 24–36 hours (terminal)"], ["Metabolism", "Proteolysis"], ["Excretion", "About 10–12% unchanged in urine, which is why it shows on pregnancy tests"]], ke: "established",
     related: ["hmg", "kisspeptin", "enclomiphene"] });
 
-  A.add({ slug: "hmg", updated: "2026-10-17", name: "HMG", aliases: ["Human menopausal gonadotropin", "Menotropins", "Menopur"], category: "pct", status: "Approved",
+  A.add({ slug: "hmg", updated: "2026-12-11", name: "HMG", aliases: ["Human menopausal gonadotropin", "Menotropins", "Menopur"], category: "pct", status: "Approved",
     class: "Gonadotropin (FSH + LH activity)", developer: "Extracted from the urine of postmenopausal women", tags: ["gonadotropin", "fertility", "FSH"],
     summary: "A fertility drug that provides both FSH and LH activity. In men it is used with HCG to restore sperm production when HCG alone is not enough.",
     names: "Sold as Menopur and other brands for IVF and ovulation induction, and in men for hypogonadotropic hypogonadism.",
@@ -321,7 +321,7 @@
       { title: "Adding hMG when hCG alone fails", evidence: "human obs", meta: ["14 men with hypogonadism beginning before puberty who did not respond to hCG", "hMG added to hCG", "until response", "treatment series"], body: "Sperm count normalized in 5 of 7 men without a history of undescended testes, but in only 1 of 7 with it.", refs: [263] },
       { title: "Time to sperm and pregnancy on gonadotropins", evidence: "human obs", meta: ["29 gonadotropin-deficient men wanting children, 43 courses", "hCG with urinary or recombinant FSH", "1982-1998", "single-centre survival analysis"], body: "Median time to any sperm was 5.5 months and to 20 million/mL 29 months. Conception occurred in 22 of 43 courses, at a median of 20.5 months, often at low sperm counts. Urinary and recombinant FSH worked similarly.", refs: [262] },
       { title: "Meta-analysis: Gonadotropin therapy for sperm production", evidence: "human obs", meta: ["44 studies of azoospermic men with hypogonadotropic hypogonadism", "hCG with or without FSH preparations", "varied", "meta-analysis"], body: "Sperm appeared in 75% overall. Success was higher with hCG plus FSH than without FSH, and did not differ between FSH preparations.", refs: [265] }],
-    k: [["Route", "Subcutaneous or intramuscular injection"], ["Half-life", "FSH component: about 1–2 days"], ["Metabolism", "Proteolysis"], ["Excretion", "Urine"]], ke: "established",
+    k: [["Route", "Subcutaneous or intramuscular injection"], ["Half-life", "FSH component: about 11–13 hours after repeated doses"], ["Metabolism", "Proteolysis"], ["Excretion", "Urine"]], ke: "established", kr: [4007],
     related: ["hcg", "kisspeptin"] });
 
   A.add({ slug: "kisspeptin", updated: "2026-10-17", name: "Kisspeptin", aliases: ["Kisspeptin-10", "Kisspeptin-54", "Metastin"], category: "pct", status: "Research only",
@@ -448,7 +448,7 @@
     k: [["Route", "Subcutaneous injection"], ["Half-life", "About 10–20 minutes"], ["Metabolism", "Proteolysis"], ["Excretion", NE]], ke: "established",
     related: ["tesamorelin", "cjc-1295"] });
 
-  A.add({ slug: "tesamorelin", updated: "2026-10-17", name: "Tesamorelin", aliases: ["Egrifta"], category: "gh", status: "Approved",
+  A.add({ slug: "tesamorelin", updated: "2026-12-11", name: "Tesamorelin", aliases: ["Egrifta"], category: "gh", status: "Approved",
     class: "Stabilized GHRH analog", developer: "Theratechnologies", tags: ["GHRH", "visceral fat", "HIV lipodystrophy"],
     summary: "A stabilized GHRH analog approved to reduce abdominal visceral fat in people with HIV lipodystrophy. It is the only GH-axis drug approved specifically for fat reduction.",
     names: "Sold as Egrifta (and Egrifta SV / WR) for excess abdominal fat in HIV-associated lipodystrophy.",
@@ -471,7 +471,7 @@
       { title: "Pooled phase 3 analysis with 52-week extension", evidence: "human rct", meta: ["806 antiretroviral-treated adults with HIV and excess abdominal fat", "tesamorelin 2 mg subcutaneously daily or placebo, re-randomized at week 26", "26 weeks plus a 26-week safety extension", "pooled analysis of two multicenter, double-blind, placebo-controlled phase 3 trials"], body: "Visceral fat fell 24 cm2 versus a 2 cm2 rise on placebo, a 15.4% treatment effect, with subcutaneous abdominal fat preserved. Triglycerides and the cholesterol-to-HDL ratio fell, body image measures improved and IGF-1 rose 108 ng/mL. The reduction was maintained at 52 weeks in those who continued, with no clinically meaningful differences between groups in glucose parameters at 26 or 52 weeks.", note: "This is the largest safety and efficacy dataset for any GH-axis drug used for fat reduction, and the basis of the approval. The glucose result is the most reassuring in this class, but note the label still records HbA1c 6.5% or above in 5% versus 1% on placebo.", refs: [332] },
       { title: "Liver fat in HIV with abdominal fat accumulation", evidence: "human rct", meta: ["50 antiretroviral-treated adults with HIV and abdominal fat accumulation", "tesamorelin 2 mg subcutaneously daily or placebo", "6 months", "randomized, double-blind, placebo-controlled"], body: "Visceral fat fell by 34 cm2 versus an 8 cm2 rise on placebo, and liver fat fell by a median 2.0% of lipid-to-water percentage versus a 0.9% rise, a net effect of -2.9%. Fasting glucose rose by 7 mg/dL more than placebo at 2 weeks, but the difference was not significant at 6 months.", note: "The transient early glucose rise is worth carrying: it appeared at two weeks and had resolved by six months.", refs: [333] },
       { title: "Non-alcoholic fatty liver disease in HIV", evidence: "human rct", meta: ["61 people with HIV and a hepatic fat fraction of 5% or more", "tesamorelin 2 mg subcutaneously daily or placebo", "12 months, then a 6-month open-label phase", "randomized, double-blind, multicentre"], body: "Hepatic fat fraction fell by an absolute 4.1% more than placebo, a 37% relative reduction, and 35% of the tesamorelin group versus 4% of the placebo group reached a hepatic fat fraction below 5%. Fasting glucose and HbA1c did not differ between groups at 12 months. Localised injection-site complaints were more common on tesamorelin, none judged serious.", note: "The longest placebo-controlled exposure published for this compound, and the one with a liver histology endpoint.", refs: [334] }],
-    k: [["Route", "Subcutaneous injection"], ["Half-life", "About 25–40 minutes"], ["Metabolism", "Proteolysis"], ["Excretion", NE]], ke: "established",
+    k: [["Route", "Subcutaneous injection"], ["Bioavailability", "Under 4%"], ["Time to peak", "About 9 minutes"], ["Half-life", "About 8 minutes (Egrifta SV); about 11 minutes (Egrifta WR)"], ["Metabolism", "Proteolysis"], ["Excretion", NE]], ke: "established", kr: [335, 336],
     related: ["sermorelin", "cjc-1295", "growth-hormone"] });
 
   A.add({ slug: "igf-1-lr3", updated: "2026-10-17", name: "IGF-1 LR3", aliases: ["Long R3 IGF-1"], category: "gh", status: "Research only",
@@ -706,7 +706,7 @@
     k: [["Route", "Intraperitoneal injection in mouse studies"], ["Bioavailability", "Very poor orally"], ["Half-life", "Short in mice"]], ke: "animal",
     related: ["slu-pp-332", "gw501516"] });
 
-  A.add({ slug: "metformin", updated: "2026-10-17", name: "Metformin", aliases: ["Glucophage"], category: "metabolic", status: "Approved",
+  A.add({ slug: "metformin", updated: "2026-12-11", name: "Metformin", aliases: ["Glucophage"], category: "metabolic", status: "Approved",
     class: "Biguanide", developer: "Jean Sterne (1957)", tags: ["type 2 diabetes", "insulin sensitivity", "longevity"],
     summary: "The first-line drug for type 2 diabetes. It lowers liver glucose output and is cheap and well studied. It is being investigated as an anti-aging drug.",
     names: "Sold as Glucophage and many generics. The TAME trial plans to test whether it delays age-related diseases in people without diabetes.",
@@ -724,7 +724,7 @@
       { title: "DPPOS: The same people 15 years on", evidence: "human rct", meta: ["2,776 of the original DPP participants", "continued open-label metformin or lifestyle support after the blinded phase ended", "15 years from randomization", "long-term follow-up of a randomized trial, no longer blinded"], body: "Diabetes incidence remained 18% lower with metformin and 27% lower with lifestyle intervention than placebo. Neither arm reduced the aggregate microvascular outcome.", note: "Delaying diabetes is not the same as preventing the complications that matter, and over 15 years neither arm did the latter.", refs: [429] },
       { title: "MASTERS: Metformin added to resistance training in older adults", evidence: "human rct", meta: ["94 healthy adults aged 65 and over", "metformin 1,700 mg daily or placebo throughout 14 weeks of supervised progressive resistance training", "14 weeks", "randomized, double-blind, placebo-controlled, multicentre"], body: "The placebo group gained more lean body mass and more thigh muscle mass than the metformin group, and CT-measured increases in thigh muscle area and density were also greater on placebo. Strength gains trended lower on metformin.", note: "The trial was designed on the hypothesis that metformin would help, and found the opposite.", refs: [431] },
       { title: "Metformin and aerobic training in older adults", evidence: "human rct", meta: ["53 adults aged about 62", "metformin or placebo during 12 weeks of aerobic exercise training", "12 weeks", "randomized, double-blind, placebo-controlled"], body: "Training improved fat mass, HbA1c, fasting insulin and ambulant glucose regardless of treatment, but metformin blunted the training-induced gains in insulin sensitivity and cardiorespiratory fitness and inhibited skeletal muscle mitochondrial respiration.", refs: [432] }],
-    k: [["Route", "Oral"], ["Bioavailability", "About 50–60%"], ["Half-life", "About 5 hours"], ["Metabolism", "Not metabolized"], ["Excretion", "Unchanged in urine"]], ke: "established",
+    k: [["Route", "Oral"], ["Bioavailability", "About 50–60% fasting; food lowers it slightly"], ["Half-life", "About 6 hours in plasma; about 18 hours in whole blood"], ["Protein binding", "Negligible"], ["Metabolism", "Not metabolized"], ["Excretion", "Unchanged in urine, about 90% of the absorbed dose within 24 hours"]], ke: "established", kr: [4008],
     related: ["berberine", "semaglutide"] });
 
   A.add({ slug: "berberine", updated: "2026-10-17", name: "Berberine", aliases: ["Berberine HCl"], category: "metabolic", status: "Supplement",

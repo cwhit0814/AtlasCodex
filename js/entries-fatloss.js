@@ -160,7 +160,7 @@
       slug: "albuterol", type: "compound", name: "Albuterol",
       aliases: ["Salbutamol", "Ventolin", "ProAir"], category: "fatloss", status: "Approved",
       class: "Short-acting β2-adrenergic agonist", developer: "Allen & Hanburys / Glaxo (1960s)",
-      added: "2026-10-06", updated: "2026-10-17",
+      added: "2026-10-06", updated: "2026-12-11",
       tags: ["β2 agonist", "asthma", "rescue inhaler", "WADA"],
       summary: "The standard asthma rescue inhaler. In oral form it is sometimes used as a milder, shorter-acting substitute for clenbuterol. Evidence that it helps fat loss in healthy people is weak.",
       names: "Called salbutamol outside North America. Sold as Ventolin, ProAir and many generics, mainly as an inhaler, with oral tablets and syrup also available. WADA allows inhaled use within set limits but prohibits oral use.",
@@ -186,10 +186,10 @@
       trials: [
         { title: "High-dose oral salbutamol during resistance training", evidence: "human rct", meta: ["30 healthy trained men, mean age 23", "oral salbutamol 16 mg daily or placebo during an 11-week supervised full-body resistance program, 3 sessions weekly", "11 weeks", "randomized, double-blind, placebo-controlled"], body: "Lean mass increased 1.8 kg more than placebo. Cardiac MRI showed no difference in structure or function, but echocardiography showed increased posterior, septal and relative wall thickness. Time to exhaustion did not change on salbutamol while it rose 7% on placebo, and muscle capillary density and oxidative enzyme activity fell on salbutamol.", note: "The clearest trade-off on record for this class in healthy trained people: more lean mass, worse muscle oxidative capacity, no gain in cardiopulmonary fitness, and echocardiographic wall thickening. The dose is several times the approved oral amount.", refs: [453] }
       ],
-      pk: { evidence: "established", rows: [
+      pk: { evidence: "established", refs: [4000], rows: [
         ["Route", "Inhaled (most common), oral tablets or syrup"], ["Bioavailability", "About 50% oral, because of first-pass sulfation in the gut and liver"],
-        ["Onset", "Within minutes inhaled; about 30 minutes oral"], ["Half-life", "About 4–6 hours"],
-        ["Metabolism", "Sulfate conjugation"], ["Excretion", "Urine, as parent drug and sulfate"] ] },
+        ["Onset", "Within minutes inhaled; about 30 minutes oral"], ["Half-life", "About 5–6 hours (oral)"],
+        ["Metabolism", "Sulfate conjugation, to albuterol 4'-O-sulfate"], ["Excretion", "Urine, as parent drug and sulfate; much of an inhaled dose is swallowed"] ] },
       related: ["clenbuterol", "mirabegron"]
     },
 
@@ -270,7 +270,7 @@
       slug: "resmetirom", type: "compound", name: "Resmetirom",
       aliases: ["Rezdiffra", "MGL-3196"], category: "fatloss", status: "Approved",
       class: "Thyroid hormone receptor β-selective agonist", developer: "Madrigal Pharmaceuticals",
-      added: "2026-10-06", updated: "2026-10-17",
+      added: "2026-10-06", updated: "2026-12-11",
       tags: ["thyroid", "THR-β", "MASH", "fatty liver"],
       summary: "The first approved THR-β agonist, approved in 2024 for fatty liver disease with liver scarring. It shows that liver-targeted thyroid drugs can work, but it is not a weight-loss drug.",
       names: "Sold as Rezdiffra after FDA accelerated approval in March 2024 for noncirrhotic MASH (formerly NASH) with moderate to advanced liver fibrosis. It belongs to the same class as GC-1.",
@@ -292,10 +292,10 @@
         { title: "MAESTRO-NASH", evidence: "human rct", meta: ["966 adults with biopsy-confirmed NASH and fibrosis stage F1B–F3", "resmetirom 80 mg or 100 mg daily, or placebo", "52 weeks (biopsy endpoints)", "randomized, double-blind, placebo-controlled, phase 3"], body: "NASH resolved without worsening fibrosis in about 26% and 30% of the two resmetirom groups against about 10% on placebo. Fibrosis improved by at least one stage in about 24% and 26% against 14%. LDL cholesterol also fell.", refs: [89] },
         { title: "MAESTRO-NAFLD-1: Safety trial in fatty liver disease", evidence: "human rct", meta: ["adults with non-alcoholic fatty liver disease, no biopsy required", "resmetirom 80 mg or 100 mg daily, or placebo, plus an open-label 100 mg arm", "52 weeks", "randomized, double-blind, placebo-controlled"], body: "The trial was designed around safety and tolerability over a year, with imaging and lipid endpoints rather than biopsy.", note: "The larger of the two trials by exposure, and the one that supports what is known about tolerability over a year.", refs: [458] }
       ],
-      pk: { evidence: "established", rows: [
-        ["Route", "Oral, once daily"], ["Time to peak", "About 4 hours"],
-        ["Half-life", "About 4.5 hours"], ["Metabolism", "Mainly CYP2C8"],
-        ["Excretion", "Mainly as metabolites"] ] },
+      pk: { evidence: "established", refs: [4001], rows: [
+        ["Route", "Oral, once daily"], ["Time to peak", "About 4 hours; about 2 hours later after food"],
+        ["Half-life", "About 4.5 hours"], ["Protein binding", "Over 99%"], ["Metabolism", "CYP2C8 only; the main metabolite, MGL-3623, is about 28 times less potent"],
+        ["Excretion", "About 67% feces and 24% urine, mostly as metabolites"] ] },
       related: ["gc-1", "t3"]
     },
 
@@ -412,7 +412,7 @@
       slug: "ephedrine", type: "compound", name: "Ephedrine",
       aliases: ["ECA stack", "Ephedra", "Ma huang"], category: "fatloss", status: "Approved",
       class: "Mixed sympathomimetic (α and β agonist, norepinephrine releaser)", developer: "Alkaloid from Ephedra sinica; isolated in 1885",
-      added: "2026-10-06", updated: "2026-10-17",
+      added: "2026-10-06", updated: "2026-12-11",
       tags: ["stimulant", "thermogenic", "ECA", "WADA prohibited"],
       summary: "A stimulant that, combined with caffeine, produced modest extra weight loss in clinical trials. Ephedra supplements were banned in the US in 2004 after reports of strokes and heart attacks, though ephedrine itself remains an approved drug.",
       names: "Ephedrine is approved as an injection to treat low blood pressure during anesthesia and in some over-the-counter asthma tablets, which are subject to purchase restrictions. Ephedra (ma huang) herbal supplements were banned by the FDA in 2004. The \"ECA stack\" is ephedrine, caffeine and aspirin.",
@@ -439,10 +439,10 @@
         { title: "Ephedrine with caffeine and body composition on an energy-restricted diet", evidence: "human rct", meta: ["14 women with obesity", "ephedrine 20 mg with caffeine 200 mg three times daily, or placebo, on a 4.2 MJ/day diet", "8 weeks", "randomized, double-blind, placebo-controlled"], body: "Total weight loss did not differ between groups, but the treated group lost 4.5 kg more body fat and 2.8 kg less fat-free mass. The fall in 24-hour energy expenditure was smaller on treatment (7–8% against 10–13%), and the difference was covered entirely by fat oxidation.", note: "The finding is a shift in what was lost rather than how much: same weight, more fat, less fat-free mass. Fourteen people, eight weeks.", refs: [465] },
         { title: "Six-month randomized safety and efficacy trial", evidence: "human rct", meta: ["167 adults, mean BMI 31.8", "herbal ephedra/caffeine delivering 90 mg ephedrine alkaloids and 192 mg caffeine daily, or placebo", "6 months", "randomized, double-blind, placebo-controlled"], body: "Weight fell 5.3 kg against 2.6 kg on placebo and body fat 4.3 kg against 2.7 kg, with LDL down and HDL up. Heart rate rose 4 bpm against a fall of 3 bpm, blood pressure changed by +3 to −5 mmHg, and arrhythmias were not increased. Dry mouth, heartburn and insomnia were more frequent.", note: "The longest trial run, and it used a herbal preparation rather than ephedrine itself. A trial of 167 people for six months cannot rule out the rare events that led to the ban.", refs: [464] }
       ],
-      pk: { evidence: "established", rows: [
+      pk: { evidence: "established", refs: [4002], rows: [
         ["Route", "Oral or injection"], ["Bioavailability", "About 85–90% oral"], ["Time to peak", "About 1–2 hours"],
-        ["Half-life", "About 6 hours"], ["Metabolism", "Limited"],
-        ["Excretion", "Mainly unchanged in urine; faster when urine is acidic"] ] },
+        ["Half-life", "About 6 hours (oral)"], ["Metabolism", "Partly to norephedrine; the pathway is not fully characterized"],
+        ["Excretion", "Urine, as parent drug and norephedrine; faster when urine is acidic"] ] },
       related: ["yohimbine", "1-3-dmaa", "clenbuterol"]
     },
 

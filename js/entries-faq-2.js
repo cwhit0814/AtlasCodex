@@ -217,7 +217,7 @@
     k: [["Route", "Oral"], ["Half-life", NE], ["Metabolism", "Hydrolyzed to GABA and niacin"]], ke: "human obs",
     related: ["phenibut"] });
 
-  A.add({ slug: "methylene-blue", updated: "2026-10-17", name: "Methylene Blue", aliases: ["Methylthioninium chloride", "ProvayBlue"], category: "nootropic", status: "Approved",
+  A.add({ slug: "methylene-blue", updated: "2026-12-11", name: "Methylene Blue", aliases: ["Methylthioninium chloride", "ProvayBlue"], category: "nootropic", status: "Approved",
     class: "Phenothiazine dye (redox agent)", developer: "Heinrich Caro (1876)", tags: ["mitochondria", "MAO inhibitor", "methemoglobinemia"],
     summary: "A 19th-century dye approved as an antidote for methemoglobinemia. It is popular for energy and cognition, but it is a potent MAO-A inhibitor and can cause dangerous serotonin syndrome with antidepressants.",
     names: "Sold as ProvayBlue for drug-induced methemoglobinemia. The FDA has warned about serious serotonin syndrome when it is combined with serotonergic drugs.",
@@ -234,7 +234,7 @@
       { title: "Low-dose methylene blue and brain activity during memory tasks", evidence: "human rct", meta: ["26 healthy adults aged 22–62", "single low oral dose of methylene blue or placebo", "fMRI before and 1 hour after dosing", "randomized, double-blind, placebo-controlled"], body: "Methylene blue increased fMRI responses in the insula during a vigilance task and in prefrontal, parietal and occipital cortex during short-term memory. Correct responses in memory retrieval rose 7%.", note: "A single-dose imaging study with a small behavioural effect. It does not show lasting cognitive benefit.", refs: [547] },
       { title: "Methylene blue after exposure therapy for claustrophobia", evidence: "human rct", meta: ["42 adults with marked claustrophobic fear (23 drug, 19 placebo)", "single 260 mg dose of methylene blue or placebo, straight after six 5-minute extinction trials", "1-month follow-up", "randomized, double-blind, placebo-controlled"], body: "People who ended the session with low fear had less fear a month later on methylene blue. People who ended with moderate or high fear tended to do worse on methylene blue. It improved contextual memory regardless of fear.", note: "This suggests it strengthens whatever was just learned, good or bad, not that it reduces fear.", refs: [548] },
     ],
-    k: [["Route", "Intravenous (approved); oral in informal use"], ["Bioavailability", "About 70–80% oral"], ["Half-life", "About 5–24 hours"], ["Metabolism", "Reduced to leukomethylene blue"], ["Excretion", "Urine, colored blue-green"]], ke: "established",
+    k: [["Route", "Intravenous (approved); oral in informal use"], ["Bioavailability", "About 70–80% oral"], ["Half-life", "About 24 hours"], ["Metabolism", "Mainly UGT conjugation, with some CYP1A2, 2C19 and 2D6; reduced to colorless leukomethylene blue in tissues"], ["Excretion", "Urine, about 40% unchanged, colored blue-green"]], ke: "established", kr: [550],
     related: ["nad-plus", "ss-31"] });
 
   A.add({ slug: "oxytocin", updated: "2026-10-17", name: "Oxytocin", aliases: ["Pitocin", "Syntocinon"], category: "nootropic", status: "Approved",
@@ -373,7 +373,7 @@
     k: [["Route", "Injection in animal studies"], ["Half-life", NE]], ke: "animal",
     related: ["bpc-157", "tb-500"] });
 
-  A.add({ slug: "teriparatide", updated: "2026-10-17", name: "Teriparatide", aliases: ["Forteo", "PTH (1-34)"], category: "repair", status: "Approved",
+  A.add({ slug: "teriparatide", updated: "2026-12-11", name: "Teriparatide", aliases: ["Forteo", "PTH (1-34)"], category: "repair", status: "Approved",
     class: "Parathyroid hormone analog (bone anabolic)", developer: "Eli Lilly", tags: ["osteoporosis", "bone", "PTH"],
     summary: "An approved osteoporosis drug that builds new bone. It is sometimes promoted for height gain, but its label warns against use when growth plates are open.",
     names: "Sold as Forteo and biosimilars for severe osteoporosis. The label advises against use in children and young adults with open growth plates because of an osteosarcoma signal in rats. There is no evidence it increases height.",
@@ -391,7 +391,7 @@
       { title: "Glucocorticoid-induced osteoporosis against alendronate", evidence: "human rct", meta: ["428 men and women on long-term glucocorticoids (≥5 mg prednisone daily)", "teriparatide 20 µg daily or alendronate 10 mg daily", "18 months", "randomized, double-blind, active-controlled"], body: "Spine bone density rose 7.2% on teriparatide against 3.4% on alendronate. New vertebral fractures were 0.6% against 6.1%. More teriparatide patients had at least one high calcium reading.", refs: [647] },
       { title: "Osteosarcoma surveillance in US adults", evidence: "human obs", meta: ["US cancer registries, osteosarcoma cases 2003–2016", "prior teriparatide exposure by interview", "15 years", "postmarketing surveillance, case series against background rate"], body: "Three osteosarcoma patients had used teriparatide, against 4.17 expected from background rates (standardized incidence ratio 0.72). Incidence was no higher than expected.", note: "Only 24% of patients with osteosarcoma were interviewed, so rare cases could be missed. The rat signal has not appeared in humans.", refs: [648] },
     ],
-    k: [["Route", "Subcutaneous injection"], ["Bioavailability", "About 95%"], ["Half-life", "About 1 hour"], ["Metabolism", "Liver and kidney proteolysis"]], ke: "established",
+    k: [["Route", "Subcutaneous injection"], ["Bioavailability", "About 95%"], ["Time to peak", "About 30 minutes"], ["Half-life", "About 1 hour"], ["Metabolism", "Liver and kidney proteolysis"]], ke: "established", kr: [649],
     related: ["growth-hormone"] });
 
   A.add({ slug: "ll-37", updated: "2026-10-17", name: "LL-37", aliases: ["Cathelicidin", "hCAP18 (precursor)"], category: "immune", status: "Research only",
@@ -464,7 +464,7 @@
     k: [["Route", "Oral (topical in some countries)"], ["Bioavailability", "About 65%"], ["Half-life", "About 5–6 hours; longer in older men"], ["Duration of effect", "DHT suppression lasts longer than its half-life"], ["Metabolism", "Liver, CYP3A4"], ["Excretion", "Feces and urine"]], ke: "established", kr: [82],
     related: ["dutasteride", "minoxidil", "tri-blend-topical"] });
 
-  A.add({ slug: "dutasteride", updated: "2026-10-17", name: "Dutasteride", aliases: ["Avodart"], category: "skin", status: "Approved",
+  A.add({ slug: "dutasteride", updated: "2026-12-11", name: "Dutasteride", aliases: ["Avodart"], category: "skin", status: "Approved",
     class: "Dual type I and II 5α-reductase inhibitor", developer: "GlaxoSmithKline", tags: ["hair loss", "DHT", "BPH"],
     summary: "A stronger relative of finasteride that blocks both forms of 5α-reductase and lowers DHT by over 90%. It worked better than finasteride in a head-to-head hair trial.",
     names: "Sold as Avodart for benign prostatic hyperplasia. Approved for male pattern hair loss in Japan and South Korea; used off-label for hair elsewhere.",
@@ -481,10 +481,10 @@
       { title: "Korean phase 3, 0.5 mg against placebo", evidence: "human rct", meta: ["153 men aged 18–49 with male pattern hair loss", "dutasteride 0.5 mg daily or placebo", "6 months", "randomized, double-blind, placebo-controlled, phase 3"], body: "Hair count rose by 12.2/cm² on dutasteride and 4.7/cm² on placebo (P = .0319). Adverse events did not differ much between groups.", note: "The basis for its approval for hair loss in South Korea.", refs: [708] },
       { title: "REDUCE: prostate cancer prevention", evidence: "human rct", meta: ["men aged 50–75 with PSA 2.5–10 ng/mL and one prior negative biopsy; 6,729 had a biopsy or surgery", "dutasteride 0.5 mg daily or placebo", "4 years", "randomized, double-blind, placebo-controlled"], body: "Prostate cancer was found in 659 of 3,305 men on dutasteride against 858 of 3,424 on placebo, a 22.8% relative reduction. Over years 1–4, Gleason 7–10 tumors did not differ (220 against 233).", refs: [709] },
     ],
-    k: [["Route", "Oral"], ["Bioavailability", "About 60%"], ["Half-life", "About 5 weeks"], ["Metabolism", "Liver, CYP3A4"], ["Excretion", "Mainly feces"]], ke: "established",
+    k: [["Route", "Oral"], ["Bioavailability", "About 60% (40–94%)"], ["Half-life", "About 5 weeks"], ["Protein binding", "Over 99%"], ["Metabolism", "Liver, CYP3A4 and CYP3A5"], ["Excretion", "Mainly feces, as metabolites; still detectable 4–6 months after stopping"]], ke: "established", kr: [4009],
     related: ["finasteride", "minoxidil"] });
 
-  A.add({ slug: "minoxidil", updated: "2026-10-17", name: "Minoxidil", aliases: ["Rogaine", "Regaine", "Loniten"], category: "skin", status: "Approved",
+  A.add({ slug: "minoxidil", updated: "2026-12-11", name: "Minoxidil", aliases: ["Rogaine", "Regaine", "Loniten"], category: "skin", status: "Approved",
     class: "Potassium channel opener (vasodilator)", developer: "Upjohn", tags: ["hair loss", "beard", "vasodilator"],
     summary: "The standard topical treatment for hair loss, originally an oral blood pressure drug. Low-dose oral minoxidil is now widely prescribed off-label.",
     names: "Topical Rogaine (2% and 5%) is approved over the counter for pattern hair loss. Oral Loniten is approved for severe hypertension; low-dose oral use for hair is off-label.",
@@ -500,7 +500,7 @@
       { title: "Oral 5 mg against topical 5% in men", evidence: "human rct", meta: ["90 men aged 18–55 with androgenetic alopecia (Norwood 3V–5V); 68 completed", "oral minoxidil 5 mg daily with topical placebo, or topical 5% 1 mL twice daily with oral placebo", "24 weeks", "randomized, double-blind, double-dummy, single centre (Brazil)"], body: "Terminal hair density did not differ significantly between oral and topical, at the front (difference 3.1 hairs/cm², P = .27) or the vertex (23.4 hairs/cm², P = .09). Photo assessment favored oral at the vertex only. Unwanted hair growth affected 49% and headache 14% on oral.", note: "The trial was small and lost about a quarter of participants. It does not show oral is better; it shows the two were not clearly different.", refs: [710] },
       { title: "Safety of low-dose oral minoxidil, 1,404 patients", evidence: "human obs", meta: ["1,404 patients (943 women, 461 men) aged 8–86 with any type of alopecia", "low-dose oral minoxidil for at least 3 months, doses as prescribed", "retrospective", "multicenter retrospective cohort"], body: "Unwanted hair growth was the most common side effect (15.1%). Lightheadedness (1.7%), fluid retention (1.3%), fast heart rate (0.9%), headache (0.4%), swelling around the eyes (0.3%) and insomnia (0.2%) led 1.2% to stop. No life-threatening effects were seen.", note: "Retrospective, with no control group, so rarer cardiac events could be missed.", refs: [711] },
     ],
-    k: [["Route", "Topical or oral"], ["Topical absorption", "About 1–2% reaches the bloodstream"], ["Oral bioavailability", "About 90%"], ["Half-life", "About 4 hours (oral)"], ["Metabolism", "Sulfation (active) and glucuronidation"], ["Excretion", "Urine"]], ke: "established",
+    k: [["Route", "Topical or oral"], ["Topical absorption", "About 1–2% reaches the bloodstream"], ["Oral bioavailability", "About 90%"], ["Half-life", "About 4 hours (oral)"], ["Metabolism", "About 90% metabolized, mainly by glucuronidation; sulfation in hair follicles forms the active minoxidil sulfate"], ["Excretion", "Urine, mostly as metabolites"]], ke: "established", kr: [4010],
     related: ["finasteride", "dutasteride", "tri-blend-topical"] });
 
   A.add({ slug: "ketoconazole", updated: "2026-10-17", name: "Ketoconazole", aliases: ["Nizoral"], category: "skin", status: "Approved",
@@ -758,7 +758,7 @@
     updated: "2026-10-17" });
 
   /* ================================================================ Health & support */
-  A.add({ slug: "rosuvastatin", updated: "2026-10-17", name: "Rosuvastatin", aliases: ["Crestor"], category: "health", status: "Approved",
+  A.add({ slug: "rosuvastatin", updated: "2026-12-11", name: "Rosuvastatin", aliases: ["Crestor"], category: "health", status: "Approved",
     class: "HMG-CoA reductase inhibitor (statin)", developer: "Shionogi / AstraZeneca", tags: ["statin", "LDL", "cardiovascular"],
     summary: "A potent statin that lowers LDL cholesterol by up to about half. It cut cardiovascular events in a large trial of people with normal LDL but raised inflammation markers.",
     names: "Sold as Crestor and generics for high cholesterol and cardiovascular prevention.",
@@ -773,10 +773,10 @@
       { title: "CORONA: older patients with systolic heart failure", evidence: "human rct", meta: ["5,011 patients aged 60 or older with ischemic systolic heart failure", "rosuvastatin 10 mg daily or placebo", "median 32.8 months", "randomized, double-blind, placebo-controlled"], body: "LDL fell 45%, but the primary outcome (HR 0.92, P = 0.12) and death (HR 0.95) did not change. There were fewer cardiovascular hospital admissions.", note: "A neutral trial. Lowering LDL did not help in established heart failure.", refs: [744] },
       { title: "AURORA: hemodialysis", evidence: "human rct", meta: ["2,776 patients aged 50–80 on maintenance hemodialysis", "rosuvastatin 10 mg daily or placebo", "median 3.8 years", "randomized, double-blind, placebo-controlled"], body: "LDL fell 43%, but the primary outcome (HR 0.96, P = 0.59) and all-cause death did not change.", refs: [745] },
     ],
-    k: [["Route", "Oral"], ["Bioavailability", "About 20%"], ["Half-life", "About 19 hours"], ["Metabolism", "Minimal, mainly CYP2C9"], ["Excretion", "Mainly feces"]], ke: "established",
+    k: [["Route", "Oral"], ["Bioavailability", "About 20%"], ["Time to peak", "3–5 hours"], ["Half-life", "About 19 hours"], ["Protein binding", "About 88%"], ["Metabolism", "Minimal: about 10% recovered as metabolite, mainly through CYP2C9"], ["Excretion", "Mainly feces (about 90%)"]], ke: "established", kr: [729],
     related: ["pitavastatin", "ezetimibe", "telmisartan"] });
 
-  A.add({ slug: "pitavastatin", updated: "2026-10-17", name: "Pitavastatin", aliases: ["Livalo", "Zypitamag"], category: "health", status: "Approved",
+  A.add({ slug: "pitavastatin", updated: "2026-12-11", name: "Pitavastatin", aliases: ["Livalo", "Zypitamag"], category: "health", status: "Approved",
     class: "HMG-CoA reductase inhibitor (statin)", developer: "Kowa", tags: ["statin", "LDL", "cardiovascular"],
     summary: "A moderate-intensity statin with few drug interactions. It reduced cardiovascular events in people with HIV in a large 2023 trial, though new diabetes was slightly more common on it.",
     names: "Sold as Livalo and Zypitamag for high cholesterol.",
@@ -789,10 +789,10 @@
       { title: "REPRIEVE: people with HIV", evidence: "human rct", meta: ["7,769 adults with HIV at low to moderate cardiovascular risk", "pitavastatin 4 mg daily or placebo", "median 5.1 years", "randomized, double-blind, placebo-controlled"], body: "Pitavastatin reduced major adverse cardiovascular events by about 35%.", refs: [748] },
       { title: "REAL-CAD: high against low dose in coronary disease", evidence: "human rct", meta: ["13,054 Japanese patients with stable coronary disease", "pitavastatin 4 mg or 1 mg daily", "median 3.9 years", "randomized, open-label, blinded endpoints"], body: "LDL was 14.7 mg/dL lower on 4 mg. The primary endpoint fell from 5.4% to 4.3% (HR 0.81), and all-cause death also fell.", refs: [749] },
     ],
-    k: [["Route", "Oral"], ["Bioavailability", "About 50%"], ["Half-life", "About 12 hours"], ["Metabolism", "Mainly glucuronidation; minimal CYP"], ["Excretion", "Mainly feces"]], ke: "established",
+    k: [["Route", "Oral"], ["Bioavailability", "About 51%"], ["Half-life", "About 12 hours"], ["Protein binding", "Over 99%"], ["Metabolism", "Mainly glucuronidation; marginal CYP2C9 and CYP2C8"], ["Excretion", "Mainly feces (about 79%); about 15% in urine"]], ke: "established", kr: [4012],
     related: ["rosuvastatin", "ezetimibe"] });
 
-  A.add({ slug: "ezetimibe", updated: "2026-10-17", name: "Ezetimibe", aliases: ["Zetia", "Ezetrol"], category: "health", status: "Approved",
+  A.add({ slug: "ezetimibe", updated: "2026-12-11", name: "Ezetimibe", aliases: ["Zetia", "Ezetrol"], category: "health", status: "Approved",
     class: "Cholesterol absorption inhibitor (NPC1L1)", developer: "Schering-Plough", tags: ["LDL", "cholesterol absorption"],
     summary: "A pill that blocks cholesterol absorption in the gut, lowering LDL by about 20%. It is usually added to a statin.",
     names: "Sold as Zetia and Ezetrol, and combined with simvastatin as Vytorin.",
@@ -806,10 +806,10 @@
       { title: "RACING: moderate statin plus ezetimibe against high-intensity statin", evidence: "human rct", meta: ["3,780 patients with atherosclerotic cardiovascular disease", "moderate-intensity statin plus ezetimibe 10 mg, or high-intensity statin alone", "3 years", "randomized, open-label, non-inferiority"], body: "Events were 9.1% against 9.9%, meeting non-inferiority. More patients reached LDL below 70 mg/dL on the combination, and fewer stopped or cut the dose because of intolerance (4.8% against 8.2%).", refs: [752] },
       { title: "EWTOPIA 75: people aged 75 and older", evidence: "human rct", meta: ["3,796 Japanese patients aged 75 or older with high LDL and no coronary disease", "ezetimibe 10 mg daily with diet counseling, or diet counseling alone", "median 4.1 years", "randomized, open-label, blinded endpoints"], body: "The primary cardiovascular composite fell (HR 0.66). Stroke, death and adverse events did not differ.", note: "Open label, with about 10% of patients excluded after randomization for protocol violations.", refs: [751] },
     ],
-    k: [["Route", "Oral"], ["Half-life", "About 22 hours (with enterohepatic recycling)"], ["Metabolism", "Glucuronidation to an active form"], ["Excretion", "Mainly feces"]], ke: "established",
+    k: [["Route", "Oral"], ["Bioavailability", "Cannot be measured (too insoluble for an intravenous comparison)"], ["Time to peak", "4–12 hours (ezetimibe); 1–2 hours (active glucuronide)"], ["Half-life", "About 22 hours (with enterohepatic recycling)"], ["Metabolism", "Glucuronidation in the gut wall and liver to an active form"], ["Excretion", "About 78% feces, 11% urine"]], ke: "established", kr: [4013],
     related: ["rosuvastatin", "pitavastatin"] });
 
-  A.add({ slug: "telmisartan", updated: "2026-10-17", name: "Telmisartan", aliases: ["Micardis"], category: "health", status: "Approved",
+  A.add({ slug: "telmisartan", updated: "2026-12-11", name: "Telmisartan", aliases: ["Micardis"], category: "health", status: "Approved",
     class: "Angiotensin II receptor blocker (ARB)", developer: "Boehringer Ingelheim", tags: ["blood pressure", "ARB", "PPAR-γ"],
     summary: "A long-acting blood pressure drug that also partly activates PPAR-γ, which may help insulin sensitivity. It is commonly used to control blood pressure on cycle.",
     names: "Sold as Micardis for hypertension and cardiovascular risk reduction.",
@@ -823,10 +823,10 @@
       { title: "TRANSCEND: intolerant of ACE inhibitors", evidence: "human rct", meta: ["5,926 high-risk patients who could not take ACE inhibitors", "telmisartan 80 mg daily or placebo", "median 56 months", "randomized, double-blind, placebo-controlled"], body: "The primary outcome did not differ significantly (15.7% against 17.0%, HR 0.92, p = 0.216). Cardiovascular hospital admissions were modestly lower.", refs: [755] },
       { title: "PRoFESS: after ischemic stroke", evidence: "human rct", meta: ["20,332 patients with a recent ischemic stroke", "telmisartan 80 mg daily or placebo", "mean 2.5 years", "randomized, double-blind, placebo-controlled (factorial)"], body: "Recurrent stroke did not fall (8.7% against 9.2%, HR 0.95), nor did major cardiovascular events. New diabetes was 1.7% against 2.1%, which was not significant.", note: "The PPAR-γ claim predicts less diabetes. In this large trial, that did not reach significance.", refs: [756] },
     ],
-    k: [["Route", "Oral"], ["Bioavailability", "About 42–58%"], ["Half-life", "About 24 hours"], ["Metabolism", "Glucuronidation"], ["Excretion", "Almost entirely feces"]], ke: "established",
+    k: [["Route", "Oral"], ["Bioavailability", "About 42–58%, rising with dose"], ["Time to peak", "0.5–1 hour"], ["Half-life", "About 24 hours"], ["Protein binding", "Over 99.5%"], ["Metabolism", "Glucuronidation to an inactive conjugate"], ["Excretion", "Almost entirely feces"]], ke: "established", kr: [798],
     related: ["nebivolol", "rosuvastatin"] });
 
-  A.add({ slug: "nebivolol", updated: "2026-10-17", name: "Nebivolol", aliases: ["Bystolic", "Nebilet"], category: "health", status: "Approved",
+  A.add({ slug: "nebivolol", updated: "2026-12-11", name: "Nebivolol", aliases: ["Bystolic", "Nebilet"], category: "health", status: "Approved",
     class: "β1-selective blocker with nitric oxide–mediated vasodilation", developer: "Janssen", tags: ["blood pressure", "beta blocker", "heart rate"],
     summary: "A highly β1-selective beta blocker that also dilates blood vessels through nitric oxide. It lowers heart rate and blood pressure with fewer sexual and metabolic side effects than older beta blockers.",
     names: "Sold as Bystolic (US) and Nebilet (Europe) for hypertension and, in Europe, heart failure.",
@@ -838,10 +838,10 @@
       { title: "SENIORS: older patients with heart failure", evidence: "human rct", meta: ["2,128 patients aged 70 or older with heart failure", "nebivolol titrated from 1.25 to 10 mg daily (mean 7.7 mg), or placebo", "mean 21 months", "randomized, double-blind, placebo-controlled"], body: "Death or cardiovascular hospital admission occurred in 31.1% against 35.3% (HR 0.86). The effect did not depend on age, sex or ejection fraction.", refs: [757] },
       { title: "Dose-ranging trial in hypertension", evidence: "human rct", meta: ["909 patients with mild to moderate hypertension", "nebivolol 1.25 to 40 mg once daily, or placebo", "up to 84 days", "randomized, double-blind, placebo-controlled"], body: "Trough diastolic pressure fell by 8.0–11.2 mmHg against 2.9 on placebo. Adverse events were similar (46.1% against 40.7%).", refs: [758] },
     ],
-    k: [["Route", "Oral"], ["Half-life", "About 12 hours (extensive CYP2D6 metabolizers); about 19 hours (poor metabolizers)"], ["Metabolism", "Liver, CYP2D6"], ["Excretion", "Urine and feces"]], ke: "established",
+    k: [["Route", "Oral"], ["Bioavailability", "Not determined"], ["Time to peak", "1.5–4 hours"], ["Half-life", "About 12 hours (extensive CYP2D6 metabolizers); about 19 hours (poor metabolizers)"], ["Metabolism", "Mainly direct glucuronidation; also oxidation by CYP2D6"], ["Excretion", "Urine and feces as metabolites; the split depends on CYP2D6 status"]], ke: "established", kr: [4014],
     related: ["telmisartan", "propranolol"] });
 
-  A.add({ slug: "propranolol", updated: "2026-10-17", name: "Propranolol", aliases: ["Inderal"], category: "health", status: "Approved",
+  A.add({ slug: "propranolol", updated: "2026-12-11", name: "Propranolol", aliases: ["Inderal"], category: "health", status: "Approved",
     class: "Nonselective beta blocker", developer: "ICI (James Black, 1960s)", tags: ["beta blocker", "anxiety", "heart rate"],
     summary: "The original beta blocker. It is used for blood pressure, migraine prevention and off-label for performance anxiety. It blocks both β1 and β2, so it can trigger asthma.",
     names: "Sold as Inderal and generics. James Black received a Nobel Prize partly for its development.",
@@ -855,10 +855,10 @@
       { title: "Stage fright in musicians", evidence: "human rct", meta: ["29 musicians across two trials", "propranolol (dose not reported), terbutaline, or placebo", "before performances", "double-blind"], body: "Propranolol removed the physical symptoms of stage fright, including dry mouth. Critics rated performance quality higher. Terbutaline, a beta stimulant, made stage fright worse.", note: "A small 1982 study. It is a large part of the controlled evidence for performance anxiety.", refs: [763] },
       { title: "Anxiety disorders (meta-analysis)", evidence: "human rct", meta: ["8 trials: panic disorder (n = 130), specific phobia (37), social phobia (16), PTSD (19)", "oral propranolol against placebo or other drugs", "short term", "systematic review and meta-analysis"], body: "In panic disorder, propranolol and benzodiazepines did not differ. There was no effect on PTSD symptoms. The authors judged the evidence too weak to support routine use for any anxiety disorder.", refs: [762] },
     ],
-    k: [["Route", "Oral"], ["Bioavailability", "About 25% (extensive first-pass)"], ["Half-life", "About 3–6 hours"], ["Metabolism", "Liver, CYP2D6 and CYP1A2"], ["Excretion", "Urine"]], ke: "established",
+    k: [["Route", "Oral"], ["Bioavailability", "About 25% (extensive first-pass); protein-rich food raises it"], ["Time to peak", "1–4 hours"], ["Half-life", "About 3–6 hours"], ["Protein binding", "About 90%"], ["Metabolism", "Liver: ring hydroxylation, side-chain oxidation and glucuronidation, with CYP2D6 and CYP1A2 involved"], ["Excretion", "Urine, as metabolites"]], ke: "established", kr: [796],
     related: ["nebivolol"] });
 
-  A.add({ slug: "ondansetron", updated: "2026-10-17", name: "Ondansetron", aliases: ["Zofran"], category: "health", status: "Approved",
+  A.add({ slug: "ondansetron", updated: "2026-12-11", name: "Ondansetron", aliases: ["Zofran"], category: "health", status: "Approved",
     class: "5-HT3 receptor antagonist", developer: "Glaxo", tags: ["nausea", "antiemetic"],
     summary: "A widely used anti-nausea drug. It is often used for nausea from GLP-1 agonists, though that use is off-label. It can prolong the QT interval.",
     names: "Sold as Zofran and generics for chemotherapy, radiation and postoperative nausea.",
@@ -871,7 +871,7 @@
       { title: "Children with gastroenteritis in the emergency department", evidence: "human rct", meta: ["215 children aged 6 months to 10 years with gastroenteritis and dehydration", "orally disintegrating ondansetron or placebo before oral rehydration", "single dose", "randomized, double-blind, placebo-controlled"], body: "Vomiting during rehydration fell from 35% to 14%, and the need for an IV drip from 31% to 14%. Hospital admission and return visits did not change.", refs: [764] },
       { title: "Postoperative nausea: six-way factorial trial", evidence: "human rct", meta: ["5,199 high-risk surgical patients", "ondansetron 4 mg, dexamethasone 4 mg, droperidol 1.25 mg, and anesthetic choices, in factorial combinations", "24 hours after surgery", "randomized, factorial, blinded outcome"], body: "Ondansetron, dexamethasone and droperidol each cut postoperative nausea and vomiting by about 26%, independently of one another. The absolute benefit depended on the patient's baseline risk.", refs: [765] },
     ],
-    k: [["Route", "Oral, dissolving tablet or intravenous"], ["Bioavailability", "About 60%"], ["Half-life", "About 3–6 hours"], ["Metabolism", "Liver, CYP3A4/1A2/2D6"], ["Excretion", "Urine as metabolites"]], ke: "established",
+    k: [["Route", "Oral, dissolving tablet or intravenous"], ["Bioavailability", "About 56% (8 mg tablet)"], ["Half-life", "About 3–6 hours"], ["Metabolism", "Liver, CYP3A4/1A2/2D6"], ["Excretion", "Urine as metabolites; about 5% as parent drug"]], ke: "established", kr: [4015],
     related: ["semaglutide", "tirzepatide", "tropisetron"] });
 
   A.add({ slug: "tropisetron", name: "Tropisetron", aliases: ["Navoban", "ICS 205-930"], category: "health", status: "Approved",
@@ -943,10 +943,10 @@
       { title: "Low-dose naltrexone added to antidepressants", evidence: "contested", meta: ["adults with major depression still symptomatic on an antidepressant", "low-dose naltrexone or placebo, added on", "randomized, double-blind, placebo-controlled, proof of concept"], body: "There was no clear overall difference from placebo, with a possible signal in some subgroups that the trial was too small to confirm.", note: "The low-mood and anhedonia claims for LDN rest on this and on anecdote. Treat them as untested.", refs: [156] },
       { title: "Low-dose naltrexone in fibromyalgia", evidence: "contested", meta: ["31 women with fibromyalgia", "naltrexone 4.5 mg nightly or placebo", "randomized, double-blind, placebo-controlled crossover"], body: "Pain fell by about 29% on naltrexone and 18% on placebo, a significant difference in a small trial. A larger Danish trial in 99 women later found no significant effect on pain.", note: "The low-dose evidence is two small trials pointing in different directions. Nothing here settles it.", refs: [148, 149] }
     ],
-    k: [["Route", "Oral tablet, or monthly intramuscular injection"], ["Bioavailability", "5–40% oral, because of heavy first-pass metabolism"], ["Half-life", "About 4 hours; 6β-naltrexol about 13 hours; the injection releases over about a month"], ["Metabolism", "Liver, by dihydrodiol dehydrogenase to 6β-naltrexol; not through CYP450"], ["Excretion", "Urine"]], ke: "established",
+    k: [["Route", "Oral tablet, or monthly intramuscular injection"], ["Bioavailability", "5–40% oral, because of heavy first-pass metabolism"], ["Time to peak", "Within 1 hour (oral)"], ["Half-life", "About 4 hours; 6β-naltrexol about 13 hours; the injection releases over about a month"], ["Protein binding", "About 21%"], ["Metabolism", "Liver, by dihydrodiol dehydrogenase to 6β-naltrexol; not through CYP450"], ["Excretion", "Mainly urine (53–79% of the dose), almost all as metabolites"]], ke: "established", kr: [4016],
     related: ["bupropion", "ondansetron", "bremelanotide"] });
 
-  A.add({ slug: "sildenafil", updated: "2026-10-17", name: "Sildenafil", aliases: ["Viagra", "Revatio"], category: "health", status: "Approved",
+  A.add({ slug: "sildenafil", updated: "2026-12-11", name: "Sildenafil", aliases: ["Viagra", "Revatio"], category: "health", status: "Approved",
     class: "PDE5 inhibitor", developer: "Pfizer", tags: ["erectile dysfunction", "PDE5", "vasodilator"],
     summary: "The original erectile dysfunction pill. It is also approved for pulmonary hypertension and used as a pre-workout \"pump\" enhancer.",
     names: "Sold as Viagra (erectile dysfunction) and Revatio (pulmonary arterial hypertension).",
@@ -962,10 +962,10 @@
       { title: "RELAX: heart failure with preserved ejection fraction", evidence: "human rct", meta: ["patients with heart failure and preserved ejection fraction (median age 69)", "sildenafil or placebo", "24 weeks", "randomized, double-blind, placebo-controlled"], body: "Peak oxygen uptake and clinical status did not improve.", note: "A negative trial.", refs: [770] },
       { title: "Dutch STRIDER: fetal growth restriction", evidence: "human rct", meta: ["216 pregnant women with severe early-onset fetal growth restriction", "maternal sildenafil or placebo", "from 20–30 weeks of pregnancy to delivery", "randomized, placebo-controlled (stopped early for safety)"], body: "Perinatal death or major newborn illness was 60.2% against 54.2% (RR 1.11, not significant). The trial was stopped because sildenafil may have caused pulmonary hypertension in newborns.", refs: [771] },
     ],
-    k: [["Route", "Oral"], ["Bioavailability", "About 40%"], ["Time to peak", "About 1 hour (delayed by fatty meals)"], ["Half-life", "About 4 hours"], ["Metabolism", "Liver, CYP3A4"], ["Excretion", "Mainly feces"]], ke: "established",
+    k: [["Route", "Oral"], ["Bioavailability", "About 41% (25–63%)"], ["Time to peak", "About 1 hour; a fatty meal delays it by about an hour"], ["Half-life", "About 4 hours"], ["Protein binding", "About 96%"], ["Metabolism", "Liver, mainly CYP3A4, to an active N-desmethyl metabolite"], ["Excretion", "Mainly feces (about 80%), as metabolites"]], ke: "established", kr: [740],
     related: ["tadalafil", "bremelanotide"] });
 
-  A.add({ slug: "tadalafil", updated: "2026-10-17", name: "Tadalafil", aliases: ["Cialis", "Adcirca"], category: "health", status: "Approved",
+  A.add({ slug: "tadalafil", updated: "2026-12-11", name: "Tadalafil", aliases: ["Cialis", "Adcirca"], category: "health", status: "Approved",
     class: "PDE5 inhibitor (long-acting)", developer: "ICOS / Eli Lilly", tags: ["erectile dysfunction", "PDE5", "BPH"],
     summary: "A long-acting PDE5 inhibitor (\"the weekend pill\"). It is approved daily for urinary symptoms of an enlarged prostate.",
     names: "Sold as Cialis (erectile dysfunction, BPH) and Adcirca (pulmonary arterial hypertension).",
@@ -979,7 +979,7 @@
       { title: "AMBITION: starting with ambrisentan plus tadalafil", evidence: "human rct", meta: ["500 untreated patients with WHO class II–III pulmonary arterial hypertension", "ambrisentan 10 mg plus tadalafil 40 mg, or either alone", "event-driven", "randomized, double-blind"], body: "Clinical failure occurred in 18% on the combination against 31% on either drug alone (HR 0.50). Swelling, headache, nasal congestion and anemia were more common on the combination.", refs: [775] },
       { title: "Daily dosing for prostate urinary symptoms", evidence: "human rct", meta: ["1,058 men with BPH urinary symptoms", "tadalafil 2.5, 5, 10 or 20 mg once daily, or placebo", "12 weeks", "randomized, placebo-controlled, dose-finding"], body: "The prostate symptom score fell by 3.9 to 5.2 points against 2.3 on placebo, with a dose-response.", refs: [776] },
     ],
-    k: [["Route", "Oral"], ["Time to peak", "About 2 hours"], ["Half-life", "About 17.5 hours"], ["Metabolism", "Liver, CYP3A4"], ["Excretion", "Mainly feces"]], ke: "established",
+    k: [["Route", "Oral"], ["Bioavailability", "Not determined"], ["Time to peak", "About 2 hours"], ["Half-life", "About 17.5 hours"], ["Protein binding", "About 94%"], ["Metabolism", "Liver, CYP3A4"], ["Excretion", "About 61% feces, 36% urine, as metabolites"]], ke: "established", kr: [799],
     related: ["sildenafil"] });
 
   A.add({ slug: "dapoxetine", updated: "2026-10-17", name: "Dapoxetine", aliases: ["Priligy"], category: "health", status: "Approved",
@@ -998,7 +998,7 @@
     k: [["Route", "Oral, 1–3 hours before sex"], ["Time to peak", "About 1 hour"], ["Half-life", "About 1.3 hours initially, then about 19 hours terminal"], ["Metabolism", "Liver, CYP2D6 and CYP3A4"], ["Excretion", "Urine"]], ke: "established",
     related: ["tadalafil"] });
 
-  A.add({ slug: "trazodone", updated: "2026-10-17", name: "Trazodone", aliases: ["Desyrel"], category: "health", status: "Approved",
+  A.add({ slug: "trazodone", updated: "2026-12-11", name: "Trazodone", aliases: ["Desyrel"], category: "health", status: "Approved",
     class: "Serotonin antagonist and reuptake inhibitor (SARI)", developer: "Angelini (Italy)", tags: ["sleep", "antidepressant"],
     summary: "An antidepressant mostly used at low doses as a sleep aid. It is non-habit-forming but can cause morning grogginess and, rarely, priapism.",
     names: "Approved for depression as Desyrel and generics. Low-dose use for insomnia is off-label but very common.",
@@ -1011,10 +1011,10 @@
       { title: "Sleep in Alzheimer's disease", evidence: "human rct", meta: ["30 patients with Alzheimer's disease and sleep disturbance", "trazodone 50 mg at 10 pm or placebo", "2 weeks", "randomized, double-blind, placebo-controlled"], body: "On actigraphy, trazodone added 42.5 minutes of sleep a night and 8.5 percentage points of nighttime sleep. It did not cause daytime sleepiness or change cognition.", refs: [780] },
       { title: "Antidepressants for insomnia (Cochrane review)", evidence: "human rct", meta: ["23 randomized trials, 2,806 participants", "antidepressants including trazodone, against placebo or other drugs", "systematic review"], body: "The review included trazodone trials but rated the overall evidence for antidepressants in insomnia as low quality. It found little to support their wide use for sleep.", refs: [781] },
     ],
-    k: [["Route", "Oral"], ["Time to peak", "About 1 hour"], ["Half-life", "About 5–9 hours"], ["Metabolism", "Liver, CYP3A4 (to active mCPP)"], ["Excretion", "Urine"]], ke: "established",
+    k: [["Route", "Oral"], ["Time to peak", "About 1 hour fasting; about 2 hours with food"], ["Half-life", "About 5–9 hours"], ["Protein binding", "89–95%"], ["Metabolism", "Liver, CYP3A4 (to active mCPP)"], ["Excretion", "Urine, as metabolites; under 1% unchanged"]], ke: "established", kr: [4017],
     related: ["doxepin", "dsip"] });
 
-  A.add({ slug: "doxepin", updated: "2026-10-17", name: "Doxepin", aliases: ["Silenor", "Sinequan"], category: "health", status: "Approved",
+  A.add({ slug: "doxepin", updated: "2026-12-11", name: "Doxepin", aliases: ["Silenor", "Sinequan"], category: "health", status: "Approved",
     class: "Tricyclic (low-dose H1 antagonist)", developer: "Pfizer", tags: ["sleep", "antihistamine"],
     summary: "An old tricyclic antidepressant that at very low doses (3–6 mg) acts almost purely as an antihistamine. At these doses it is approved for staying asleep.",
     names: "Low-dose doxepin is sold as Silenor for insomnia with difficulty staying asleep. Higher doses are used for depression and anxiety.",
@@ -1026,10 +1026,10 @@
       { title: "Adults with chronic insomnia, 35 days", evidence: "human rct", meta: ["221 adults with primary insomnia", "doxepin 3 mg, 6 mg, or placebo nightly", "35 days, then 2 nights of placebo", "randomized, double-blind, placebo-controlled, sleep laboratory"], body: "Both doses reduced wake time after sleep onset on nights 1, 15 and 29, and improved total sleep time. Effects on falling asleep were smaller and less consistent. There were no signs of rebound on stopping.", refs: [783] },
       { title: "Older adults with chronic insomnia, 12 weeks", evidence: "human rct", meta: ["240 adults aged 65 or older with primary insomnia", "doxepin 1 mg, 3 mg, or placebo nightly", "12 weeks", "randomized, double-blind, placebo-controlled, sleep laboratory and outpatient"], body: "3 mg improved wake after sleep onset, total sleep time and sleep efficiency, and the gains lasted to night 85. There was no next-day residue, memory impairment, complex sleep behaviour, anticholinergic effect or weight gain.", refs: [784] },
     ],
-    k: [["Route", "Oral"], ["Time to peak", "About 3.5 hours"], ["Half-life", "About 15 hours (metabolite about 31 hours)"], ["Metabolism", "Liver, CYP2C19 and CYP2D6"], ["Excretion", "Urine"]], ke: "established",
+    k: [["Route", "Oral"], ["Time to peak", "About 3.5 hours; about 3 hours later after food"], ["Half-life", "About 15 hours (nordoxepin about 31 hours)"], ["Protein binding", "About 80%"], ["Metabolism", "Liver, CYP2C19 and CYP2D6"], ["Excretion", "Urine, mainly as glucuronides; under 3% as parent or nordoxepin"]], ke: "established", kr: [795],
     related: ["trazodone"] });
 
-  A.add({ slug: "pramipexole", updated: "2026-10-17", name: "Pramipexole", aliases: ["Mirapex"], category: "health", status: "Approved",
+  A.add({ slug: "pramipexole", updated: "2026-12-11", name: "Pramipexole", aliases: ["Mirapex"], category: "health", status: "Approved",
     class: "Dopamine D2/D3 agonist", developer: "Boehringer Ingelheim", tags: ["dopamine", "prolactin", "Parkinson's"],
     summary: "A dopamine agonist approved for Parkinson's and restless legs. It lowers prolactin and is used off-label for that on cycle, though cabergoline is the standard prolactin drug.",
     names: "Sold as Mirapex for Parkinson's disease and restless legs syndrome.",
@@ -1043,10 +1043,10 @@
       { title: "Bipolar depression, two small trials", evidence: "human rct", meta: ["22 and 21 outpatients with bipolar depression on mood stabilizers", "pramipexole (mean maximum 1.7 mg/day in one) or placebo", "6 weeks", "randomized, double-blind, placebo-controlled"], body: "Response was 67% against 20% in one trial and 60% against 9% in the other. One patient on pramipexole and two on placebo developed hypomanic symptoms in the second trial.", refs: [786, 787] },
       { title: "Restless legs syndrome", evidence: "human rct", meta: ["344 patients with moderate to severe restless legs", "pramipexole 0.25, 0.5 or 0.75 mg/day, or placebo", "12 weeks", "randomized, double-blind, placebo-controlled, fixed-dose"], body: "Symptom scores improved more on all doses (about 12.8 to 14.0 points against 9.3). Nausea (19.0% against 4.7%) and sleepiness (10.1% against 4.7%) were more common.", refs: [789] },
     ],
-    k: [["Route", "Oral"], ["Bioavailability", "Over 90%"], ["Half-life", "About 8–12 hours"], ["Metabolism", "Minimal"], ["Excretion", "Mostly unchanged in urine"]], ke: "established",
+    k: [["Route", "Oral"], ["Bioavailability", "Over 90%"], ["Half-life", "About 8–12 hours"], ["Protein binding", "About 15%"], ["Metabolism", "Under 10%"], ["Excretion", "About 90% in urine, almost all unchanged"]], ke: "established", kr: [797],
     related: ["nandrolone", "trenbolone"] });
 
-  A.add({ slug: "vitamin-b12", updated: "2026-10-17", name: "Vitamin B12", aliases: ["B12", "Cyanocobalamin", "Methylcobalamin", "B12 injection"], category: "health", status: "Approved",
+  A.add({ slug: "vitamin-b12", updated: "2026-12-11", name: "Vitamin B12", aliases: ["B12", "Cyanocobalamin", "Methylcobalamin", "B12 injection"], category: "health", status: "Approved",
     class: "Vitamin (cobalamin)", developer: "Essential nutrient", tags: ["vitamin", "energy", "deficiency"],
     summary: "An essential vitamin for nerves and red blood cells. Injections fix deficiency, but in people with normal levels they don't boost energy.",
     names: "Cyanocobalamin and hydroxocobalamin injections are approved for B12 deficiency and pernicious anemia. Methylcobalamin is sold as a supplement.",
@@ -1062,7 +1062,7 @@
       { title: "Cochrane review: oral against intramuscular B12", evidence: "human rct", meta: ["3 trials, 153 participants with deficiency", "oral B12 (1,000 µg/day in two trials) or intramuscular B12", "3–4 months", "systematic review"], body: "Oral 1,000 µg daily was not meaningfully different from intramuscular injection in restoring serum B12. The quality of evidence was low because the trials were few and small.", refs: [661] },
       { title: "Metformin and B12 deficiency", evidence: "human obs", meta: ["participants in the Diabetes Prevention Program and its outcomes study", "metformin or placebo, then long-term follow-up", "about 12 years", "secondary analysis of a randomized trial cohort"], body: "Long-term metformin use was associated with a higher risk of biochemical B12 deficiency.", note: "This makes metformin users a group for whom B12 testing has a real basis.", refs: [663] },
     ],
-    k: [["Route", "Intramuscular, subcutaneous, oral or sublingual"], ["Oral absorption", "Needs intrinsic factor; about 1% by passive absorption at high doses"], ["Storage", "Stored in the liver for years"], ["Excretion", "Excess cleared in urine"]], ke: "established",
+    k: [["Route", "Intramuscular, subcutaneous, oral or sublingual"], ["Injection", "Rapidly absorbed; peak within about an hour, and much of a large dose leaves in urine within 8 hours"], ["Oral absorption", "Needs intrinsic factor; about 1% by passive absorption at high doses"], ["Storage", "Stored in the liver for years"], ["Excretion", "Excess cleared in urine"]], ke: "established", kr: [662],
     related: ["metformin", "glutathione"] });
 
   A.add({ slug: "glutathione", updated: "2026-10-17", name: "Glutathione", aliases: ["GSH", "L-Glutathione"], category: "health", status: "Supplement",
