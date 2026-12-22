@@ -208,6 +208,15 @@ listed("codex.html", /(<div class="bands" id="codex-list">)[\s\S]*?<\/div>/, ent
 listed("archive.html", /(<div class="main" id="archive-list">)[\s\S]*?<\/div>/, entryLinks);
 listed("stacks.html", /(<div id="stack-list">)[\s\S]*?<\/div>/, [...STK].sort(byName).map((x) => [stackRel(x), x.name]));
 const top = ["index.html", "codex.html", "archive.html", "stacks.html", "compare.html", "about.html", "coaching.html", "credits.html", "support.html"];
+/* The site pages are written by hand; the build keeps one canonical address in each, right after its description,
+ * once site.url is set. A page the build already rewrote above (the list pages) is patched in that copy. */
+if (hasUrl) for (const p of top) {
+  const h = files.has(p) ? files.get(p) : fs.readFileSync(path.join(root, p), "utf8").replace(/\r\n/g, "\n");
+  const link = `<link rel="canonical" href="${esc(p === "index.html" ? SITE : SITE + p)}">`;
+  const clean = h.replace(/\n[ \t]*<link rel="canonical"[^>]*>/, "");
+  if (!/<meta name="description"[^>]*>/.test(clean)) throw new Error(`${p} has no description meta; update tools/build.js`);
+  files.set(p, clean.replace(/(\n([ \t]*)<meta name="description"[^>]*>)/, (m, line, ind) => `${line}\n${ind}${link}`));
+}
 files.set("robots.txt", `User-agent: *\nAllow: /\n${hasUrl ? `\nSitemap: ${SITE}sitemap.xml\n` : ""}`);
 if (hasUrl) {
   const latest = A.entries.map((e) => e.updated).sort().pop();
