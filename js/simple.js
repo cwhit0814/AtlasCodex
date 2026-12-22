@@ -2808,5 +2808,17 @@
         "Products applied afterwards reach deeper skin than they were made for.",
         "Throne does not say whether the pen is FDA-cleared."
       ]
+    },
+    "bac-water": {
+      use: "Used to dissolve or dilute a powdered peptide or drug before injecting it. It is not taken for any effect of its own.",
+      gives: [
+        ["Its preservative, benzyl alcohol, stops bacteria growing, so one vial can be entered many times", "established"]
+      ],
+      wont: [
+        "It does not make a non-sterile product sterile: it only keeps bacteria from growing in the water itself.",
+        "It is not for newborns: benzyl alcohol is toxic to them.",
+        "It does not suit every drug: some are incompatible with benzyl alcohol, and water from research vendors may not be the labelled USP product."
+      ]
     }
-  };})(window.ATLAS);
+  };
+})(window.ATLAS);
