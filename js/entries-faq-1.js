@@ -264,15 +264,15 @@
     k: [["Route", "Oral"], ["Time to peak", "About 5 hours"], ["Half-life", "About 5–7 days (tamoxifen); about 14 days (N-desmethyltamoxifen)"], ["Steady state", "About 4 weeks (tamoxifen); about 8 weeks (N-desmethyltamoxifen)"], ["Metabolism", "Liver, CYP3A, CYP2C9 and CYP2D6; N-desmethyltamoxifen is the main circulating metabolite, and CYP2D6 forms the more potent endoxifen"], ["Excretion", "Mainly feces, as polar conjugates"]], ke: "established", kr: [4005],
     related: ["raloxifene", "enclomiphene", "hcg"] });
 
-  A.add({ slug: "raloxifene", updated: "2026-12-11", name: "Raloxifene", aliases: ["Evista"], category: "pct", status: "Approved",
+  A.add({ slug: "raloxifene", updated: "2026-12-21", name: "Raloxifene", aliases: ["Evista"], category: "pct", status: "Approved",
     class: "Selective estrogen receptor modulator (SERM)", developer: "Eli Lilly", tags: ["SERM", "gynecomastia", "osteoporosis"],
-    summary: "A SERM approved for osteoporosis. It is used off-label for established gynecomastia, where small studies suggest it may work better than tamoxifen.",
+    summary: "A SERM approved for osteoporosis. It is used off-label for established gynecomastia, where one small retrospective study suggests it may work better than tamoxifen.",
     names: "Sold as Evista for postmenopausal osteoporosis and breast cancer risk reduction.",
     structure: "A benzothiophene. C<sub>28</sub>H<sub>27</sub>NO<sub>4</sub>S, about 473.6 g/mol.",
     pubchem: "raloxifene", p: [["Gynecomastia control", 3], ["Risk load", 2, 1], ["Evidence quality", 3]],
     r: [["Blood clots", "moderate", "Raises the risk of venous thromboembolism", "human rct"], ["Hot flashes and cramps", "low", "Common in women", "human rct"],
       ["Prostate", "low", "PSA rose 17% over 3 months at 120 mg daily in older men", "human rct", null, [251]]],
-    a: [["Estrogen receptor", "established", "Antagonist in breast and uterus; agonist in bone"], ["Gynecomastia", "human obs", "Small studies in pubertal gynecomastia reported larger reductions than tamoxifen"]],
+    a: [["Estrogen receptor", "established", "Antagonist in breast and uterus; agonist in bone"], ["Gynecomastia", "human obs", "One retrospective study in pubertal gynecomastia reported larger reductions than tamoxifen"]],
     t: [
       { title: "Healthy older men: Hormones", evidence: "human rct", meta: ["30 healthy men aged 60-70", "raloxifene 120 mg daily or placebo", "3 months", "randomized, double-blind, placebo-controlled"], body: "LH rose 29%, FSH 21% and total testosterone 20%; estradiol also rose 21%. Total cholesterol fell slightly. HDL tended to fall, and PSA rose 17%.", refs: [251] },
       { title: "Persistent pubertal gynecomastia", evidence: "human obs", meta: ["38 boys with persistent pubertal gynecomastia", "raloxifene or tamoxifen for 3 to 9 months, or reassurance", "3-9 months", "retrospective chart review"], body: "Nodule diameter fell by a mean of 2.5 cm on raloxifene. A reduction of more than half was seen in 86% on raloxifene against 41% on tamoxifen.", note: "Retrospective and not randomized; the authors say a true treatment effect is still unproven.", refs: [250] }],

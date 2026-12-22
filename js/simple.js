@@ -765,7 +765,7 @@
         ["Raised motor activity in mice and locomotion in aged dogs", "animal"]
       ],
       wont: [
-        "It has not been tested in a human trial: no human trial exists.",
+        "It has not been tested in a controlled human trial: none has been published.",
         "It is not a medicine anywhere now: the French regulator judged its benefit-risk balance unfavourable in 2011.",
         "It is banned in sport: WADA prohibits it in competition, and modafinil is tested for too."
       ]
@@ -1501,11 +1501,11 @@
     "raloxifene": {
       use: "Prescribed for osteoporosis, and taken off-label by men for established gynecomastia.",
       gives: [
-        ["Larger reductions in pubertal gynecomastia than tamoxifen, in small studies: a reduction of more than half in 86% against 41%", "human obs"],
+        ["Larger reductions in pubertal gynecomastia than tamoxifen in one small retrospective study: a reduction of more than half in 86% against 41%", "human obs"],
         ["Higher LH, FSH and total testosterone in healthy older men", "human rct"]
       ],
       wont: [
-        "It has not been proven for gynecomastia: the evidence is limited to small retrospective studies.",
+        "It has not been proven for gynecomastia: the evidence is one small retrospective study.",
         "It does not come without risk: it raises the risk of blood clots, and PSA rose 17% in older men in a 3-month trial."
       ]
     },
