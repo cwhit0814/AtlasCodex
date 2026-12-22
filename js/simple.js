@@ -2690,6 +2690,123 @@
         "Bremelanotide caused nausea in about 40% of users in phase 3, and raises blood pressure briefly after each dose.",
         "It does not come as a checked product: identity, ratio and sterility are unverified."
       ]
+    },
+    "tri-amino": {
+      use: "Injected before training as a \"pump\" enhancer.",
+      gives: [
+        ["Arginine is what the body makes nitric oxide from, and citrulline raises arginine more reliably by mouth", "human rct"]
+      ],
+      wont: [
+        "Injecting these amino acids for a pump has never been studied: the evidence is for oral citrulline, and it is modest.",
+        "Oral citrulline did not improve endurance in a controlled trial.",
+        "It does not come as a checked product: it is a non-pharmaceutical injectable, with unverified identity, ratio and sterility."
+      ]
+    },
+    "scar-cream": {
+      use: "A compounded prescription cream applied to raised scars.",
+      gives: [
+        ["Its silicone flattens and prevents raised scars, on the evidence of trials of silicone alone", "human rct"],
+        ["Its steroid reduces the inflammation and excess collagen in raised scars", "established"]
+      ],
+      wont: [
+        "The combination itself has not been tested: it is not an approved product, and the evidence is for its ingredients.",
+        "It is not for sunken acne scars: the steroid can make them worse by thinning the skin.",
+        "Its numbing agent eases itching and discomfort but does not change the scar."
+      ]
+    },
+    "throne-ghk-soap": {
+      use: "A face and body soap bar with a copper peptide and charcoal, sold for cleansing, acne and skin aging.",
+      wont: [
+        "It has not been studied: there are no independent studies of this product.",
+        "A rinse-off soap leaves little time for the copper peptide to act: its evidence is in leave-on products.",
+        "Its amounts are not published, so it cannot be compared with the studies of its ingredients."
+      ]
+    },
+    "throne-thr001": {
+      use: "A facial cleanser, the first step of Throne's three-product routine, sold for cleansing, acne and skin aging.",
+      gives: [
+        ["Its niacinamide improved acne about as much as clindamycin in a trial of niacinamide alone", "human rct"]
+      ],
+      wont: [
+        "The product itself has not been studied: there are no independent studies of it.",
+        "Its amounts are not published, so it cannot be compared with the studies of its ingredients.",
+        "Its exfoliant acids can dry or sting, more so alongside other acids or retinoids."
+      ]
+    },
+    "throne-thr002": {
+      use: "An under-eye cream with six cosmetic peptides and caffeine, sold for puffiness, fine lines and tired-looking eyes.",
+      gives: [
+        ["Two of its peptides, Argireline and SNAP-8, reduced wrinkles in trials of other products", "human rct"]
+      ],
+      wont: [
+        "The product itself has not been studied: there are no independent studies of it.",
+        "Its amounts are not published, so it cannot be compared with the studies of its ingredients."
+      ]
+    },
+    "throne-thr004": {
+      use: "A facial moisturizer, the last step of Throne's routine, sold for hydration and skin aging.",
+      gives: [
+        ["Its niacinamide improved fine lines, blotchiness and elasticity in a trial of niacinamide alone", "human rct"]
+      ],
+      wont: [
+        "The product itself has not been studied: there are no independent studies of it.",
+        "Its amounts are not published, so it cannot be compared with the studies of its ingredients."
+      ]
+    },
+    "throne-ghk-serum": {
+      use: "A leave-on facial serum with a copper peptide and niacinamide, sold for skin aging.",
+      gives: [
+        ["Its niacinamide matches the strength that improved fine lines, blotchiness and elasticity in a controlled trial", "human rct"],
+        ["Its copper peptide raises collagen made by skin cells in the lab", "in vitro"]
+      ],
+      wont: [
+        "The copper peptide did not measurably improve skin after laser resurfacing on objective or blinded measures.",
+        "The product itself has not been studied, and its published ingredient list names no preservative."
+      ]
+    },
+    "throne-ghk-hair-serum": {
+      use: "A leave-in scalp serum with a copper peptide, sold for hair.",
+      gives: [
+        ["Its copper peptide lengthened human hair follicles in culture", "in vitro"]
+      ],
+      wont: [
+        "It has not been shown to help hair loss in people: no human trial of the copper peptide for hair was found.",
+        "It does not contain what its name promises: zinc thymulin is not in its published ingredient list.",
+        "Its published ingredient list names no preservative."
+      ]
+    },
+    "throne-ptd-dbm-serum": {
+      use: "A scalp serum sold for hair regrowth.",
+      gives: [
+        ["Its peptide, PTD-DBM, sped up hair regrowth in mice", "animal"],
+        ["Its methyl vanillate raised hair counts in one small uncontrolled study in women", "human obs"]
+      ],
+      wont: [
+        "The product itself has never been studied, and PTD-DBM has never been tested in people.",
+        "Its amounts are not published, and its ingredient list names no preservative."
+      ]
+    },
+    "throne-bpc": {
+      use: "A once-daily BPC-157 capsule, sold as a supplement for repair.",
+      gives: [
+        ["BPC-157 repairs tissue in rodent injury models, including when given by mouth", "animal"]
+      ],
+      wont: [
+        "It has not been shown to work in people: BPC-157 has no published controlled human trial, and none tested this capsule.",
+        "The one registered trial of oral BPC-157 tablets, started in 2015, has never reported results.",
+        "It is banned in sport: WADA prohibits BPC-157 at all times."
+      ]
+    },
+    "throne-one": {
+      use: "A motorized microneedling pen for home use on skin and scalp.",
+      gives: [
+        ["Microneedling softened atrophic acne scars in every trial included in a review, done in clinics", "human rct"],
+        ["Microneedling with minoxidil grew more hair than minoxidil alone in a randomized trial", "human rct"]
+      ],
+      wont: [
+        "The clinic results do not carry over safely on their own: home use adds infection and depth risks, and too deep a setting can scar.",
+        "Products applied afterwards reach deeper skin than they were made for.",
+        "Throne does not say whether the pen is FDA-cleared."
+      ]
     }
-  };
-})(window.ATLAS);
+  };})(window.ATLAS);
