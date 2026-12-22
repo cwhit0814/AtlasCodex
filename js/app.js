@@ -1162,7 +1162,7 @@ ${newsletterBlock("footer")}
       const atAGlance = (row) => row && String(row[1]).length <= 32 ? strip(row[1]) : "";
       const nTrials = (e.trials || []).length;
       const keyCells = [
-        [nTrials ? String(nTrials) : "None", nTrials === 1 ? "Controlled trial on file" : "Controlled trials on file"],
+        [nTrials ? String(nTrials) : "None", nTrials === 1 ? "Trial on file" : "Trials on file"],
         ids.size ? [String(ids.size), ids.size === 1 ? "Reference" : "References"] : null,
         [atAGlance(pkRow(/half.?life/i)), "Half-life"],
         [atAGlance(pkRow(/^route/i)), "Route"],
