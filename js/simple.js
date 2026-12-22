@@ -105,6 +105,89 @@
         "It did not measurably improve skin after laser resurfacing on objective or blinded measures, though patients rated it higher.",
         "Injected copper peptide has not been tested for safety in people."
       ]
+    },
+    "cjc-1295": {
+      use: "Injected to raise growth hormone and IGF-1, often paired with ipamorelin.",
+      gives: [
+        ["Growth hormone raised 2- to 10-fold for 6 days or more after one dose, and IGF-1 for 9 to 11 days", "human rct"],
+        ["The body's own growth hormone pulses kept, with higher levels between them", "human rct"]
+      ],
+      wont: [
+        "No outcome beyond hormone levels has been measured: development stopped in 2006 before any efficacy trial was published.",
+        "The name does not settle what is in the vial: vendors often sell Modified GRF (1-29) as CJC-1295."
+      ]
+    },
+    "testosterone": {
+      use: "Prescribed for low testosterone, and run above replacement doses to build muscle. It is the base most steroid cycles are built on.",
+      gives: [
+        ["Fat-free mass, muscle size and strength rise with dose, with no plateau across the range studied", "human rct"],
+        ["About 6 kg of fat-free mass at a high dose with training, more than training alone", "human rct"]
+      ],
+      wont: [
+        "It does not leave your own production alone: it shuts down natural testosterone and sperm production, and after a self-run cycle sperm counts took about a year to recover.",
+        "Most of a cycle's gain does not stay: of 4.4 kg of fat-free mass gained, 1.2 kg remained three months after stopping.",
+        "Sexual function does not keep improving above replacement doses."
+      ]
+    },
+    "mots-c": {
+      use: "Taken as an exercise mimetic, for fat loss and endurance.",
+      gives: [
+        ["Better insulin sensitivity and protection from diet-induced obesity in mice", "animal"],
+        ["Better physical performance in young and old mice", "animal"]
+      ],
+      wont: [
+        "Nothing shows it does any of this in people: there is no published human trial or human safety data for MOTS-c taken as a drug."
+      ]
+    },
+    "tesamorelin": {
+      use: "Prescribed to reduce belly fat in HIV lipodystrophy, and used off-label for visceral fat loss.",
+      gives: [
+        ["About 15% less visceral belly fat against placebo, with the fat under the skin kept", "human rct"],
+        ["Less liver fat in people with HIV and fatty liver", "human rct"]
+      ],
+      wont: [
+        "The fat does not stay off once it is stopped: the reduction reversed after treatment ended.",
+        "It is not neutral on blood sugar: fasting glucose rose in its trials."
+      ]
+    },
+    "cagrilintide": {
+      use: "Taken for fat loss, alone or with semaglutide. It is still in phase 3 trials.",
+      gives: [
+        ["About 12% average weight loss alone, and about 20% with semaglutide, against about 3% on placebo (REDEFINE 1)", "human rct"]
+      ],
+      wont: [
+        "It is not an approved medicine, and its long-term safety data are limited."
+      ]
+    },
+    "kpv": {
+      use: "Taken for gut inflammation, and for inflammation more generally.",
+      gives: [
+        ["Less inflammation in mouse models of colitis", "animal"]
+      ],
+      wont: [
+        "It has never been tested in a person: there are no human trials and no human safety data.",
+        "It does not come as a checked product: its identity and dose are unverified."
+      ]
+    },
+    "semax": {
+      use: "Taken as a nasal spray for focus and memory, and used in Russia after stroke.",
+      gives: [
+        ["Faster recovery after stroke, reported in Russian studies without randomization", "human obs"],
+        ["More BDNF in rat brain tissue", "animal"]
+      ],
+      wont: [
+        "Its effect on focus or memory in healthy people has not been tested: the human studies are in stroke."
+      ]
+    },
+    "selank": {
+      use: "Taken as a nasal spray for anxiety. It is registered in Russia as an anti-anxiety drug.",
+      gives: [
+        ["Reduced anxiety about as much as medazepam, a benzodiazepine, in a Russian trial", "human rct"],
+        ["Fewer benzodiazepine side effects when added to phenazepam", "human rct"]
+      ],
+      wont: [
+        "Its use outside anxiety disorders, such as for focus, has not been tested in people."
+      ]
     }
   };
 })(window.ATLAS);
