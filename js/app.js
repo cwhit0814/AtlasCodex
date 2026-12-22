@@ -125,11 +125,15 @@
         <span class="aff-go">Shop →</span>
       </a>`;
   }
+  /* Compound pages carry their own "Buy from" block beside the name and a support box at the end, so the notice
+   * strip and the scroll bar stay off them: a health page should not have a prompt following the reader down it
+   * (owner's decision, 2026-12-22). Guides and every other page keep both. */
+  const onCompoundPage = () => document.body.dataset.page === "entry" && (bySlug(currentSlug()) || {}).type === "compound";
   // The slim bar that rises as soon as the reader starts scrolling. Dismissed bars stay away for the session.
   function supportBar() {
     const s = mainSource();
     const page = document.body.dataset.page;
-    if (!s || page === "support") return;
+    if (!s || page === "support" || onCompoundPage()) return;
     let off = false;
     try { off = sessionStorage.getItem("atlas-bar-off") === "1"; } catch (_) {}
     if (off) return;
@@ -337,7 +341,7 @@
         </div>
       </div>${(() => {
         const s = mainSource();
-        return s && s.code ? `<div class="notice"><span><span class="long">${pct(s) ? `Code <b>${esc(s.code)}</b> takes ${pct(s)} your order at ${esc(s.name)} and supports the codex.` : `Support the codex with code <b>${esc(s.code)}</b> at ${esc(s.name)}, at no extra cost to you.`} <span class="muted">The codex earns a commission.</span></span><span class="short">Code <b>${esc(s.code)}</b>${pct(s) ? `: ${pct(s)}` : ""} at ${esc(s.name)}. <span class="muted">Affiliate.</span></span></span><a class="go link" href="${esc(withRef(s.href, s.code))}" target="_blank" rel="noopener sponsored">Shop →</a></div>` : "";
+        return s && s.code && !onCompoundPage() ? `<div class="notice"><span><span class="long">${pct(s) ? `Code <b>${esc(s.code)}</b> takes ${pct(s)} your order at ${esc(s.name)} and supports the codex.` : `Support the codex with code <b>${esc(s.code)}</b> at ${esc(s.name)}, at no extra cost to you.`} <span class="muted">The codex earns a commission.</span></span><span class="short">Code <b>${esc(s.code)}</b>${pct(s) ? `: ${pct(s)}` : ""} at ${esc(s.name)}. <span class="muted">Affiliate.</span></span></span><a class="go link" href="${esc(withRef(s.href, s.code))}" target="_blank" rel="noopener sponsored">Shop →</a></div>` : "";
       })()}`;
 
     const footer = $("#site-footer");
