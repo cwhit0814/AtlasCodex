@@ -79,8 +79,7 @@ window.ATLAS = {
       taltirelin: "Japan", "ghrp-2": "Japan, as a diagnostic", meldonium: "Eastern Europe", piracetam: "Europe",
       cytisine: "UK, Canada and others", vip: "Some EU countries",
       clenbuterol: "Outside the US", dapoxetine: "Outside the US", tropisetron: "Outside the US", proviron: "Outside the US",
-      "cerebroprotein-hydrolysate": "Outside the US", "thymosin-alpha-1": "Outside the US and EU",
-      topilutamide: "As a cosmetic, Czechia"
+      "cerebroprotein-hydrolysate": "Outside the US", "thymosin-alpha-1": "Outside the US and EU"
     },
     /* Visit counts (owner's decision, 2026-12-10). The promise is "no tracking of you": no account, no cookies,
      * nothing that identifies a reader, but the codex does count visits and affiliate clicks in aggregate, so it

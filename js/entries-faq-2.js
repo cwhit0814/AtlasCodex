@@ -548,7 +548,7 @@
     k: [["Route", "Topical solution applied to the scalp"], ["Systemic absorption", "Measured in two completed phase 1 trials (single and multiple ascending doses, healthy men), but no results have been published or posted"], ["Half-life", "No published value"]], ke: "unknown", kr: [4300, 4301], kn: "The earlier 'Low' systemic exposure could not be traced to any published source. Phase 1 PK outcomes (Cmax, AUC, half-life) were registered, but the data are not public.",
     related: ["clascoterone", "ru-58841", "topilutamide"] });
 
-  A.add({ slug: "topilutamide", updated: "2026-12-11", name: "Topilutamide", aliases: ["Fluridil", "Eucapil"], category: "skin", status: "Approved",
+  A.add({ slug: "topilutamide", updated: "2026-12-21", name: "Topilutamide", aliases: ["Fluridil", "Eucapil"], category: "skin", status: "Cosmetic",
     class: "Topical androgen receptor antagonist", developer: "Interpharma Praha (Czech Republic)", tags: ["hair loss", "anti-androgen", "topical"],
     summary: "A topical anti-androgen registered as a cosmetic in the Czech Republic. A small trial found more hairs in the growth phase.",
     names: "Sold as Eucapil, registered as a cosmetic in the Czech Republic and some other European countries. Not approved as a drug.",
