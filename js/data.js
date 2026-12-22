@@ -80,7 +80,7 @@ window.ATLAS = {
       cytisine: "UK, Canada and others", vip: "Some EU countries",
       clenbuterol: "Outside the US", dapoxetine: "Outside the US", tropisetron: "Outside the US", proviron: "Outside the US",
       "cerebroprotein-hydrolysate": "Outside the US", "thymosin-alpha-1": "Outside the US and EU",
-      "ghk-cu": "As a cosmetic", topilutamide: "As a cosmetic, Czechia"
+      topilutamide: "As a cosmetic, Czechia"
     },
     /* Visit counts (owner's decision, 2026-12-10). The promise is "no tracking of you": no account, no cookies,
      * nothing that identifies a reader, but the codex does count visits and affiliate clicks in aggregate, so it
@@ -491,12 +491,12 @@ window.ATLAS = {
     /* ------------------------------------------------------------ skin */
     {
       slug: "ghk-cu", type: "compound", name: "GHK-Cu",
-      aliases: ["Copper peptide", "Copper tripeptide-1"], category: "skin", status: "Approved",
+      aliases: ["Copper peptide", "Copper tripeptide-1"], category: "skin", status: "Cosmetic",
       class: "Copper-binding tripeptide", developer: "Discovered by Loren Pickart (1973)",
-      added: "2026-02-10", updated: "2026-10-17",
+      added: "2026-02-10", updated: "2026-12-21",
       tags: ["collagen", "cosmetic", "copper", "skin"],
       summary: "A naturally occurring tripeptide–copper complex found in human plasma. It is widely used in topical cosmetics for its effects on skin remodelling.",
-      names: "Listed on cosmetic labels as copper tripeptide-1. It was first isolated from human plasma by Loren Pickart in 1973. The \"Approved\" status here covers cosmetic use only; GHK-Cu is not an approved drug. Injectable products sold by peptide vendors fall outside that cosmetic status.",
+      names: "Listed on cosmetic labels as copper tripeptide-1. It was first isolated from human plasma by Loren Pickart in 1973. It is not approved as a drug anywhere. Injectable products sold by peptide vendors fall outside its cosmetic status.",
       structure: "Glycyl-L-histidyl-L-lysine complexed with copper(II). The GHK peptide alone has a molecular weight of about 340.4 g/mol. Reported plasma levels fall with age.",
       pubchem: "GHK-Cu",
       profile: {
