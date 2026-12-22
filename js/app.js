@@ -519,7 +519,7 @@ ${newsletterBlock("footer")}
   const useOf = (id) => USES.find((u) => u.id === id);
   const usesFor = (slug) => USES.filter((u) => u.slugs.includes(slug));
   const STK = A.stacks || { groups: [], items: [] };
-  const stackUrl = (s) => "stack.html?id=" + encodeURIComponent(s.id);
+  const stackUrl = (s) => "stack/" + encodeURIComponent(s.id) + "/";
   const stackById = (id) => STK.items.find((s) => s.id === id);
   const groupOf = (id) => STK.groups.find((g) => g.id === id) || { id, name: id, note: "" };
   const useName = (id) => (useOf(id) || { name: id }).name;
@@ -791,7 +791,7 @@ ${newsletterBlock("footer")}
         return;
       }
       // Same title tools/build.js writes into the static page, so search engines see one title either way.
-      document.title = e.type === "compound" ? `${e.name}: risks, evidence and dosing record · ${A.site.title}` : `${e.name} · ${A.site.title}`;
+      document.title = e.type === "compound" ? `${e.name}: dosage, half-life and side effects · ${A.site.title}` : `${e.name} · ${A.site.title}`;
       const md = $('meta[name="description"]');
       if (md && e.summary) md.setAttribute("content", strip(e.summary));
       const isCompound = e.type === "compound";
@@ -1387,7 +1387,9 @@ ${newsletterBlock("footer")}
 
     // One stack on its own page, laid out like a compound entry.
     stack() {
-      const s = stackById(new URLSearchParams(location.search).get("id"));
+      const s = stackById(document.body.dataset.stack || new URLSearchParams(location.search).get("id"));
+      // stack.html?id=… is the old address: send the reader (and search engines) on to the stack's own page.
+      if (s && !document.body.dataset.stack && /^https?:/.test(location.protocol)) { location.replace(stackUrl(s) + location.hash); return; }
       const host = $("#stack");
       if (!s) {
         document.title = `Stack not found · ${A.site.title}`;

@@ -32,9 +32,15 @@ const rel = (e) => `${dirOf(e)}/${encodeURIComponent(e.slug)}/`;
 const cat = (id) => (A.categories.find((c) => c.id === id) || { name: id }).name;
 const bySlug = (s) => A.entries.find((e) => e.slug === s);
 
+// Titles follow how people search for a compound (its dose, how long it lasts, what it does to you). The same
+// title is set by js/app.js when the page draws, so search engines see one title either way.
 function titleOf(e) {
-  return e.type === "compound" ? `${e.name}: risks, evidence and dosing record · ${S.title}` : `${e.name} · ${S.title}`;
+  return e.type === "compound" ? `${e.name}: dosage, half-life and side effects · ${S.title}` : `${e.name} · ${S.title}`;
 }
+const CONF = { wide: "widely reported", some: "some reports", thin: "thinly reported", none: "no human use on record" };
+const STK = (A.stacks && A.stacks.items) || [];
+const stackRel = (x) => `stack/${encodeURIComponent(x.id)}/`;
+const rows = (list) => `<ul>${list.map(([k, v]) => `<li><strong>${esc(text(k))}</strong>: ${esc(text(v))}</li>`).join("")}</ul>`;
 
 // The readable copy inside <main>. The app replaces it on load; crawlers and previews that run no script read it.
 function body(e) {
@@ -43,6 +49,14 @@ function body(e) {
   const facts = [e.class, e.status, cat(e.category)].filter(Boolean);
   if (facts.length) out.push(`<p>${esc(facts.join(" · "))}</p>`);
   if (e.summary) out.push(`<p>${esc(text(e.summary))}</p>`);
+  // The simple view's plain lines (js/simple.js), each claim with its grade, as the page opens on them.
+  const P = (A.simple || {})[e.slug];
+  if (P) {
+    out.push(`<h2>In plain words</h2>`);
+    if (P.use) out.push(`<p>${esc(text(P.use))}</p>`);
+    if ((P.gives || []).length) out.push(`<h3>What the record shows</h3><ul>${P.gives.map(([t, ev]) => `<li>${esc(text(t))} (evidence: ${esc(ev)})</li>`).join("")}</ul>`);
+    if ((P.wont || []).length) out.push(`<h3>What it won't do</h3><ul>${P.wont.map((w) => `<li>${esc(text(w))}</li>`).join("")}</ul>`);
+  }
   if (e.type === "compound") {
     if (e.names) out.push(`<h2>Names and origin</h2><p>${esc(text(e.names))}</p>`);
     if (e.risks && e.risks.length) {
@@ -61,6 +75,26 @@ function body(e) {
       for (const t of e.trials) out.push(`<li><strong>${esc(text(t.title))}</strong> (${esc(t.evidence)}). ${esc(text(t.body))}</li>`);
       out.push(`</ul>`);
     } else out.push(`<p>${esc(text(e.noTrials || "No human clinical trials are recorded."))}</p>`);
+    // Dosing: the label or trial record first, then what named sources report, attributed and graded, never merged.
+    const d = (A.dosing || {})[e.slug];
+    out.push(`<h2>Dosing</h2>`);
+    if (d && (d.rows || []).length) out.push(`<p>${esc(text(d.source || "Studied or approved"))} (evidence: ${esc(d.evidence || "")}).</p>`, rows(d.rows));
+    else out.push(`<p>No established human dose. ${esc(text((S.noDoseBySlug || {})[e.slug] || (S.noDose || {})[e.status] || (S.noDose || {}).default || ""))}</p>`);
+    for (const b of (d && d.reported) || []) {
+      const src = (b.source || {}).name || "Reported use";
+      out.push(`<h3>Reported use: ${esc(src)} (${esc(CONF[b.confidence] || "thinly reported")})</h3>`);
+      if ((b.rows || []).length) out.push(rows(b.rows));
+    }
+    if (d && (d.reported || []).length) out.push(`<p>Amounts people say they take, not amounts anyone has tested. A record of practice, not a recommendation.</p>`);
+    if (e.pk && (e.pk.rows || []).length) out.push(`<h2>Pharmacokinetics</h2>`, rows(e.pk.rows));
+    const mon = (A.monitoring || {})[e.slug];
+    if (mon && ((mon.markers || []).length || (mon.watch || []).length)) {
+      out.push(`<h2>Monitoring</h2>`);
+      if ((mon.markers || []).length) out.push(rows(mon.markers));
+      if ((mon.watch || []).length) out.push(`<h3>Warning signs</h3><ul>${mon.watch.map((w) => `<li>${esc(text(w))}</li>`).join("")}</ul>`);
+    }
+    const inStacks = STK.filter((x) => (x.parts || []).some((p) => p.slug === e.slug));
+    if (inStacks.length) out.push(`<h2>In stacks</h2><ul>${inStacks.map((x) => `<li><a href="${stackRel(x)}">${esc(x.name)}</a></li>`).join("")}</ul>`);
   } else {
     for (const s of e.sections || []) out.push(`<h2>${esc(text(s.heading))}</h2><p>${esc(text(s.body))}</p>`);
   }
@@ -84,6 +118,15 @@ function head(e) {
     isPartOf: { "@type": "WebSite", name: S.title, ...(hasUrl ? { url: SITE } : {}) },
     ...(e.type === "compound" ? { about: { "@type": "Drug", name: e.name, ...(e.aliases && e.aliases.length ? { alternateName: e.aliases } : {}) } } : {})
   };
+  // Breadcrumbs need absolute addresses, so they wait for site.url like the canonical does.
+  const crumbs = url && {
+    "@context": "https://schema.org", "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Codex", item: SITE + "codex.html" },
+      { "@type": "ListItem", position: 2, name: cat(e.category), item: SITE + "codex.html?cat=" + encodeURIComponent(e.category) },
+      { "@type": "ListItem", position: 3, name: e.name, item: url }
+    ]
+  };
   return [
     `<title>${esc(titleOf(e))}</title>`,
     `<meta name="description" content="${esc(desc)}">`,
@@ -95,7 +138,8 @@ function head(e) {
     url && `<meta property="og:url" content="${esc(url)}">`,
     `<meta property="article:modified_time" content="${esc(e.updated)}">`,
     `<meta name="twitter:card" content="summary">`,
-    `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`
+    `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`,
+    crumbs && `<script type="application/ld+json">${JSON.stringify(crumbs).replace(/</g, "\\u003c")}</script>`
   ].filter(Boolean).join("\n  ");
 }
 
@@ -113,6 +157,56 @@ function page(e) {
 // Everything the build owns, path → content.
 const files = new Map();
 for (const e of A.entries) files.set(path.join(dirOf(e), e.slug, "index.html"), page(e));
+
+/* Stacks: each gets its own address (stack/<id>/) with its own title, description and a readable copy, as the
+ * entries do. stack.html?id=… forwards to it. */
+const stackTpl = fs.readFileSync(path.join(root, "stack.html"), "utf8").replace(/\r\n/g, "\n");
+const groupOf = (id) => ((A.stacks && A.stacks.groups) || []).find((g) => g.id === id) || { name: "", note: "" };
+function stackPage(x) {
+  const swap = (h, from, to) => { if (!from.test(h)) throw new Error(`stack.html no longer has ${from}; update tools/build.js`); return h.replace(from, () => to); };
+  const desc = clip(text(x.record || x.theory || x.name), 158);
+  const url = hasUrl ? SITE + stackRel(x) : "";
+  const g = groupOf(x.group);
+  const b = [`<article class="wrap prerender">`, `<h1>${esc(x.name)}</h1>`];
+  if (x.aka) b.push(`<p>Also known as ${esc(x.aka)}.</p>`);
+  if (g.name) b.push(`<p>${esc(g.name)}. ${esc(text(g.note))}</p>`);
+  b.push(`<h2>The parts</h2><ul>${(x.parts || []).map((p) => { const e = bySlug(p.slug); return `<li>${e ? `<a href="${rel(e)}">${esc(e.name)}</a>` : esc(p.slug)}: ${esc(text(p.role))}${p.ev ? ` (evidence: ${esc(p.ev)})` : ""}</li>`; }).join("")}</ul>`);
+  if (x.theory) b.push(`<h2>The theory</h2><p>${esc(text(x.theory))}</p>`);
+  if (x.record) b.push(`<h2>The record</h2><p>${esc(text(x.record))}</p>`);
+  if (x.studied) b.push(`<h2>Dosing in trials</h2><p>${esc(text(x.studied))}</p>`);
+  if ((x.watch || []).length) b.push(`<h2>What to watch</h2><ul>${x.watch.map((w) => `<li>${esc(text(w))}</li>`).join("")}</ul>`);
+  if (x.note) b.push(`<p>${esc(text(x.note))}</p>`);
+  b.push(`<p>A stack in the codex describes the record. It is not a recommendation to run it.</p>`, `<p>${esc(S.disclaimer)}</p>`, `</article>`);
+  let h = stackTpl;
+  h = swap(h, /<meta charset="utf-8">/, `<meta charset="utf-8">\n  <base href="../../">`);
+  h = swap(h, /<title>[^<]*<\/title>\n\s*<meta name="description"[^>]*>/, [
+    `<title>${esc(x.name)} · Stacks · ${esc(S.title)}</title>`,
+    `<meta name="description" content="${esc(desc)}">`,
+    url && `<link rel="canonical" href="${esc(url)}">`,
+    `<meta property="og:type" content="article">`, `<meta property="og:site_name" content="${esc(S.title)}">`,
+    `<meta property="og:title" content="${esc(x.name)}">`, `<meta property="og:description" content="${esc(desc)}">`,
+    url && `<meta property="og:url" content="${esc(url)}">`, `<meta name="twitter:card" content="summary">`
+  ].filter(Boolean).join("\n  "));
+  h = swap(h, /<body data-page="stack">/, `<body data-page="stack" data-stack="${esc(x.id)}">`);
+  if (!/<main id="stack"([^>]*)><\/main>/.test(h)) throw new Error("stack.html no longer has its empty main; update tools/build.js");
+  h = h.replace(/<main id="stack"([^>]*)><\/main>/, (m, attrs) => `<main id="stack"${attrs}>\n    ${b.join("\n    ")}\n  </main>`);
+  return `<!-- Written by tools/build.js from the data files. Edit the data, then run node tools/build.js. -->\n` + h;
+}
+for (const x of STK) files.set(path.join("stack", x.id, "index.html"), stackPage(x));
+
+/* The list pages draw their lists by script. A plain list of links sits in each list's place until then, so a
+ * crawler that runs no script still reaches every entry and stack from them. The app replaces it on load. */
+const plainLinks = (items) => `\n          <ul class="prerender">${items.map(([href, name]) => `<li><a href="${href}">${esc(name)}</a></li>`).join("")}</ul>\n        `;
+const byName = (a, b) => a.name.localeCompare(b.name);
+const listed = (file, re, items) => {
+  const h = fs.readFileSync(path.join(root, file), "utf8").replace(/\r\n/g, "\n");
+  if (!re.test(h)) throw new Error(`${file} no longer has ${re}; update tools/build.js`);
+  files.set(file, h.replace(re, (m, open) => open + plainLinks(items) + "</div>"));
+};
+const entryLinks = [...A.entries].sort(byName).map((e) => [rel(e), e.name]);
+listed("codex.html", /(<div class="bands" id="codex-list">)[\s\S]*?<\/div>/, entryLinks);
+listed("archive.html", /(<div class="main" id="archive-list">)[\s\S]*?<\/div>/, entryLinks);
+listed("stacks.html", /(<div id="stack-list">)[\s\S]*?<\/div>/, [...STK].sort(byName).map((x) => [stackRel(x), x.name]));
 const top = ["index.html", "codex.html", "archive.html", "stacks.html", "compare.html", "about.html", "coaching.html", "credits.html", "support.html"];
 files.set("robots.txt", `User-agent: *\nAllow: /\n${hasUrl ? `\nSitemap: ${SITE}sitemap.xml\n` : ""}`);
 if (hasUrl) {
@@ -120,12 +214,12 @@ if (hasUrl) {
   const url = (loc, mod) => `  <url><loc>${esc(loc)}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ""}</url>`;
   files.set("sitemap.xml", [`<?xml version="1.0" encoding="UTF-8"?>`, `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`,
     ...top.map((p) => url(p === "index.html" ? SITE : SITE + p, p === "index.html" || p === "codex.html" || p === "archive.html" ? latest : "")),
-    ...A.entries.map((e) => url(SITE + rel(e), e.updated)), `</urlset>`, ``].join("\n"));
+    ...A.entries.map((e) => url(SITE + rel(e), e.updated)), ...STK.map((x) => url(SITE + stackRel(x), x.updated || "")), `</urlset>`, ``].join("\n"));
 }
 
 // Entry folders left behind by a renamed or removed slug.
 const stale = [];
-for (const d of ["compound", "guide"]) {
+for (const d of ["compound", "guide", "stack"]) {
   const dir = path.join(root, d);
   if (!fs.existsSync(dir)) continue;
   for (const s of fs.readdirSync(dir)) if (!files.has(path.join(d, s, "index.html"))) stale.push(path.join(d, s));
