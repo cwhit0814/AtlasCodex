@@ -127,8 +127,8 @@
   }
   /* Compound pages carry their own "Buy from" block beside the name and a support box at the end, so the notice
    * strip and the scroll bar stay off them: a health page should not have a prompt following the reader down it
-   * (owner's decision, 2026-12-22). Guides and every other page keep both. */
-  const onCompoundPage = () => document.body.dataset.page === "entry" && (bySlug(currentSlug()) || {}).type === "compound";
+   * (owner's decision, 2026-12-22). Comparison pages (vs/) follow the same rule. Guides and every other page keep both. */
+  const onCompoundPage = () => document.body.dataset.page === "versus" || (document.body.dataset.page === "entry" && (bySlug(currentSlug()) || {}).type === "compound");
   // The slim bar that rises as soon as the reader starts scrolling. Dismissed bars stay away for the session.
   function supportBar() {
     const s = mainSource();
