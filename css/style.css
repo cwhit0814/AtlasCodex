@@ -673,6 +673,16 @@ p + p { margin-top: 0.85em; }
 .entry-sec > .side { position: sticky; top: 1.25rem; align-self: start; }
 .entry-sec > .side h2 { font-size: var(--step-lead); line-height: 1.15; letter-spacing: -0.01em; }
 .entry-sec > .side .note { color: var(--muted); font-size: var(--step-small); margin-top: .75rem; max-width: 28ch; }
+/* "X vs Y" pages (vs/, written by tools/build.js): the two records in two columns, one under the other on phones. */
+.vs-cols { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.25rem, 3vw, 2.5rem); }
+@media (max-width: 720px) { .vs-cols { grid-template-columns: 1fr; } }
+.vs-name { font-size: var(--step-small); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin-bottom: .6rem; padding-bottom: .4rem; border-bottom: 1px solid var(--table-line); }
+.vs-list { padding-left: 1.1rem; display: grid; gap: .55rem; }
+.vs-list li { max-width: 60ch; }
+.vs-list .ev { margin-left: .3rem; vertical-align: .1em; }
+.vs-src { font-size: var(--step-small); color: var(--muted); margin: .9rem 0 .2rem; }
+.vs-src:first-child { margin-top: 0; }
+.vs-vs { color: var(--accent); font-weight: 400; }
 @media (max-width: 56rem) {
   .entry-side { flex-direction: row; flex-wrap: wrap; align-items: flex-start; margin-top: 1.5rem; }
   .plate-card { width: 9rem; }

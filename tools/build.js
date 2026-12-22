@@ -40,6 +40,16 @@ function titleOf(e) {
 const CONF = { wide: "widely reported", some: "some reports", thin: "thinly reported", none: "no human use on record" };
 const STK = (A.stacks && A.stacks.items) || [];
 const stackRel = (x) => `stack/${encodeURIComponent(x.id)}/`;
+/* Share images, drawn by tools/og.js into img/og/<key>.png. A page names its card only when the card exists and
+ * site.url is set (previews need an absolute address); without one it falls back to a plain text preview. */
+const ogKey = (e) => `${e.type === "compound" ? "compound" : "guide"}-${e.slug}`;
+const ogTags = (key, alt) => {
+  if (!hasUrl || !fs.existsSync(path.join(root, "img", "og", key + ".png"))) return [`<meta name="twitter:card" content="summary">`];
+  const src = `${SITE}img/og/${key}.png`;
+  return [`<meta property="og:image" content="${esc(src)}">`, `<meta property="og:image:width" content="1200">`,
+    `<meta property="og:image:height" content="630">`, `<meta property="og:image:alt" content="${esc(alt)}">`,
+    `<meta name="twitter:card" content="summary_large_image">`];
+};
 const rows = (list) => `<ul>${list.map(([k, v]) => `<li><strong>${esc(text(k))}</strong>: ${esc(text(v))}</li>`).join("")}</ul>`;
 
 // The readable copy inside <main>. The app replaces it on load; crawlers and previews that run no script read it.
@@ -94,6 +104,8 @@ function body(e) {
       if ((mon.watch || []).length) out.push(`<h3>Warning signs</h3><ul>${mon.watch.map((w) => `<li>${esc(text(w))}</li>`).join("")}</ul>`);
     }
     const inStacks = STK.filter((x) => (x.parts || []).some((p) => p.slug === e.slug));
+    const vsOf = (A.versus || []).filter((p) => p.includes(e.slug)).map(([x, y]) => [bySlug(x), bySlug(y)]).filter(([x, y]) => x && y);
+    if (vsOf.length) out.push(`<h2>Compared with</h2><ul>${vsOf.map(([x, y]) => `<li><a href="vs/${encodeURIComponent(x.slug + "-vs-" + y.slug)}/">${esc(x.name)} vs ${esc(y.name)}</a></li>`).join("")}</ul>`);
     if (inStacks.length) out.push(`<h2>In stacks</h2><ul>${inStacks.map((x) => `<li><a href="${stackRel(x)}">${esc(x.name)}</a></li>`).join("")}</ul>`);
   } else {
     for (const s of e.sections || []) out.push(`<h2>${esc(text(s.heading))}</h2><p>${esc(text(s.body))}</p>`);
@@ -137,7 +149,7 @@ function head(e) {
     `<meta property="og:description" content="${esc(desc)}">`,
     url && `<meta property="og:url" content="${esc(url)}">`,
     `<meta property="article:modified_time" content="${esc(e.updated)}">`,
-    `<meta name="twitter:card" content="summary">`,
+    ...ogTags(ogKey(e), `${e.name} in the Atlas Codex`),
     `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`,
     crumbs && `<script type="application/ld+json">${JSON.stringify(crumbs).replace(/</g, "\\u003c")}</script>`
   ].filter(Boolean).join("\n  ");
@@ -185,7 +197,7 @@ function stackPage(x) {
     url && `<link rel="canonical" href="${esc(url)}">`,
     `<meta property="og:type" content="article">`, `<meta property="og:site_name" content="${esc(S.title)}">`,
     `<meta property="og:title" content="${esc(x.name)}">`, `<meta property="og:description" content="${esc(desc)}">`,
-    url && `<meta property="og:url" content="${esc(url)}">`, `<meta name="twitter:card" content="summary">`
+    url && `<meta property="og:url" content="${esc(url)}">`, ...ogTags(`stack-${x.id}`, `${x.name}, a stack in the Atlas Codex`)
   ].filter(Boolean).join("\n  "));
   h = swap(h, /<body data-page="stack">/, `<body data-page="stack" data-stack="${esc(x.id)}">`);
   if (!/<main id="stack"([^>]*)><\/main>/.test(h)) throw new Error("stack.html no longer has its empty main; update tools/build.js");
@@ -193,6 +205,112 @@ function stackPage(x) {
   return `<!-- Written by tools/build.js from the data files. Edit the data, then run node tools/build.js. -->\n` + h;
 }
 for (const x of STK) files.set(path.join("stack", x.id, "index.html"), stackPage(x));
+
+/* "X vs Y": one page per pair in js/versus.js, at vs/<a>-vs-<b>/, plus vs/ listing them all. Every line on a
+ * comparison page is taken from one of the two entries, set in two columns; the page never says which is better.
+ * The pages are static: the app draws only the header and footer around them. */
+const VS = (A.versus || []).map(([a, b]) => [bySlug(a), bySlug(b)]).filter(([a, b]) => a && b);
+const vsSlug = (a, b) => `${a.slug}-vs-${b.slug}`;
+const vsRel = (a, b) => `vs/${encodeURIComponent(vsSlug(a, b))}/`;
+const EVL = { "human rct": ["Human RCT", "t-good"], established: ["Established", "t-good"], "human obs": ["Human observational", "t-obs"],
+  animal: ["Animal", "t-weak"], "in vitro": ["In vitro", "t-weak"], anecdotal: ["Anecdotal", "t-weak"], contested: ["Contested", "t-weak"], unknown: ["Unknown", "t-plain"] };
+const STL = { approved: "t-good", investigational: "t-weak", "research only": "t-bad", discontinued: "t-plain", veterinary: "t-obs",
+  "never approved": "t-bad", banned: "t-solid-bad", supplement: "t-weak", compounded: "t-obs", cosmetic: "t-plain", device: "t-plain" };
+const LKL = { rx: "t-good", otc: "t-good", controlled: "t-obs", supplement: "t-weak", cosmetic: "t-plain", unapproved: "t-bad", prohibited: "t-solid-bad",
+  vet: "t-obs", "sport-banned": "t-solid-bad", "sport-in-comp": "t-bad", "sport-monitored": "t-weak", "sport-allowed": "t-good" };
+const evB = (ev) => { const [l, c] = EVL[ev] || [ev, "t-plain"]; return `<span class="ev ${c}">${esc(l)}</span>`; };
+const stB = (st) => `<span class="st ${STL[String(st).toLowerCase()] || "t-plain"}">${esc(String(st).charAt(0).toUpperCase() + String(st).slice(1))}</span>`;
+const pkRow = (e, re) => ((e.pk && e.pk.rows) || []).find(([k]) => re.test(k));
+const LVL = { high: 3, moderate: 2, low: 1, unknown: 0 };
+function vsCol(e, part) {
+  const P = (A.simple || {})[e.slug] || {};
+  const d = (A.dosing || {})[e.slug];
+  const none = `<p class="muted">Nothing on record.</p>`;
+  if (part === "glance") {
+    const half = pkRow(e, /half/i), route = pkRow(e, /^route/i);
+    const rep = !half && ((A.pkReported || {})[e.slug] || [])[0];
+    const r = [["Status", stB(e.status)], ["Class", esc(text(e.class || ""))], ["Filed under", esc(cat(e.category))],
+      ["Route", route ? esc(text(route[1])) : "Not recorded"],
+      ["Half-life", half ? esc(text(half[1])) : rep && rep.rows && rep.rows[0] ? `Not measured. Reported: ${esc(text(rep.rows[0][1]))} (${esc(rep.source.name)})` : "Not measured"],
+      ["Human trials on file", String((e.trials || []).length)],
+      ["Established dose", d && (d.rows || []).length ? esc(text(d.source || "On a label or trial")) : "None"]];
+    return `<table class="table"><tbody>${r.map(([k, v]) => `<tr><th scope="row">${k}</th><td>${v}</td></tr>`).join("")}</tbody></table>`;
+  }
+  if (part === "use") return P.use ? `<p>${esc(text(P.use))}</p>` : `<p>${esc(clip(text(e.summary || ""), 220))}</p>`;
+  if (part === "shows") return (P.gives || []).length ? `<ul class="vs-list">${P.gives.map(([t, ev]) => `<li>${esc(text(t))} ${evB(ev)}</li>`).join("")}</ul>` : none;
+  if (part === "wont") return (P.wont || []).length ? `<ul class="vs-list">${P.wont.map((w) => `<li>${esc(text(w))}</li>`).join("")}</ul>` : none;
+  if (part === "risks") {
+    const rs = [...(e.risks || [])].filter((r) => LVL[r.level] >= 2).sort((x, y) => LVL[y.level] - LVL[x.level]).slice(0, 6);
+    return rs.length ? `<ul class="vs-list">${rs.map((r) => `<li><strong>${esc(text(r.system))}</strong>, ${esc(r.level)} risk: ${esc(text(r.text))} ${evB(r.evidence)}</li>`).join("")}</ul>` : `<p class="muted">No high or moderate risk on record.</p>`;
+  }
+  if (part === "dose") {
+    const out = [];
+    if (d && (d.rows || []).length) out.push(`<p class="vs-src">${esc(text(d.source || "Label or trial"))} ${evB(d.evidence || "established")}</p><table class="table"><tbody>${d.rows.slice(0, 3).map(([k, v]) => `<tr><th scope="row">${esc(text(k))}</th><td>${esc(text(v))}</td></tr>`).join("")}</tbody></table>`);
+    else out.push(`<p>No established human dose.</p>`);
+    for (const b of ((d && d.reported) || []).slice(0, 1)) out.push(`<p class="vs-src">Reported use: ${esc((b.source || {}).name || "")} (${esc(CONF[b.confidence] || "thinly reported")})</p><table class="table"><tbody>${(b.rows || []).slice(0, 3).map(([k, v]) => `<tr><th scope="row">${esc(text(k))}</th><td>${esc(text(v))}</td></tr>`).join("")}</tbody></table>`);
+    return out.join("");
+  }
+  if (part === "legal") {
+    const L = ((A.legal || {})[e.slug] || []).filter((r) => r.where === "US" || r.where === "WADA");
+    return L.length ? `<table class="table"><tbody>${L.map((r) => `<tr><th scope="row">${r.where === "WADA" ? "Sport (WADA)" : "United States"}</th><td><span class="st ${LKL[r.kind] || "t-plain"}">${esc(r.status)}</span></td></tr>`).join("")}</tbody></table>` : `<p class="muted">Not recorded.</p>`;
+  }
+  if (part === "watch") {
+    const mon = (A.monitoring || {})[e.slug];
+    return mon && (mon.markers || []).length ? `<ul class="vs-list">${mon.markers.map(([k]) => `<li>${esc(text(k))}</li>`).join("")}</ul>` : none;
+  }
+  return "";
+}
+const vsTpl = fs.readFileSync(path.join(root, "stack.html"), "utf8").replace(/\r\n/g, "\n");
+function vsHead(title, desc, url, key, alt) {
+  return [`<title>${esc(title)}</title>`, `<meta name="description" content="${esc(desc)}">`, url && `<link rel="canonical" href="${esc(url)}">`,
+    `<meta property="og:type" content="article">`, `<meta property="og:site_name" content="${esc(S.title)}">`,
+    `<meta property="og:title" content="${esc(title.replace(/ · .*$/, ""))}">`, `<meta property="og:description" content="${esc(desc)}">`,
+    url && `<meta property="og:url" content="${esc(url)}">`, ...ogTags(key, alt)].filter(Boolean).join("\n  ");
+}
+function vsShell(head, main) {
+  let h = vsTpl;
+  const swap = (from, to) => { if (!from.test(h)) throw new Error(`stack.html no longer has ${from}; update tools/build.js`); h = h.replace(from, () => to); };
+  swap(/<meta charset="utf-8">/, `<meta charset="utf-8">\n  <base href="${main.depth}">`);
+  swap(/<title>[^<]*<\/title>\n\s*<meta name="description"[^>]*>/, head);
+  swap(/<body data-page="stack">/, `<body data-page="versus">`);
+  swap(/<main id="stack"([^>]*)><\/main>/, `<main id="versus"$1>\n    ${main.html}\n  </main>`);
+  return `<!-- Written by tools/build.js from the data files. Edit the data, then run node tools/build.js. -->\n` + h;
+}
+const vsSec = (title, note, a, b, part) => `<section class="wrap spread entry-sec"><div class="side"><h2>${esc(title)}</h2>${note ? `<p class="note">${note}</p>` : ""}</div>
+      <div class="main vs-cols"><div><h3 class="vs-name">${esc(a.name)}</h3>${vsCol(a, part)}</div><div><h3 class="vs-name">${esc(b.name)}</h3>${vsCol(b, part)}</div></div></section>`;
+function vsPage(a, b) {
+  const title = `${a.name} vs ${b.name}: dosage, half-life and side effects compared · ${S.title}`;
+  const desc = clip(`${a.name} and ${b.name} side by side: what each is used for, what the human record shows, risks, label and reported doses, half-life and legal status, every claim graded by its evidence.`, 158);
+  const url = hasUrl ? SITE + vsRel(a, b) : "";
+  const both = STK.filter((x) => [a, b].every((e) => (x.parts || []).some((p) => p.slug === e.slug)));
+  const others = VS.filter(([x, y]) => (x === a || y === a || x === b || y === b) && !(x === a && y === b));
+  const body = [
+    `<header class="wrap spread page-title"><div class="side"><p>Two records set side by side. Every line comes from the compound's own entry; neither is ranked above the other.</p></div><div class="main"><h1>${esc(a.name)} <span class="vs-vs">vs</span> ${esc(b.name)}</h1></div></header>`,
+    vsSec("At a glance", "", a, b, "glance"),
+    vsSec("What it is used for", "", a, b, "use"),
+    vsSec("What the record shows", "Each claim with the grade of its evidence.", a, b, "shows"),
+    vsSec("What it won't do", "", a, b, "wont"),
+    vsSec("Main risks", "High and moderate risks on record, with the grade of the evidence for each.", a, b, "risks"),
+    vsSec("Dosing on record", "The label or trial dose first, then the leading reported source. Reported amounts are what people say they take, not amounts anyone has tested.", a, b, "dose"),
+    vsSec("Legal status", "In the United States and in tested sport. Each entry has the full table.", a, b, "legal"),
+    vsSec("What to monitor", "", a, b, "watch"),
+    `<section class="wrap spread entry-sec"><div class="side"><h2>Read further</h2></div><div class="main"><ul class="vs-list">
+      <li><a class="link" href="${rel(a)}">The full record for ${esc(a.name)}</a></li><li><a class="link" href="${rel(b)}">The full record for ${esc(b.name)}</a></li>
+      ${both.map((x) => `<li><a class="link" href="${stackRel(x)}">${esc(x.name)}</a>: the two as a stack</li>`).join("")}
+      ${others.length ? others.map(([x, y]) => `<li><a class="link" href="${vsRel(x, y)}">${esc(x.name)} vs ${esc(y.name)}</a></li>`).join("") : ""}
+      <li><a class="link" href="vs/">Every comparison</a></li></ul>
+      <p class="muted" style="margin-top:1.5rem">${esc(S.disclaimer)}</p></div></section>`
+  ].join("\n    ");
+  return vsShell(vsHead(title, desc, url, `vs-${vsSlug(a, b)}`, `${a.name} vs ${b.name} in the Atlas Codex`), { depth: "../../", html: body });
+}
+for (const [a, b] of VS) files.set(path.join("vs", vsSlug(a, b), "index.html"), vsPage(a, b));
+if (VS.length) {
+  const groups = {};
+  for (const [a, b] of VS) (groups[cat(a.category)] = groups[cat(a.category)] || []).push([a, b]);
+  const list = Object.entries(groups).map(([g, ps]) => `<section class="wrap spread entry-sec"><div class="side"><h2>${esc(g)}</h2></div><div class="main"><ul class="vs-list">${ps.map(([a, b]) => `<li><a class="link" href="${vsRel(a, b)}">${esc(a.name)} vs ${esc(b.name)}</a></li>`).join("")}</ul></div></section>`).join("\n    ");
+  const html = `<header class="wrap spread page-title"><div class="side"><p>Pairs people weigh against each other, set side by side from their own records. Neither side is ranked.</p></div><div class="main"><h1>Comparisons</h1></div></header>\n    ${list}`;
+  files.set(path.join("vs", "index.html"), vsShell(vsHead(`Comparisons: compound vs compound · ${S.title}`, `${VS.length} side-by-side comparisons of peptides and research compounds: uses, evidence, risks, doses and half-lives from each compound's own record.`, hasUrl ? SITE + "vs/" : "", "site", "Atlas Codex comparisons"), { depth: "../", html }));
+}
 
 /* The list pages draw their lists by script. A plain list of links sits in each list's place until then, so a
  * crawler that runs no script still reaches every entry and stack from them. The app replaces it on load. */
@@ -212,8 +330,15 @@ const top = ["index.html", "codex.html", "archive.html", "stacks.html", "compare
  * once site.url is set. A page the build already rewrote above (the list pages) is patched in that copy. */
 if (hasUrl) for (const p of top) {
   const h = files.has(p) ? files.get(p) : fs.readFileSync(path.join(root, p), "utf8").replace(/\r\n/g, "\n");
-  const link = `<link rel="canonical" href="${esc(p === "index.html" ? SITE : SITE + p)}">`;
-  const clean = h.replace(/\n[ \t]*<link rel="canonical"[^>]*>/, "");
+  const pageUrl = p === "index.html" ? SITE : SITE + p;
+  const title = ((h.match(/<title>([^<]*)<\/title>/) || [])[1] || S.title).trim();
+  const desc = ((h.match(/<meta name="description" content="([^"]*)"/) || [])[1] || "");
+  // Canonical and preview tags, kept as one block the build owns and rewrites.
+  const link = [`<link rel="canonical" href="${esc(pageUrl)}">`, `<meta property="og:type" content="website">`,
+    `<meta property="og:site_name" content="${esc(S.title)}">`, `<meta property="og:title" content="${title}">`,
+    `<meta property="og:description" content="${desc}">`, `<meta property="og:url" content="${esc(pageUrl)}">`,
+    ...ogTags("site", "Atlas Codex, an evidence-graded reference library")].join("\n  ");
+  const clean = h.replace(/\n[ \t]*<link rel="canonical"[^>]*>/, "").replace(/\n[ \t]*<meta (?:property="og:[^"]*"|name="twitter:card")[^>]*>/g, "");
   if (!/<meta name="description"[^>]*>/.test(clean)) throw new Error(`${p} has no description meta; update tools/build.js`);
   files.set(p, clean.replace(/(\n([ \t]*)<meta name="description"[^>]*>)/, (m, line, ind) => `${line}\n${ind}${link}`));
 }
@@ -223,15 +348,15 @@ if (hasUrl) {
   const url = (loc, mod) => `  <url><loc>${esc(loc)}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ""}</url>`;
   files.set("sitemap.xml", [`<?xml version="1.0" encoding="UTF-8"?>`, `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`,
     ...top.map((p) => url(p === "index.html" ? SITE : SITE + p, p === "index.html" || p === "codex.html" || p === "archive.html" ? latest : "")),
-    ...A.entries.map((e) => url(SITE + rel(e), e.updated)), ...STK.map((x) => url(SITE + stackRel(x), x.updated || "")), `</urlset>`, ``].join("\n"));
+    ...A.entries.map((e) => url(SITE + rel(e), e.updated)), ...STK.map((x) => url(SITE + stackRel(x), x.updated || "")), ...(VS.length ? [url(SITE + "vs/", "")] : []), ...VS.map(([a, b]) => url(SITE + vsRel(a, b), [a.updated, b.updated].sort().pop())), `</urlset>`, ``].join("\n"));
 }
 
 // Entry folders left behind by a renamed or removed slug.
 const stale = [];
-for (const d of ["compound", "guide", "stack"]) {
+for (const d of ["compound", "guide", "stack", "vs"]) {
   const dir = path.join(root, d);
   if (!fs.existsSync(dir)) continue;
-  for (const s of fs.readdirSync(dir)) if (!files.has(path.join(d, s, "index.html"))) stale.push(path.join(d, s));
+  for (const s of fs.readdirSync(dir)) if (!files.has(path.join(d, s)) && !files.has(path.join(d, s, "index.html"))) stale.push(path.join(d, s));
 }
 if (!hasUrl && fs.existsSync(path.join(root, "sitemap.xml"))) stale.push("sitemap.xml");
 

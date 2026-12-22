@@ -37,6 +37,19 @@ for (const n of A.site.editorNotes || []) {
     if (/^(research only|never approved|banned|device)$/i.test(e.status)) out.push(`editor note ${n.id}: ${s} is ${e.status}, and editor's notes stay off those`);
   });
 }
+// Comparisons (js/versus.js): pairs of two different compound entries, each pair once in either order.
+{
+  const seen = new Set();
+  for (const p of A.versus || []) {
+    if (!Array.isArray(p) || p.length !== 2) { out.push(`versus: ${JSON.stringify(p)} is not a pair`); continue; }
+    const [a, b] = p;
+    for (const s of p) { const e = A.entries.find((y) => y.slug === s); if (!e) out.push(`versus: ${s} has no entry`); else if (e.type !== "compound") out.push(`versus: ${s} is not a compound`); }
+    if (a === b) out.push(`versus: ${a} is paired with itself`);
+    const k = [a, b].sort().join("|");
+    if (seen.has(k)) out.push(`versus: ${a} and ${b} are listed twice`);
+    seen.add(k);
+  }
+}
 // Simple view (js/simple.js): plain lines on a compound, each claim carrying a grade from the evidence vocabulary.
 const GRADES = new Set(["human rct", "human obs", "established", "animal", "in vitro", "anecdotal", "contested", "unknown"]);
 for (const [s, x] of Object.entries(A.simple || {})) {

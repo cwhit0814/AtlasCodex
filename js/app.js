@@ -355,7 +355,7 @@
           <a class="link" href="support.html">Support the codex</a>
         </div>
         <div class="foot-cols">
-          <div><h2>Browse</h2><ul class="plain"><li><a class="link" href="codex.html">Every entry</a></li><li><a class="link" href="archive.html">Archive</a></li><li><a class="link" href="stacks.html">Stacks</a></li><li><a class="link" href="codex.html?cat=guides">Guides</a></li><li><a class="link" href="compare.html">Compare structures</a></li></ul></div>
+          <div><h2>Browse</h2><ul class="plain"><li><a class="link" href="codex.html">Every entry</a></li><li><a class="link" href="archive.html">Archive</a></li><li><a class="link" href="stacks.html">Stacks</a></li><li><a class="link" href="vs/">Comparisons</a></li><li><a class="link" href="codex.html?cat=guides">Guides</a></li><li><a class="link" href="compare.html">Compare structures</a></li></ul></div>
           <div><h2>The codex</h2><ul class="plain"><li><a class="link" href="about.html">About</a></li><li><a class="link" href="about.html#method">How entries are made</a></li><li><a class="link" href="about.html#grades">Evidence grades</a></li><li><a class="link" href="about.html#glossary">Glossary</a></li><li><a class="link" href="credits.html">Credits</a></li></ul></div>
           <div><h2>Elsewhere</h2><ul class="plain"><li><a class="link" href="coaching.html">Work with me</a></li><li><a class="link" href="support.html">Support me</a></li><li><a class="link" href="about.html#contact">Request an entry</a></li><li><a class="link" href="about.html#contact">Report an error</a></li></ul></div>
         </div>
@@ -1067,6 +1067,9 @@ ${newsletterBlock("footer")}
       const noteBody = notes.length ? `<div class="sheet editor-note">${notes.map((n) => `<p class="anec-kind">Editor's note <span class="ev t-plain">Opinion</span></p><p>${esc(n.text)}</p>`).join("")}<p class="caveat">An opinion, not part of the graded record, and not a claim about what any product does.</p></div>` : "";
       if (noteBody) out.push(sec("editor-note", "Editor's note", "", noteBody, false));
       if (related.length) out.push(sec("related", "Related", "", `<div class="bands">${related.map((r, i) => band(r, i)).join("")}</div>`, false));
+      // "X vs Y" pages (js/versus.js, written by tools/build.js) this compound is one side of.
+      const vs = (A.versus || []).filter((p) => p.includes(e.slug)).map(([x, y]) => [bySlug(x), bySlug(y)]).filter(([x, y]) => x && y);
+      if (vs.length) out.push(sec("compared", "Compared with", "Side by side, from each record. Neither is ranked.", `<ul class="vs-list">${vs.map(([x, y]) => `<li><a class="link" href="vs/${encodeURIComponent(x.slug + "-vs-" + y.slug)}/">${esc(x.name)} vs ${esc(y.name)}</a></li>`).join("")}</ul>`, false));
       if (A.site.coaching) out.push(sec("coaching", "Coaching", "", coachingSheet(), false));
       if (mainSource()) out.push(sec("support", "Support", "", supportBand(true), false));
       // The record: dates, a citation to copy, a printable copy to take to a clinician, and the way to report an error.
