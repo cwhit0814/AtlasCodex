@@ -1073,13 +1073,83 @@ ${newsletterBlock("footer")}
         </div>
         <p class="disclaimer" style="margin-top:1.5rem">${esc(A.site.disclaimer)}</p>`, false));
 
+      /* The simple view: the same record in plain words, for a reader who wants to know what a compound is
+         taken for, how people run it and what to watch before, or instead of, reading the full record. It is
+         assembled from the record, plus the hand-written lines in js/simple.js, and it never says more than
+         the record does: every claim keeps its grade, every dose keeps its source, and the full record is
+         one press away from every section. */
+      const simpleOut = [];
+      if (isCompound) {
+        const S = (A.simple || {})[e.slug] || {};
+        const ssec = (id, title, body) => `<section class="wrap spread entry-sec simple-sec" id="s-${id}" aria-labelledby="s-${id}-h"><div class="side"><h2 id="s-${id}-h">${esc(title)}</h2></div><div class="main">${body}</div></section>`;
+        const toFull = (id, text) => `<p class="simple-more"><button class="link go to-full" type="button" data-to="${id}">${esc(text)}</button></p>`;
+        const list = (items) => `<ul class="simple-list">${items.join("")}</ul>`;
+
+        const us = usesFor(e.slug);
+        if (S.use || us.length) simpleOut.push(ssec("use", "What it's used for", `<div class="sheet">
+            ${S.use ? `<p class="simple-lede">${sent(S.use)}</p>` : ""}
+            ${us.length ? `<p class="soft">${S.use ? "Filed under" : "People look it up for"} ${us.map((u) => `<a class="link-plain" href="codex.html?use=${u.id}">${esc(u.name.toLowerCase())}</a>`).join(", ")}. A use case is why people look a compound up, not a claim that it works for that.</p>` : ""}
+          </div>`));
+
+        // How far the human record goes, in one sentence, from the trials themselves.
+        const nRct = (e.trials || []).filter((t) => t.evidence === "human rct").length;
+        const nHuman = (e.trials || []).filter((t) => /human|established/.test(t.evidence)).length;
+        const hs = ((e.profile || {}).rows || []).find((r) => /^human evidence$/i.test(r.label));
+        const evLine = nRct ? `Tested in randomized human trials: ${word(nRct)} on file.`
+          : nHuman ? "Studied in people, but no randomized trial is on file."
+          : "No human trial on file. What is known comes from animal or lab work, or from reports of use.";
+        const gives = (S.gives || []).length ? S.gives.map(([t, ev]) => `<li>${sent(t)} ${badge(ev)}</li>`)
+          : (e.activity || []).slice(0, 3).map((a) => `<li>${sent(a.summary)} ${badge(a.evidence)}</li>`);
+        simpleOut.push(ssec("shows", "What the record shows", `<div class="sheet">
+            <p class="simple-lede">${esc(evLine)}${hs ? ` <span class="soft nums">Human evidence ${hs.score} of 5.</span>` : ""}</p>
+            ${gives.length ? list(gives) : ""}
+            ${toFull((e.trials || []).length ? "trials" : "risk", (e.trials || []).length ? "Every trial, with the editor's reading" : "Every risk, graded")}
+          </div>`));
+
+        if ((S.wont || []).length) simpleOut.push(ssec("wont", "What it won't do", `<div class="sheet">${list(S.wont.map((w) => `<li>${sent(w)}</li>`))}</div>`));
+
+        // How people run it: the label or trial dose if there is one, then the leading reported source.
+        const d = (A.dosing || {})[e.slug];
+        const rep = (d && d.reported) || [];
+        const studied = d && (d.rows || []).length ? `<div class="sheet">
+            <p class="anec-kind">${esc(d.source || "Studied or approved")} ${badge(d.evidence)}</p>
+            <table class="table"><tbody>${d.rows.slice(0, 3).map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${sent(v)}</td></tr>`).join("")}</tbody></table>
+          </div>` : "";
+        const special = (A.site.noDoseBySlug || {})[e.slug];
+        const none = studied ? "" : `<div class="sheet no-dose"><p><strong>${special ? "No dose listed here." : "No established human dose."}</strong> ${esc(special || A.site.noDose[e.status] || A.site.noDose.default)}</p></div>`;
+        simpleOut.push(ssec("run", "How people run it", `${studied || none}
+            ${rep.length ? reportedBlock("dosing")(rep[0]) + `<p class="caveat reported-caveat">Amounts people say they take, not amounts anyone has tested. A record of practice, not a recommendation.</p>` : ""}
+            ${toFull("dosing", rep.length > 1 ? `Every source, ${word(rep.length)} in all, in the full record` : "Dosing in the full record")}`));
+
+        // What to watch: the serious risks first, then the warning signs, then the markers people check.
+        const serious = risks.filter((r) => r.level === "high");
+        const watch = [
+          ...serious.map((r) => `<li><strong>${esc(r.system)}.</strong> ${sent(r.text)} ${badge(r.evidence)}</li>`),
+          ...((mon && mon.watch) || []).map((w) => `<li>${sent(w)}</li>`)
+        ];
+        const markers = ((mon && mon.markers) || []).map(([k]) => k);
+        simpleOut.push(ssec("watch", "What to watch", `<div class="sheet">
+            ${watch.length ? list(watch) : `<p><strong>No warning signs recorded.</strong> That is a gap in the codex, not a sign that nothing needs watching.</p>`}
+            ${markers.length ? `<p class="soft simple-markers">Blood work and measures the record points to: ${esc(markers.join("; "))}. Target ranges are left out on purpose: take results to a clinician.</p>` : ""}
+            ${toFull("risk", "Every risk, graded")}
+          </div>`));
+
+        if (inStacks.length) simpleOut.push(ssec("stacks", "What it goes with", `<p class="soft simple-intro">Combinations in the codex that include it, graded on the pair itself. A stack here describes the record, not a recommendation.</p><div class="bands">${inStacks.map((x, i) => stackBand(x, i)).join("")}</div>`));
+
+        simpleOut.push(`<section class="wrap spread entry-sec simple-sec simple-foot"><div class="side"></div><div class="main">
+            <button class="button quiet to-full" type="button" data-to="">Read the full record</button>
+            <p class="disclaimer" style="margin-top:1.5rem">${esc(A.site.disclaimer)}</p>
+          </div></section>`);
+      }
+
       // head: the plate and the facts in the side zone, the name and the lede on the axis. The contents
       // list sits below, under the key strip, where it has the full width to run across.
       const comparable = A.structures && A.structures.smiles[e.slug];
       const plate = e.pubchem ? `<figure class="plate-card" data-rise style="--i:0"><img alt="Structure drawing of ${esc(e.name)}" src="${plateUrl(e.pubchem, 500)}" width="500" height="500" onerror="this.closest('figure').remove()"></figure>${comparable ? `<a class="link plate-link" data-rise style="--i:0" href="compare.html?a=${encodeURIComponent(e.slug)}">Compare this structure</a>` : ""}` : "";
       const intro = e.type === "article"
         ? `<div class="entry-intro" data-rise style="--i:2"><p>${esc(e.summary)}</p></div>`
-        : `<div class="entry-intro" data-rise style="--i:2">
+        : `<div class="entry-intro simple-only" data-rise style="--i:2"><p>${esc(e.summary)}</p></div>
+          <div class="entry-intro full-only" data-rise style="--i:2">
             ${e.names ? `<div><h2>Names and origin</h2><p>${e.names}</p></div>` : ""}
             ${e.structure ? `<div><h2>Structure</h2><p>${e.structure}</p></div>` : ""}
             ${!e.names && !e.structure ? `<p>${esc(e.summary)}</p>` : ""}
@@ -1119,7 +1189,36 @@ ${newsletterBlock("footer")}
           ${intro}
         </div>
       </header>`;
-      host.innerHTML = head + keys + (contents ? `<div class="wrap">${contents}</div>` : "") + out.join("");
+      const fullBody = (contents ? `<div class="wrap">${contents}</div>` : "") + out.join("");
+      // The switch: simple first, the reader's own choice remembered after that. A link into a section of the
+      // full record opens the full record, without changing what the reader chose.
+      const viewSwitch = `<div class="wrap view-row"><div class="view-switch" role="group" aria-label="How much of the record to show">
+          <button class="tab" type="button" data-view="simple" aria-pressed="false"><b>Simple</b></button>
+          <button class="tab" type="button" data-view="full" aria-pressed="false"><b>Full record</b></button>
+        </div></div>`;
+      host.innerHTML = isCompound
+        ? viewSwitch + head + keys + `<div class="simple-only">${simpleOut.join("")}</div><div class="full-only">${fullBody}</div>`
+        : head + keys + fullBody;
+      if (isCompound) {
+        const setView = (v, save) => {
+          host.dataset.view = v;
+          $$(".view-switch .tab", host).forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === v));
+          if (save) store.set("atlas-view", v);
+          reveal(host);
+        };
+        const target = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        setView(target && target.closest(".full-only") ? "full" : store.get("atlas-view") === "full" ? "full" : "simple");
+        $$(".view-switch .tab", host).forEach((b) => b.addEventListener("click", () => setView(b.dataset.view, true)));
+        $$(".to-full", host).forEach((b) => b.addEventListener("click", () => {
+          setView("full", true);
+          const t = b.dataset.to ? document.getElementById(b.dataset.to) : $(".full-only", host);
+          if (t) t.scrollIntoView({ block: "start" });
+        }));
+        addEventListener("hashchange", () => {
+          const t = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+          if (t && t.closest(".full-only") && host.dataset.view !== "full") { setView("full"); t.scrollIntoView({ block: "start" }); }
+        });
+      }
       $$(".code-btn", host).forEach(copyCode);
       $("#print-btn").addEventListener("click", () => print());
 

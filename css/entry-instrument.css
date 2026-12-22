@@ -320,11 +320,39 @@ body[data-page="entry"] .buy-logo { background: var(--surface-2); }
 }
 @keyframes key-open { to { clip-path: inset(0); } }
 
+/* ---------- the view switch ---------- */
+/* Simple or full record. The two bodies are both on the page and the switch shows one: the full
+   record never depends on the simple one, and print always takes the full record. */
+body[data-page="entry"] .view-row { display: flex; justify-content: flex-end; padding-top: 1rem; }
+body[data-page="entry"] .view-switch { display: inline-flex; }
+body[data-page="entry"] .view-switch .tab { min-height: 2.5rem; padding: .4rem 1rem; white-space: nowrap; }
+body[data-page="entry"] .view-switch .tab + .tab { border-left: 0; }
+body[data-page="entry"] .view-row + .entry-head { padding-top: clamp(1rem, 3vw, 2rem) !important; }
+#entry[data-view="simple"] .full-only,
+#entry:not([data-view="simple"]) .simple-only { display: none; }
+
+/* The simple body: plain sentences at reading size, one grade per line, and a quiet way through to
+   the full record at the foot of each section. */
+body[data-page="entry"] .simple-lede { font-size: var(--step-reading); line-height: 1.55; }
+body[data-page="entry"] .simple-lede + .soft,
+body[data-page="entry"] .simple-lede + .simple-list { margin-top: .9rem; }
+body[data-page="entry"] .simple-list { padding-left: 1.1rem; display: grid; gap: .55rem; list-style: disc; }
+body[data-page="entry"] .simple-list .ev { margin-left: .35rem; vertical-align: .1em; }
+body[data-page="entry"] .simple-markers { margin-top: 1rem; font-size: var(--step-small); }
+body[data-page="entry"] .simple-intro { margin-bottom: 1rem; }
+body[data-page="entry"] .simple-more { margin-top: 1.1rem; }
+body[data-page="entry"] .simple-sec .sheet + .sheet,
+body[data-page="entry"] .simple-sec .sheet + .caveat { margin-top: 1rem; }
+body[data-page="entry"] button.link.to-full { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
+body[data-page="entry"] .simple-foot { border-top: 0; }
+
 /* ---------- print ---------- */
 /* style.css turns the whole site to ink on white for print. This layer's tokens are scoped more
    tightly than that block's :root, so they have to stand down here explicitly, and the key strip has
    to drop its wipe: an animation that never runs would print five empty cells. */
 @media print {
+  #entry .simple-only, body[data-page="entry"] .view-row { display: none !important; }
+  #entry .full-only { display: block !important; }
   :root:has(body[data-page="entry"]) {
     --bg: #fff; --surface: #fff; --surface-2: #fff;
     --ink: #000; --muted: #333; --accent: #000; --accent-ink: #fff; --accent-hover: #000;

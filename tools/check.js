@@ -28,6 +28,16 @@ for (const e of A.entries) {
   (e.profile ? e.profile.rows : []).forEach((r) => (typeof r.score !== "number" || r.score < 0 || r.score > 5) && out.push(`${e.slug}: profile score ${r.score} outside 0-5`));
 }
 for (const k of ["dosing", "monitoring", "interactions", "legal", "buy"]) for (const s of Object.keys(A[k] || {})) has(s) || out.push(`${k}: ${s} has no entry`);
+// Simple view (js/simple.js): plain lines on a compound, each claim carrying a grade from the evidence vocabulary.
+const GRADES = new Set(["human rct", "human obs", "established", "animal", "in vitro", "anecdotal", "contested", "unknown"]);
+for (const [s, x] of Object.entries(A.simple || {})) {
+  const e = A.entries.find((y) => y.slug === s);
+  if (!e) { out.push(`simple: ${s} has no entry`); continue; }
+  if (e.type !== "compound") out.push(`simple: ${s} is not a compound, and only compound pages have a simple view`);
+  if (x.use !== undefined && (typeof x.use !== "string" || !x.use.trim())) out.push(`simple ${s}: use must be a sentence`);
+  (x.gives || []).forEach((g, i) => (!Array.isArray(g) || typeof g[0] !== "string" || !GRADES.has(g[1])) && out.push(`simple ${s}: gives ${i + 1} needs [text, grade] with a grade from the evidence vocabulary`));
+  (x.wont || []).forEach((w, i) => (typeof w !== "string" || !w.trim()) && out.push(`simple ${s}: wont ${i + 1} must be a sentence`));
+}
 // Dosing: label and trial rows, plus reported blocks (js/dosing-reported.js) that must each carry a grade and a named source.
 const CONF = new Set(["wide", "some", "thin", "none"]);
 for (const [s, d] of Object.entries(A.dosing || {})) {
