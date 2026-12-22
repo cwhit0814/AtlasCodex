@@ -80,7 +80,7 @@ window.ATLAS = {
       cytisine: "UK, Canada and others", vip: "Some EU countries",
       clenbuterol: "Outside the US", dapoxetine: "Outside the US", tropisetron: "Outside the US", proviron: "Outside the US",
       "cerebroprotein-hydrolysate": "Outside the US", "thymosin-alpha-1": "Outside the US and EU",
-      "ghk-cu": "As a cosmetic", "ahk-cu": "As a cosmetic", "snap-8": "As a cosmetic", topilutamide: "As a cosmetic, Czechia"
+      "ghk-cu": "As a cosmetic", topilutamide: "As a cosmetic, Czechia"
     },
     /* Visit counts (owner's decision, 2026-12-10). The promise is "no tracking of you": no account, no cookies,
      * nothing that identifies a reader, but the codex does count visits and affiliate clicks in aggregate, so it

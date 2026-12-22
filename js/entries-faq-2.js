@@ -615,10 +615,10 @@
     k: [["Route", "Applied topically each day to wounded skin of mice (100 micromolar) in the wound-healing study"], ["Skin penetration", "A fluorescent-labelled version was reported to reach cells in cultured cells and in mouse skin; the amount was not measured"], ["Systemic absorption", "No blood levels reported"], ["Half-life", "Not measured in any species"]], ke: "animal", kr: [4306], kn: "The cell-penetrating tag (PTD) was added so the peptide enters cells; delivery was shown by fluorescence only.",
     related: ["sm04554", "pp405"] });
 
-  A.add({ slug: "ahk-cu", updated: "2026-12-11", name: "AHK-Cu", aliases: ["Copper tripeptide AHK"], category: "skin", status: "Approved",
+  A.add({ slug: "ahk-cu", updated: "2026-12-21", name: "AHK-Cu", aliases: ["Copper tripeptide AHK"], category: "skin", status: "Cosmetic",
     class: "Copper-binding tripeptide", developer: "Cosmetic peptide research", tags: ["copper peptide", "hair", "cosmetic"],
     summary: "A copper peptide related to GHK-Cu, used in hair and skin cosmetics. Cell studies suggest it supports hair follicle growth. Human evidence is minimal.",
-    names: "Used as a cosmetic ingredient in hair and skin products. The \"Approved\" status refers to cosmetic use only.",
+    names: "Used as a cosmetic ingredient in hair and skin products. It is not approved as a drug anywhere.",
     structure: "Ala-His-Lys complexed with copper(II).",
     pubchem: false, pnote: hairNote, p: [["Hair / skin effect", 1], ["Risk load", 1, 1], ["Evidence quality", 1]],
     r: [["Skin irritation", "low", "Occasional irritation", "anecdotal"], vendor],
@@ -627,10 +627,10 @@
     k: [["Tested in", "Isolated human hair follicles and cultured dermal papilla cells, at 10^-12 to 10^-9 molar"], ["Skin penetration", "No data found for AHK-Cu"], ["Systemic absorption", "No data found"], ["Half-life", "Not measured in any species"]], ke: "in vitro", kr: [4307], kn: "Published skin-permeation work found concerns the different peptide GHK-Cu and was not carried over. The earlier 'injection in informal use' line has no source and was removed. 'Approved' status presumably means cosmetic use only; not checked here.",
     related: ["ghk-cu", "minoxidil"] });
 
-  A.add({ slug: "snap-8", updated: "2026-12-11", name: "SNAP-8", aliases: ["Acetyl octapeptide-3"], category: "skin", status: "Approved",
+  A.add({ slug: "snap-8", updated: "2026-12-21", name: "SNAP-8", aliases: ["Acetyl octapeptide-3"], category: "skin", status: "Cosmetic",
     class: "SNARE-mimicking cosmetic peptide", developer: "Lipotec", tags: ["wrinkles", "cosmetic", "peptide"],
     summary: "A cosmetic peptide that mimics part of the SNAP-25 protein to reduce muscle contraction in expression lines, a \"topical Botox\" claim with modest evidence.",
-    names: "Sold by Lipotec as a cosmetic ingredient (INCI: acetyl glutamyl heptapeptide-1 / acetyl octapeptide-3). An extended version of argireline. The \"Approved\" status refers to cosmetic use only.",
+    names: "Sold by Lipotec as a cosmetic ingredient (INCI: acetyl glutamyl heptapeptide-1 / acetyl octapeptide-3). An extended version of argireline. It is not approved as a drug anywhere.",
     structure: "An acetylated 8-amino-acid peptide based on the N-terminus of SNAP-25.",
     pubchem: false, p: [["Wrinkle reduction", 1], ["Risk load", 1, 1], ["Evidence quality", 1]],
     r: [["Skin irritation", "low", "Occasional irritation", "anecdotal"]],

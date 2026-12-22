@@ -1910,7 +1910,7 @@
         ["Better under-eye wrinkles and elasticity from a microneedle patch that combined it with other actives", "human rct"]
       ],
       wont: [
-        "It does not work like Botox: the evidence for the claim is modest.",
+        "It has not been shown to work like Botox: the evidence for that claim is modest.",
         "It has not been tested alone in people: the human trial used a patch with other actives."
       ]
     },
