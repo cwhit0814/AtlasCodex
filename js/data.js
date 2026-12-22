@@ -127,7 +127,17 @@ window.ATLAS = {
       href: "https://github.com/cwhit0814/AtlasCodex/issues/new"
     },
     disclaimer:
-      "Atlas Codex is an educational reference. Nothing here is medical advice, and nothing here is an endorsement of using any compound. Talk to a licensed clinician before making health decisions.",
+      "Atlas Codex is an educational reference. Nothing here is medical advice, and nothing in the record is an endorsement of using any compound. An editor's note, where one appears, is the editor's own opinion and is marked as such. Talk to a licensed clinician before making health decisions.",
+    /* Editor's notes (owner's decision, 2026-12-21): the owner's own opinion, in the first person, printed in a
+     * marked box apart from the graded record and never inside it. Each names any tie a reader should weigh.
+     * slugs are the entries the note appears on; it is kept off research compounds and devices. */
+    editorNotes: [
+      {
+        id: "throne",
+        text: "I use and like Throne's skincare, and I support the people behind it. Throne is run by Tanner Tattered, whose FAQ is a source for the codex's reported doses, so weigh this with that in mind. The codex earns nothing from Throne links.",
+        slugs: ["throne-ghk-soap", "throne-thr001", "throne-thr002", "throne-thr004", "throne-ghk-serum", "throne-ghk-hair-serum", "throne-ptd-dbm-serum"]
+      }
+    ],
     // The legal block printed in every footer under "Not medical advice", after the disclaimer above.
     // The affiliate and privacy lines are added from support.sources and analytics, so they stay true.
     legal: [

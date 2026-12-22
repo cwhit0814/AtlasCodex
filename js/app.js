@@ -1058,6 +1058,10 @@ ${newsletterBlock("footer")}
       if (inBlends.length) out.push(sec("in-blends", "Sold in blends", "Blends that contain this compound. None has been studied as a combination.", `<div class="bands">${inBlends.map((r, i) => band(r, i)).join("")}</div>`));
       const shown = new Set([...parts, ...inBlends]);
       const related = (e.related || []).map(bySlug).filter((r) => r && !shown.has(r));
+      // Editor's notes: the owner's opinion, in a marked box apart from the graded record, in both views.
+      const notes = (A.site.editorNotes || []).filter((n) => (n.slugs || []).includes(e.slug));
+      const noteBody = notes.length ? `<div class="sheet editor-note">${notes.map((n) => `<p class="anec-kind">Editor's note <span class="ev t-plain">Opinion</span></p><p>${esc(n.text)}</p>`).join("")}<p class="caveat">An opinion, not part of the graded record, and not a claim about what any product does.</p></div>` : "";
+      if (noteBody) out.push(sec("editor-note", "Editor's note", "", noteBody, false));
       if (related.length) out.push(sec("related", "Related", "", `<div class="bands">${related.map((r, i) => band(r, i)).join("")}</div>`, false));
       if (A.site.coaching) out.push(sec("coaching", "Coaching", "", coachingSheet(), false));
       if (mainSource()) out.push(sec("support", "Support", "", supportBand(true), false));
@@ -1136,6 +1140,7 @@ ${newsletterBlock("footer")}
 
         if (inStacks.length) simpleOut.push(ssec("stacks", "What it goes with", `<p class="soft simple-intro">Combinations in the codex that include it, graded on the pair itself. A stack here describes the record, not a recommendation.</p><div class="bands">${inStacks.map((x, i) => stackBand(x, i)).join("")}</div>`));
 
+        if (noteBody) simpleOut.push(ssec("note", "Editor's note", noteBody));
         simpleOut.push(`<section class="wrap spread entry-sec simple-sec simple-foot"><div class="side"></div><div class="main">
             <button class="button quiet to-full" type="button" data-to="">Read the full record</button>
             <p class="disclaimer" style="margin-top:1.5rem">${esc(A.site.disclaimer)}</p>

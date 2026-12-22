@@ -28,6 +28,15 @@ for (const e of A.entries) {
   (e.profile ? e.profile.rows : []).forEach((r) => (typeof r.score !== "number" || r.score < 0 || r.score > 5) && out.push(`${e.slug}: profile score ${r.score} outside 0-5`));
 }
 for (const k of ["dosing", "monitoring", "interactions", "legal", "buy"]) for (const s of Object.keys(A[k] || {})) has(s) || out.push(`${k}: ${s} has no entry`);
+// Editor's notes (site.editorNotes): the owner's opinion, kept off research compounds, banned compounds and devices.
+for (const n of A.site.editorNotes || []) {
+  if (!n.id || typeof n.text !== "string" || !n.text.trim()) out.push(`editor note ${n.id || "?"}: needs an id and text`);
+  (n.slugs || []).forEach((s) => {
+    const e = A.entries.find((y) => y.slug === s);
+    if (!e) return out.push(`editor note ${n.id}: ${s} has no entry`);
+    if (/^(research only|never approved|banned|device)$/i.test(e.status)) out.push(`editor note ${n.id}: ${s} is ${e.status}, and editor's notes stay off those`);
+  });
+}
 // Simple view (js/simple.js): plain lines on a compound, each claim carrying a grade from the evidence vocabulary.
 const GRADES = new Set(["human rct", "human obs", "established", "animal", "in vitro", "anecdotal", "contested", "unknown"]);
 for (const [s, x] of Object.entries(A.simple || {})) {

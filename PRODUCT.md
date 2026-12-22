@@ -51,7 +51,8 @@ It sits in the same space as Tanner Tattered's FAQ and 1MinAnabolics' Maximum Ph
 
 - Name: Atlas Codex, with the wordmark ATLAS / CODEX. The mark is `favicon.svg`.
 - Voice: plain, precise and non-promotional. The editorial voice is first person and comes from the site owner (as on the credits and support pages). It names uncertainty outright and does not hedge it away.
-- The disclaimer is binding: "Atlas Codex is an educational reference. Nothing here is medical advice, and nothing here is an endorsement of using any compound. Talk to a licensed clinician before making health decisions."
+- The disclaimer is binding: "Atlas Codex is an educational reference. Nothing here is medical advice, and nothing in the record is an endorsement of using any compound. An editor's note, where one appears, is the editor's own opinion and is marked as such. Talk to a licensed clinician before making health decisions."
+- Editor's notes (owner's decision, 2026-12-21): the owner may give a first-person opinion of a product in `site.editorNotes`. It prints in a box marked "Editor's note · Opinion", apart from the graded record and never inside it, and it names any tie a reader should weigh. The first is on Throne's cosmetic products: the owner uses and likes them and supports the people behind the company, which is run by Tanner Tattered, whose FAQ leads the reported doses. It is kept off research compounds, banned compounds and devices (so not on the Throne BPC-157 capsule or the microneedling pen), and `node tools/check.js` enforces that.
 - Credits are thanks, not endorsement. Featured creators are not affiliated with the site. Use their images only with permission.
 
 ## Evidence on Hand
