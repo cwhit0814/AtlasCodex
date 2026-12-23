@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://atlascodex.org/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://atlascodex.org/codex.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://atlascodex.org/archive.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://atlascodex.org/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://atlascodex.org/codex.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://atlascodex.org/archive.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://atlascodex.org/stacks.html</loc></url>
   <url><loc>https://atlascodex.org/compare.html</loc></url>
   <url><loc>https://atlascodex.org/about.html</loc></url>
@@ -237,6 +237,7 @@
   <url><loc>https://atlascodex.org/compound/throne-ptd-dbm-serum/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://atlascodex.org/compound/throne-bpc/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://atlascodex.org/compound/throne-one/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://atlascodex.org/guide/hydration-and-electrolytes/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://atlascodex.org/guide/quitting-nicotine-tropisetron/</loc><lastmod>2026-10-16</lastmod></url>
   <url><loc>https://atlascodex.org/guide/blood-work-and-monitoring/</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://atlascodex.org/guide/why-compounds-get-combined/</loc><lastmod>2026-10-07</lastmod></url>
