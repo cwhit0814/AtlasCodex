@@ -1,6 +1,6 @@
 ---
 name: Atlas Codex
-description: An open reference library of peptides and research compounds, set as a panel of readings on one dark ground.
+description: An open reference library of peptides and research compounds, set as a panel of readings on one dark ground (light where the reader's device asks for it).
 colors:
   ground: "#101114"
   surface: "#17191d"
@@ -342,3 +342,7 @@ On the home page, one number owns a surface band: the share of compounds with a 
 - **Don't** let a heading run to three lines.
 - **Don't** add decorative pictures; the brand marks carry the atmosphere.
 - **Don't** word any support surface as a recommendation of a compound or product.
+
+## Theme default
+
+The page follows the reader's device setting (`prefers-color-scheme`): light where the device asks for light, dark otherwise, and the reader's own toggle choice wins once made (owner's decision, 2026-12-23). Dark stays the identity and the fallback; the light theme is composed in its own right, with its own deepened meaning colours.

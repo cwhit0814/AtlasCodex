@@ -329,9 +329,18 @@
   const refsLine = (refs) => refs && refs.length ? `<p class="refs-line">References ${refs.map((r) => `<a href="#ref-${r}">${r}</a>`).join(", ")}</p>` : "";
   const selectBox = (id, label, options) => `<label class="select"><span class="sr-only">${label}</span><select class="field" id="${id}">${options}</select>${icons.chev}</label>`;
 
-  /* ---------- theme (dark by default) ---------- */
+  /* ---------- theme: the reader's own choice, else the device's setting, else dark ----------
+   * Set here, in the head, before the page paints, so there is no flash of the other theme. Until the reader
+   * presses the toggle, the page follows the device as it changes (an evening switch to dark, for one). */
   const root = document.documentElement;
-  root.dataset.theme = store.get("atlas-theme") || "dark";
+  const deviceTheme = () => (window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+  root.dataset.theme = store.get("atlas-theme") || deviceTheme();
+  if (window.matchMedia) matchMedia("(prefers-color-scheme: light)").addEventListener?.("change", () => {
+    if (store.get("atlas-theme")) return;
+    root.dataset.theme = deviceTheme();
+    const b = document.getElementById("theme-toggle");
+    if (b) { b.innerHTML = root.dataset.theme === "dark" ? icons.sun : icons.moon; b.setAttribute("aria-label", root.dataset.theme === "dark" ? "Switch to the light theme" : "Switch to the dark theme"); }
+  });
   function toggleTheme() {
     root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
     store.set("atlas-theme", root.dataset.theme);

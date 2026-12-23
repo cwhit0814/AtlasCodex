@@ -1,6 +1,6 @@
 # Atlas Codex
 
-An open reference library of peptides and research compounds, built as a static, dark-first wiki. It has no build step or dependencies.
+An open reference library of peptides and research compounds, built as a static wiki that follows the reader's light or dark setting, dark when the device states none. It has no build step or dependencies.
 
 ## Pages
 
@@ -43,7 +43,7 @@ The only pictures are PubChem structure drawings on entry pages (public domain, 
 Other features:
 - Press `⌘K`, `Ctrl+K` or `/` to search.
 - The open-book button opens "ask the archive", which pulls answers from the text of codex entries. It is a keyword search, not an AI model.
-- A sun/moon button switches between dark and light themes.
+- The theme follows the device's light or dark setting (dark when it states none); a sun/moon button switches it, and that choice is remembered.
 
 ## Editing content
 
