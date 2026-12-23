@@ -79,9 +79,10 @@
     document.addEventListener("auxclick", (ev) => ev.button === 1 && onClick(ev), true);
   }
   /* A compound's product links from js/buy.js, each with its source and the referral code added. Banned compounds
-   * show theirs too (owner's decision, 2026-12-23); their panel adds a plain line on the ban beside the links. */
+   * get none, even when a source sells them: a shop link on a banned drug's page is the placement most likely to
+   * cost the site trust in search (owner's decision, 2026-12-23, after briefly allowing them). */
   const buyFor = (e) => {
-    if (!e) return [];
+    if (!e || String(e.status).toLowerCase() === "banned") return [];
     const sources = (A.support && A.support.sources) || [];
     return ((A.buy || {})[e.slug] || [])
       .map((b) => ({ ...b, src: sources.find((s) => s.id === b.source) }))
@@ -100,16 +101,18 @@
     b.textContent = "Copied";
     setTimeout(() => (b.innerHTML = html), 1400);
   });
-  // Is this compound named in the source's own "popular" list?
+  // A banned compound's page carries no shop link of any kind, not even the general support one.
+  const isBanned = (e) => !!e && String(e.status).toLowerCase() === "banned";
+  // Is this compound named in the source's own "popular" list? Banned compounds never get a shop prompt.
   const listedAt = (e) => {
     const s = mainSource();
-    if (!s || !e || e.type !== "compound") return null;
+    if (!s || !e || e.type !== "compound" || String(e.status).toLowerCase() === "banned") return null;
     return (s.popular || []).some((p) => p.slug === e.slug) ? s : null;
   };
   /* "Where it's sold": the compound's own listings, placed where a reader finishes, after the risks and
    * the watch list. It states where the product is sold and what the code does, never that it should be
-   * bought, and the commission and the legal line sit inside the panel, beside the links. A banned compound
-   * adds a line on the ban; a compound with no listing gets nothing here (the generic support sheet covers it). */
+   * bought, and the commission and the legal line sit inside the panel, beside the links. Banned compounds
+   * and compounds with no listing get nothing here (the generic support sheet covers those). */
   function soldAt(e) {
     const items = buyFor(e);
     const hit = !items.length && listedAt(e);
@@ -120,7 +123,6 @@
     const s = coded && coded.src;
     // The coded source sells research-labelled products whatever the compound's own status, so the line follows the shop.
     const research = !!s;
-    const banned = String(e.status).toLowerCase() === "banned";
     return `<div class="sold">
         <div class="sold-rows">${rows.map((r) => `<a class="sold-row" href="${esc(r.href)}" target="_blank" rel="noopener${r.src.code ? " sponsored" : ""}">
             <span class="buy-logo sold-logo" style="${r.src.logoBg ? `background:${esc(r.src.logoBg)}` : ""}">${r.src.logo ? `<img src="${esc(r.src.logo)}" alt="">` : esc(r.src.name.slice(0, 2).toUpperCase())}</span>
@@ -128,7 +130,6 @@
             <span class="sold-go">Shop ${esc(r.src.name)} <span aria-hidden="true">&rarr;</span></span>
           </a>`).join("")}</div>
         ${s ? `<div class="sold-code"><p>Code <b>${esc(s.code)}</b>${pct(s) ? ` takes ${pct(s)} your order` : " supports the codex"} at ${esc(s.name)}.</p><button class="code-btn" type="button" data-code="${esc(s.code)}">Copy code <b>${esc(s.code)}</b></button></div>` : ""}
-        ${banned ? `<p class="sold-ban">${esc(e.name)} is banned for human use in many countries. Read its legal status and risks before anything else.</p>` : ""}
         <p class="fine">${s ? "Affiliate link: the codex earns a commission, at no extra cost to you." : "These links earn the codex nothing."} A listing is not an endorsement or a dose.${research ? " Products sold for research are not sold for human use." : ""} Check the law where you are.</p>
       </div>`;
   }
@@ -1108,7 +1109,7 @@ ${newsletterBlock("footer")}
       if (A.site.coaching) out.push(sec("coaching", "Coaching", "", coachingSheet(), false));
       const soldFull = isCompound ? soldAt(e) : "";
       if (soldFull) out.push(sec("sold", "Where it's sold", "", soldFull, false));
-      else if (mainSource()) out.push(sec("support", "Support", "", supportBand(true), false));
+      else if (mainSource() && !isBanned(e)) out.push(sec("support", "Support", "", supportBand(true), false));
       // The record: dates, a citation to copy, a printable copy to take to a clinician, and the way to report an error.
       const here = /^https?:/.test(location.protocol) ? new URL(entryUrl(e), document.baseURI).href : "";
       const cite = `Atlas Codex. “${e.name}.” Last updated ${fmtDate(e.updated)}.${here ? " " + here : ""}`;
@@ -1187,7 +1188,7 @@ ${newsletterBlock("footer")}
         if (noteBody) simpleOut.push(ssec("note", "Editor's note", noteBody));
         const sold = soldAt(e);
         if (sold) simpleOut.push(ssec("sold", "Where it's sold", sold));
-        else if (mainSource()) simpleOut.push(ssec("support", "Support", supportBand(true)));
+        else if (mainSource() && !isBanned(e)) simpleOut.push(ssec("support", "Support", supportBand(true)));
         simpleOut.push(`<section class="wrap spread entry-sec simple-sec simple-foot"><div class="side"></div><div class="main">
             <button class="button quiet to-full" type="button" data-to="">Read the full record</button>
             <p class="disclaimer" style="margin-top:1.5rem">${esc(A.site.disclaimer)}</p>
@@ -1533,6 +1534,7 @@ ${newsletterBlock("footer")}
     }
     if (!items.length) {
       const s = mainSource();
+      if (isBanned(e)) return `<div class="buy" data-rise style="--i:2"><span class="buy-title">Banned for human use. No product is linked for this compound.</span></div>`;
       if (!s) return `<div class="buy" data-rise style="--i:2"><span class="buy-title">Buy from</span><span class="buy-none">No current listing</span></div>`;
       return `<div class="buy" data-rise style="--i:2">
         <span class="buy-title">${String(e.status).toLowerCase() === "banned" ? "Banned for human use. No product listing for this compound." : "No product listing for this compound."}</span>

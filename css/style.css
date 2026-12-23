@@ -752,7 +752,6 @@ p + p { margin-top: 0.85em; }
 .sold-code { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.25rem; padding: 1rem clamp(1rem, 2.5vw, 1.5rem); border-top: 1px solid color-mix(in srgb, var(--accent) 22%, var(--bg)); }
 .sold-code p { font-size: var(--step-small); }
 .sold-code p b { color: var(--accent); }
-.sold-ban { padding: 0 clamp(1rem, 2.5vw, 1.5rem) .6rem; font-size: var(--step-small); font-weight: 600; color: var(--ink); }
 .sold > .fine { padding: 0 clamp(1rem, 2.5vw, 1.5rem) 1rem; font-size: var(--step-small); color: var(--muted); max-width: 72ch; }
 @media (max-width: 40rem) {
   .sold-row { grid-template-columns: 2.75rem minmax(0, 1fr); }
