@@ -101,6 +101,21 @@
     b.textContent = "Copied";
     setTimeout(() => (b.innerHTML = html), 1400);
   });
+  /* Accounts (site.accounts, off until set up): a gated part of the record shows a sign-up panel in its place.
+   * The sign-in provider marks a signed-in reader by setting window.ATLAS_AUTH.user; nothing else is read. */
+  const signedIn = () => !!(window.ATLAS_AUTH && window.ATLAS_AUTH.user);
+  const gated = (part) => { const ac = A.site.accounts || {}; return !!ac.enabled && (ac.gate || []).includes(part) && !signedIn(); };
+  function gatePanel(n) {
+    const ac = A.site.accounts || {};
+    return `<div class="sheet gate">
+        <p class="gate-title">${esc(ac.title || "For members")}${n ? ` <span class="soft nums">${n === 1 ? "One source" : `${n} sources`} on file.</span>` : ""}</p>
+        <p>${esc(ac.text || "")}</p>
+        <div class="gate-actions">
+          ${ac.signUpHref ? `<a class="button" href="${esc(ac.signUpHref)}">${esc(ac.signUp || "Create a free account")}</a>` : ""}
+          ${ac.signInHref ? `<a class="button quiet" href="${esc(ac.signInHref)}">${esc(ac.signIn || "Sign in")}</a>` : ""}
+        </div>
+      </div>`;
+  }
   // A banned compound's page carries no shop link of any kind, not even the general support one.
   const isBanned = (e) => !!e && String(e.status).toLowerCase() === "banned";
   // Is this compound named in the source's own "popular" list? Banned compounds never get a shop prompt.
@@ -232,7 +247,7 @@
     return `<div class="gilt-band">
         <div class="gilt-copy">
           <h2 class="statement big" data-reveal>Keep the codex free.</h2>
-          <p class="small-lines" data-reveal style="--i:1">Every entry here is free to read, with no account and no ads. If it has been useful, use code <b>${esc(s.code)}</b> at ${esc(s.name)}: ${pct(s) ? `it takes ${pct(s)} your order` : "it costs you nothing extra"} and keeps new entries coming.</p>
+          <p class="small-lines" data-reveal style="--i:1">Every entry here is free to read, with no ads. If it has been useful, use code <b>${esc(s.code)}</b> at ${esc(s.name)}: ${pct(s) ? `it takes ${pct(s)} your order` : "it costs you nothing extra"} and keeps new entries coming.</p>
           <div data-reveal style="--i:2">${actions}</div>
           <p class="fine" data-reveal style="--i:3">${esc(A.support.disclosure)} <a href="support.html">See every source</a>.</p>
         </div>
@@ -1043,7 +1058,7 @@ ${newsletterBlock("footer")}
               <table class="table"><tbody>${d.rows.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${sent(v)}</td></tr>`).join("")}</tbody></table>
               <p class="caveat">${d.note ? sent(d.note) + " " : ""}${fixed}</p>${refsLine(d.refs)}
             </div>` : ""}
-            ${reportedRun(d.reported, "dosing")}`));
+            ${(d.reported || []).length && gated("reported-dosing") ? gatePanel(d.reported.length) : reportedRun(d.reported, "dosing")}`));
         } else {
           const special = (A.site.noDoseBySlug || {})[e.slug];
           out.push(sec("dosing", "Dosing in labels and trials", "Only regulator labels and doses a published trial gave are recorded here.", `
@@ -1167,7 +1182,7 @@ ${newsletterBlock("footer")}
         const special = (A.site.noDoseBySlug || {})[e.slug];
         const none = studied ? "" : `<div class="sheet no-dose"><p><strong>${special ? "No dose listed here." : "No established human dose."}</strong> ${esc(special || A.site.noDose[e.status] || A.site.noDose.default)}</p></div>`;
         simpleOut.push(ssec("run", "How people run it", `${studied || none}
-            ${rep.length ? reportedBlock("dosing")(rep[0]) + `<p class="caveat reported-caveat">Amounts people say they take, not amounts anyone has tested. A record of practice, not a recommendation.</p>` : ""}
+            ${rep.length && gated("reported-dosing") ? gatePanel(rep.length) : rep.length ? reportedBlock("dosing")(rep[0]) + `<p class="caveat reported-caveat">Amounts people say they take, not amounts anyone has tested. A record of practice, not a recommendation.</p>` : ""}
             ${toFull("dosing", rep.length > 1 ? `Every source, ${word(rep.length)} in all, in the full record` : "Dosing in the full record")}`));
 
         // What to watch: the serious risks first, then the warning signs, then the markers people check.

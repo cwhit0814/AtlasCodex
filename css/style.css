@@ -760,6 +760,13 @@ p + p { margin-top: 0.85em; }
 }
 @media (prefers-reduced-motion: reduce) { .buy-go, .sold-go, .sold-go span { transition: none; } }
 
+/* the account gate that stands in for a members-only part of the record (off until accounts exist) */
+.gate { border: 1px dashed color-mix(in srgb, var(--accent) 45%, var(--bg)); }
+.gate-title { font-weight: 600; }
+.gate p + p { margin-top: .4rem; font-size: var(--step-small); }
+.gate-actions { display: flex; flex-wrap: wrap; gap: .5rem .75rem; margin-top: 1rem; }
+.gate-actions:empty { display: none; }
+
 /* the support band that closes every entry */
 .support-sheet { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: center; background: color-mix(in srgb, var(--accent) 7%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent) 38%, var(--bg)); color: var(--ink); padding: clamp(1.25rem, 2.5vw, 2rem); }
 .support-sheet h3 { font-size: var(--step-lead); line-height: 1.15; }

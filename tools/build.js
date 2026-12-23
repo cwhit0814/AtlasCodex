@@ -20,6 +20,10 @@ const order = [...fs.readFileSync(path.join(root, "js/load.js"), "utf8").match(/
 const ctx = {}; ctx.window = ctx; vm.createContext(ctx);
 for (const f of order) vm.runInContext(fs.readFileSync(path.join(root, f), "utf8"), ctx, { filename: f });
 const A = ctx.ATLAS, S = A.site;
+// Members-only reported doses (site.accounts): while the gate is on, static copies leave them out entirely,
+// so search engines and readers see the same page and nothing gated sits in the HTML.
+const GATED_REPORTED = !!(S.accounts && S.accounts.enabled && (S.accounts.gate || []).includes("reported-dosing"));
+const reportedOf = (d) => (GATED_REPORTED ? [] : (d && d.reported) || []);
 
 const SITE = String(S.url || "").replace(/\/?$/, "/");
 const hasUrl = /^https?:\/\/[^/]+/.test(S.url || "");
@@ -90,12 +94,12 @@ function body(e) {
     out.push(`<h2>Dosing</h2>`);
     if (d && (d.rows || []).length) out.push(`<p>${esc(text(d.source || "Studied or approved"))} (evidence: ${esc(d.evidence || "")}).</p>`, rows(d.rows));
     else out.push(`<p>No established human dose. ${esc(text((S.noDoseBySlug || {})[e.slug] || (S.noDose || {})[e.status] || (S.noDose || {}).default || ""))}</p>`);
-    for (const b of (d && d.reported) || []) {
+    for (const b of reportedOf(d)) {
       const src = (b.source || {}).name || "Reported use";
       out.push(`<h3>Reported use: ${esc(src)} (${esc(CONF[b.confidence] || "thinly reported")})</h3>`);
       if ((b.rows || []).length) out.push(rows(b.rows));
     }
-    if (d && (d.reported || []).length) out.push(`<p>Amounts people say they take, not amounts anyone has tested. A record of practice, not a recommendation.</p>`);
+    if (reportedOf(d).length) out.push(`<p>Amounts people say they take, not amounts anyone has tested. A record of practice, not a recommendation.</p>`);
     if (e.pk && (e.pk.rows || []).length) out.push(`<h2>Pharmacokinetics</h2>`, rows(e.pk.rows));
     const mon = (A.monitoring || {})[e.slug];
     if (mon && ((mon.markers || []).length || (mon.watch || []).length)) {
@@ -247,7 +251,7 @@ function vsCol(e, part) {
     const out = [];
     if (d && (d.rows || []).length) out.push(`<p class="vs-src">${esc(text(d.source || "Label or trial"))} ${evB(d.evidence || "established")}</p><table class="table"><tbody>${d.rows.slice(0, 3).map(([k, v]) => `<tr><th scope="row">${esc(text(k))}</th><td>${esc(text(v))}</td></tr>`).join("")}</tbody></table>`);
     else out.push(`<p>No established human dose.</p>`);
-    for (const b of ((d && d.reported) || []).slice(0, 1)) out.push(`<p class="vs-src">Reported use: ${esc((b.source || {}).name || "")} (${esc(CONF[b.confidence] || "thinly reported")})</p><table class="table"><tbody>${(b.rows || []).slice(0, 3).map(([k, v]) => `<tr><th scope="row">${esc(text(k))}</th><td>${esc(text(v))}</td></tr>`).join("")}</tbody></table>`);
+    for (const b of reportedOf(d).slice(0, 1)) out.push(`<p class="vs-src">Reported use: ${esc((b.source || {}).name || "")} (${esc(CONF[b.confidence] || "thinly reported")})</p><table class="table"><tbody>${(b.rows || []).slice(0, 3).map(([k, v]) => `<tr><th scope="row">${esc(text(k))}</th><td>${esc(text(v))}</td></tr>`).join("")}</tbody></table>`);
     return out.join("");
   }
   if (part === "legal") {

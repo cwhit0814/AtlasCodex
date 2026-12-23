@@ -62,6 +62,13 @@ for (const [s, x] of Object.entries(A.simple || {})) {
 }
 // Dosing: label and trial rows, plus reported blocks (js/dosing-reported.js) that must each carry a grade and a named source.
 const CONF = new Set(["wide", "some", "thin", "none"]);
+// Accounts: the gate hides reported doses from the page, so the file holding them must not stay public.
+{
+  const ac = A.site.accounts || {};
+  if (ac.enabled && (ac.gate || []).includes("reported-dosing") && /"dosing-reported"/.test(fs.readFileSync(path.join(root, "js/load.js"), "utf8")))
+    out.push("accounts: reported dosing is gated but js/load.js still loads js/dosing-reported.js publicly; serve it to signed-in readers only");
+  if (ac.enabled && !ac.signUpHref && !ac.signInHref) out.push("accounts: enabled with no signUpHref or signInHref, so the gate has no way in");
+}
 for (const [s, d] of Object.entries(A.dosing || {})) {
   if (!Array.isArray(d.rows) && !d.reported) out.push(`dosing ${s}: no rows`);
   refs(d.refs, "dosing " + s);

@@ -87,18 +87,39 @@ window.ATLAS = {
       clenbuterol: "Outside the US", dapoxetine: "Outside the US", tropisetron: "Outside the US", proviron: "Outside the US",
       "cerebroprotein-hydrolysate": "Outside the US", "thymosin-alpha-1": "Outside the US and EU"
     },
-    /* Visit counts (owner's decision, 2026-12-10). The promise is "no tracking of you": no account, no cookies,
+    /* Visit counts (owner's decision, 2026-12-10). The promise is "no tracking of you": no cookies,
      * nothing that identifies a reader, but the codex does count visits and affiliate clicks in aggregate, so it
      * can tell which pages and which shop buttons earn. Built for Plausible, which is cookieless. Off while
      * `script` is blank. To turn it on, create the site in Plausible and paste the script URL it gives you
      * (https://plausible.io/js/pa-….js, or the older https://plausible.io/js/script.js together with `domain`).
      * Events sent: "Affiliate click" { surface, compound, source }, "Code copied" { surface, compound },
      * "Newsletter signup" { surface }. Pageviews are counted automatically. */
+    /* Accounts (owner's decision, 2026-12-23): free sign-up first, a paid tier later. Only the reported doses go
+     * behind the account (what people say they take, js/dosing-reported.js); label and trial doses stay public,
+     * because they are what search engines rank the compound pages on. Off while `enabled` is false, and nothing
+     * on the site changes until then. To turn it on:
+     *   1. Pick a sign-in provider and set `signInHref` (and `signUpHref`) to its pages.
+     *   2. Have it set window.ATLAS_AUTH = { user: {...} } on load for a signed-in reader (app.js reads only that).
+     *   3. Move js/dosing-reported.js off the public site and serve it to signed-in readers only. A file in the
+     *      public folder can be read by anyone, so the gate alone hides the doses from the page, not from a reader
+     *      who opens the file. tools/check.js fails while the gate is on and that file is still loaded publicly.
+     *   4. Set `enabled: true` and run node tools/build.js: the static copies then leave the reported doses out.
+     * The privacy line in `analytics` says "No cookies": a sign-in provider sets one, so change it then too. */
+    accounts: {
+      enabled: false,
+      gate: ["reported-dosing"],
+      signInHref: "",
+      signUpHref: "",
+      title: "Reported doses are for members",
+      text: "What people report taking, with each source and how widely it is reported, is shown to signed-in readers. A free account opens it. Label and trial doses stay open to everyone.",
+      signUp: "Create a free account",
+      signIn: "Sign in"
+    },
     analytics: {
       script: "",
       domain: "",
-      note: "No accounts, no cookies, and no tracking of you. Visits and link clicks are counted in aggregate, with nothing that identifies you.",
-      offNote: "No accounts, no cookies, and no tracking of you."
+      note: "No cookies, and no tracking of you. Visits and link clicks are counted in aggregate, with nothing that identifies you.",
+      offNote: "No cookies, and no tracking of you."
     },
     /* Newsletter / update list (owner's decision, 2026-12-10: to be opened later). Hidden while both `action`
      * and `href` are blank. Most providers (Buttondown, Kit, Beehiiv, MailerLite) give an embed form: paste its
@@ -115,7 +136,7 @@ window.ATLAS = {
       button: "Subscribe"
     },
     /* One-to-one coaching (owner's decision, 2026-12-09). The codex itself never collects anything:
-     * the site promises no account and no tracking of you, and it is static besides, so the application and
+     * the site promises no tracking of you, and it is static besides, so the application and
      * the monthly membership live on an outside platform and every surface here only links out.
      * applyHref is blank until that platform is live. While it is blank, the panels print `pending`
      * instead of a button, because a dead action is worse than a stated date. Setting the href is the
