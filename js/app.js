@@ -1218,6 +1218,20 @@ ${newsletterBlock("footer")}
             <p class="disclaimer" style="margin-top:1.5rem">${esc(A.site.disclaimer)}</p>
           </div></section>`);
       }
+      /* A guide's simple view is written by hand in its entry (e.simple): the same guide in short plain points,
+         saying nothing the full guide does not, each part one press from the full section it shortens. */
+      const guideSimple = e.type === "article" && (e.simple || []).length;
+      if (guideSimple) {
+        e.simple.forEach((p, i) => simpleOut.push(`<section class="wrap spread entry-sec simple-sec" id="s-${i + 1}" aria-labelledby="s-${i + 1}-h"><div class="side"><h2 id="s-${i + 1}-h">${esc(p.heading)}</h2></div><div class="main"><div class="sheet">
+            ${p.lede ? `<p class="simple-lede">${p.lede}</p>` : ""}
+            ${(p.points || []).length ? `<ul class="simple-list">${p.points.map((t) => `<li>${t}</li>`).join("")}</ul>` : ""}
+            ${p.to ? `<p class="simple-more"><button class="link go to-full" type="button" data-to="${esc(p.to)}">${esc(p.more || "The full section, with sources")}</button></p>` : ""}
+          </div></div></section>`));
+        simpleOut.push(`<section class="wrap spread entry-sec simple-sec simple-foot"><div class="side"></div><div class="main">
+            <button class="button quiet to-full" type="button" data-to="">Read the full guide</button>
+            <p class="disclaimer" style="margin-top:1.5rem">${esc(A.site.disclaimer)}</p>
+          </div></section>`);
+      }
 
       // head: the plate and the facts in the side zone, the name and the lede on the axis. The contents
       // list sits below, under the key strip, where it has the full width to run across.
@@ -1239,7 +1253,8 @@ ${newsletterBlock("footer")}
       const atAGlance = (row) => row && String(row[1]).length <= 32 ? strip(row[1]) : "";
       const nTrials = (e.trials || []).length;
       const keyCells = [
-        [nTrials ? String(nTrials) : "None", nTrials === 1 ? "Trial on file" : "Trials on file"],
+        // A guide has no trials of its own, so it leaves the cell out rather than reading "None".
+        e.type === "article" ? null : [nTrials ? String(nTrials) : "None", nTrials === 1 ? "Trial on file" : "Trials on file"],
         ids.size ? [String(ids.size), ids.size === 1 ? "Reference" : "References"] : null,
         [atAGlance(pkRow(/half.?life/i)), "Half-life"],
         [atAGlance(pkRow(/^route/i)), "Route"],
@@ -1273,10 +1288,10 @@ ${newsletterBlock("footer")}
           <button class="tab" type="button" data-view="simple" aria-pressed="false"><b>Simple</b></button>
           <button class="tab" type="button" data-view="full" aria-pressed="false"><b>Full record</b></button>
         </div></div>`;
-      host.innerHTML = isCompound
+      host.innerHTML = isCompound || guideSimple
         ? viewSwitch + head + keys + `<div class="simple-only">${simpleOut.join("")}</div><div class="full-only">${fullBody}</div>`
         : head + keys + fullBody;
-      if (isCompound) {
+      if (isCompound || guideSimple) {
         const setView = (v, save) => {
           host.dataset.view = v;
           $$(".view-switch .tab", host).forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === v));
