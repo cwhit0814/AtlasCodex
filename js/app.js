@@ -357,7 +357,7 @@
         <div class="foot-cols">
           <div><h2>Browse</h2><ul class="plain"><li><a class="link" href="codex.html">Every entry</a></li><li><a class="link" href="archive.html">Archive</a></li><li><a class="link" href="stacks.html">Stacks</a></li><li><a class="link" href="vs/">Comparisons</a></li><li><a class="link" href="codex.html?cat=guides">Guides</a></li><li><a class="link" href="compare.html">Compare structures</a></li></ul></div>
           <div><h2>The codex</h2><ul class="plain"><li><a class="link" href="about.html">About</a></li><li><a class="link" href="about.html#method">How entries are made</a></li><li><a class="link" href="about.html#grades">Evidence grades</a></li><li><a class="link" href="about.html#glossary">Glossary</a></li><li><a class="link" href="credits.html">Credits</a></li></ul></div>
-          <div><h2>Elsewhere</h2><ul class="plain"><li><a class="link" href="coaching.html">Work with me</a></li><li><a class="link" href="support.html">Support me</a></li><li><a class="link" href="about.html#contact">Request an entry</a></li><li><a class="link" href="about.html#contact">Report an error</a></li></ul></div>
+          <div><h2>Elsewhere</h2><ul class="plain"><li><a class="link" href="coaching.html">Work with me</a></li><li><a class="link" href="support.html">Support me</a></li><li><a class="link" href="about.html#contact">Request an entry</a></li><li><a class="link" href="about.html#contact">Report an error</a></li>${(S.socials || []).map((x) => `<li><a class="link" href="${esc(x.url)}" rel="me noopener" target="_blank">${esc(x.name)}</a></li>`).join("")}</ul></div>
         </div>
       </div>
 ${newsletterBlock("footer")}

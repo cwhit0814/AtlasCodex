@@ -19,6 +19,12 @@ window.ATLAS = {
     // The address the site is served from (owner's domain, 2026-12-21). tools/build.js needs it for canonical
     // addresses and the sitemap, and writes neither while it is blank.
     url: "https://atlascodex.org/",
+    // The owner's own profiles (2026-12-23). The footer links them, and tools/build.js names them as the
+    // site's profiles (sameAs) in the home page's structured data, so search engines tie the brand together.
+    socials: [
+      { name: "Instagram", url: "https://www.instagram.com/theatlascodex" },
+      { name: "TikTok", url: "https://www.tiktok.com/@theatlascodex" }
+    ],
     wordmark: ["ATLAS", "CODEX"],
     heroTitle: "The Atlas Codex",
     heroLines: ["Every compound worth knowing, cited and graded.", "Mechanisms, trials, risks, and what the evidence actually says."],

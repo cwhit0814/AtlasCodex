@@ -337,8 +337,13 @@ if (hasUrl) for (const p of top) {
   const link = [`<link rel="canonical" href="${esc(pageUrl)}">`, `<meta property="og:type" content="website">`,
     `<meta property="og:site_name" content="${esc(S.title)}">`, `<meta property="og:title" content="${title}">`,
     `<meta property="og:description" content="${desc}">`, `<meta property="og:url" content="${esc(pageUrl)}">`,
-    ...ogTags("site", "Atlas Codex, an evidence-graded reference library")].join("\n  ");
-  const clean = h.replace(/\n[ \t]*<link rel="canonical"[^>]*>/, "").replace(/\n[ \t]*<meta (?:property="og:[^"]*"|name="twitter:card")[^>]*>/g, "");
+    ...ogTags("site", "Atlas Codex, an evidence-graded reference library"),
+    // The home page also says who the site is: its name (for the site name Google shows) and its own profiles.
+    ...(p === "index.html" ? [`<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": [
+      { "@type": "WebSite", "@id": SITE + "#website", url: SITE, name: S.title, alternateName: "The Atlas Codex", description: desc, inLanguage: "en", publisher: { "@id": SITE + "#org" } },
+      { "@type": "Organization", "@id": SITE + "#org", name: S.title, url: SITE, logo: SITE + "favicon.svg", sameAs: (S.socials || []).map((x) => x.url) }
+    ] }).replace(/</g, "\\u003c")}</script>`] : [])].join("\n  ");
+  const clean = h.replace(/\n[ \t]*<link rel="canonical"[^>]*>/, "").replace(/\n[ \t]*<meta (?:property="og:[^"]*"|name="twitter:card")[^>]*>/g, "").replace(/\n[ \t]*<script type="application\/ld\+json">.*<\/script>/g, "");
   if (!/<meta name="description"[^>]*>/.test(clean)) throw new Error(`${p} has no description meta; update tools/build.js`);
   files.set(p, clean.replace(/(\n([ \t]*)<meta name="description"[^>]*>)/, (m, line, ind) => `${line}\n${ind}${link}`));
 }
