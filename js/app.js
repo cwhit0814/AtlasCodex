@@ -639,6 +639,43 @@ ${newsletterBlock("footer")}
   const refItemPaper = (n, t) => `<li id="ref-${n}" value="${n}">${esc(t)}${/announcement|prescribing information|federal register|product characteristics|prohibited list|clinicaltrials.gov|healio/i.test(t) ? "" : ` <a class="link-plain" href="https://pubmed.ncbi.nlm.nih.gov/?term=${encodeURIComponent(t.split(". ").slice(1, 2).join(""))}" target="_blank" rel="noopener">PubMed</a>`}</li>`;
   const ornament = `<div class="ornament" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1"><path d="M12 1.5 13.6 10.4 22.5 12 13.6 13.6 12 22.5 10.4 13.6 1.5 12 10.4 10.4Z"/><circle cx="12" cy="12" r="10.2" stroke-width=".55"/></svg></div>`;
 
+  /* A guide names compounds in running prose. linkCompounds links the first mention of each in a passage to its
+     entry, in text only: never inside a tag, never inside a link already there, never the page's own compound,
+     and never a compound the passage already links. A name in capitals (HCG, GLOW) has to match its case, so the
+     word "grow" stays a word. The part of a name in brackets is left off: "Amphetamine (Adderall)" matches
+     "amphetamine". */
+  let nameRe = null, bySlugName = null;
+  const linkCompounds = (html, self) => {
+    if (!nameRe) {
+      bySlugName = new Map();
+      A.entries.filter((x) => x.type !== "article").forEach((x) => {
+        const n = x.name.replace(/\s*\(.*\)\s*$/, "").trim();
+        if (n.length >= 2 && !bySlugName.has(n.toLowerCase())) bySlugName.set(n.toLowerCase(), { slug: x.slug, name: n, caps: n === n.toUpperCase() });
+      });
+      const alt = [...bySlugName.values()].map((v) => v.name).sort((a, b) => b.length - a.length)
+        .map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
+      nameRe = new RegExp(`(?<![\\w-])(${alt})(?![\\w-])`, "gi");
+    }
+    const done = new Set([self, ...[...String(html).matchAll(/slug=([\w-]+)/g)].map((m) => m[1])]);
+    let inLink = 0;
+    return String(html).split(/(<[^>]+>)/).map((part) => {
+      if (part.startsWith("<")) {
+        if (/^<a[\s>]/i.test(part)) inLink++;
+        else if (/^<\/a>/i.test(part)) inLink = Math.max(0, inLink - 1);
+        return part;
+      }
+      if (inLink) return part;
+      return part.replace(nameRe, (m, _n, at, str) => {
+        const v = bySlugName.get(m.toLowerCase());
+        if (!v || done.has(v.slug) || (v.caps && m !== v.name)) return m;
+        // "free T3" and "free T4" are lab tests, not the compound
+        if (v.caps && /free\s$/i.test(str.slice(Math.max(0, at - 5), at))) return m;
+        done.add(v.slug);
+        return `<a href="entry.html?slug=${v.slug}">${m}</a>`;
+      });
+    }).join("");
+  };
+
   /* ---------- pages ---------- */
   const pages = {
     home() {
@@ -1099,8 +1136,8 @@ ${newsletterBlock("footer")}
           </div>`));
       }
 
-      // article sections
-      if (e.sections) e.sections.forEach((s, i) => out.push(sec("part-" + (i + 1), s.heading, "", `<div class="sheet prose">${s.body}</div>`)));
+      // article sections, with each compound they name linked to its own entry
+      if (e.sections) e.sections.forEach((s, i) => out.push(sec("part-" + (i + 1), s.heading, "", `<div class="sheet prose">${linkCompounds(s.body, e.slug)}</div>`)));
 
       // references
       const ids = new Set();
@@ -1223,8 +1260,8 @@ ${newsletterBlock("footer")}
       const guideSimple = e.type === "article" && (e.simple || []).length;
       if (guideSimple) {
         e.simple.forEach((p, i) => simpleOut.push(`<section class="wrap spread entry-sec simple-sec" id="s-${i + 1}" aria-labelledby="s-${i + 1}-h"><div class="side"><h2 id="s-${i + 1}-h">${esc(p.heading)}</h2></div><div class="main"><div class="sheet">
-            ${p.lede ? `<p class="simple-lede">${p.lede}</p>` : ""}
-            ${(p.points || []).length ? `<ul class="simple-list">${p.points.map((t) => `<li>${t}</li>`).join("")}</ul>` : ""}
+            ${linkCompounds(`${p.lede ? `<p class="simple-lede">${p.lede}</p>` : ""}
+            ${(p.points || []).length ? `<ul class="simple-list">${p.points.map((t) => `<li>${t}</li>`).join("")}</ul>` : ""}`, e.slug)}
             ${p.to ? `<p class="simple-more"><button class="link go to-full" type="button" data-to="${esc(p.to)}">${esc(p.more || "The full section, with sources")}</button></p>` : ""}
           </div></div></section>`));
         simpleOut.push(`<section class="wrap spread entry-sec simple-sec simple-foot"><div class="side"></div><div class="main">
