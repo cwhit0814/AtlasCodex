@@ -733,6 +733,8 @@ p + p { margin-top: 0.85em; }
 .buy-support:active { transform: scale(.98); }
 @media (hover: hover) and (pointer: fine) { .buy-support:hover { background: color-mix(in srgb, var(--accent) 28%, var(--surface)); } }
 
+/* The side column beside the name is too narrow for label and arrow both; the gold block already reads as a link there. */
+@media (min-width: 56.0625rem) { .entry-side .buy-go { display: none; } }
 .buy-lab { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }
 .buy-lab b { font-weight: 600; white-space: nowrap; }
 .buy-lab small { font-size: .8em; font-weight: 500; opacity: .8; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -751,6 +753,7 @@ p + p { margin-top: 0.85em; }
 .sold-name span { font-size: var(--step-small); color: var(--muted); }
 .sold-go { display: inline-flex; align-items: center; gap: .45rem; min-height: 2.75rem; padding: 0 1.1rem; background: var(--accent); color: var(--accent-ink); font-weight: 600; font-size: var(--step-small); white-space: nowrap; transition: transform var(--t-press) var(--ease-out); }
 .sold-go span { transition: transform var(--t-hover) var(--ease-out); }
+.sold-row + .sold-row .sold-go { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 1px currentColor; }
 .sold-row:active .sold-go { transform: scale(.97); }
 @media (hover: hover) and (pointer: fine) {
   .sold-row:hover { background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
@@ -1326,8 +1329,7 @@ button.cmp-sw:focus-visible { outline-color: var(--ink-a); outline-offset: 2px; 
 .toc { width: 100%; }
 .toc-h { font-weight: 600; font-size: var(--step-small); color: var(--muted); margin-bottom: .35rem; }
 /* the sections run on as one wrapped line, so the list never makes the head taller than its lede */
-.toc ol { display: flex; flex-wrap: wrap; gap: .15rem 0; margin: 0; padding: 0; list-style: none; font-size: var(--step-small); line-height: 1.4; }
-.toc li:not(:last-child)::after { content: "·"; margin: 0 .5rem; color: var(--muted); }
+.toc ol { display: flex; flex-wrap: wrap; gap: .15rem 1.25rem; margin: 0; padding: 0; list-style: none; font-size: var(--step-small); line-height: 1.4; }
 .toc a { text-decoration: none; }
 @media (hover: hover) and (pointer: fine) { .toc a:hover { color: var(--accent); } }
 @media (max-width: 56rem) {

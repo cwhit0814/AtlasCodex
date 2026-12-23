@@ -140,7 +140,7 @@
     const research = !!s;
     return `<div class="sold">
         <div class="sold-rows">${rows.map((r) => `<a class="sold-row" href="${esc(r.href)}" target="_blank" rel="noopener${r.src.code ? " sponsored" : ""}">
-            <span class="buy-logo sold-logo" style="${r.src.logoBg ? `background:${esc(r.src.logoBg)}` : ""}">${r.src.logo ? `<img src="${esc(r.src.logo)}" alt="">` : esc(r.src.name.slice(0, 2).toUpperCase())}</span>
+            ${r.src.logo ? `<span class="buy-logo sold-logo" style="${r.src.logoBg ? `background:${esc(r.src.logoBg)}` : ""}"><img src="${esc(r.src.logo)}" alt=""></span>` : `<span class="sold-logo" aria-hidden="true"></span>`}
             <span class="sold-name"><b>${esc(e.name)}</b><span>${esc(r.label.replace(/^.*?·\s*/, "") === r.label ? `at ${r.src.name}` : `${r.label.replace(/^.*?·\s*/, "")} at ${r.src.name}`)}</span></span>
             <span class="sold-go">Shop ${esc(r.src.name)} <span aria-hidden="true">&rarr;</span></span>
           </a>`).join("")}</div>
@@ -1551,7 +1551,7 @@ ${newsletterBlock("footer")}
       return `<div class="buy" data-rise style="--i:2">
         <span class="buy-title">Listed at ${esc(hit.name)}. Code <b>${esc(hit.code)}</b>${pct(hit) ? ` for ${pct(hit)}` : ""}. The codex earns a commission.</span>
         <a class="buy-btn" href="${esc(withRef(hit.href, hit.code))}" target="_blank" rel="noopener sponsored">
-          <span class="buy-logo" style="${hit.logoBg ? `background:${esc(hit.logoBg)}` : ""}">${hit.logo ? `<img src="${esc(hit.logo)}" alt="">` : esc(hit.name.slice(0, 2).toUpperCase())}</span>
+          ${hit.logo ? `<span class="buy-logo" style="${hit.logoBg ? `background:${esc(hit.logoBg)}` : ""}"><img src="${esc(hit.logo)}" alt=""></span>` : ""}
           <span class="buy-lab"><b>Shop at ${esc(hit.name)}</b><small>${esc(e.name)}</small></span><span class="buy-go" aria-hidden="true">&rarr;</span>
         </a>
       </div>`;
@@ -1570,7 +1570,7 @@ ${newsletterBlock("footer")}
       <span class="buy-title">Buy from${codes.length ? `, code <b>${codes.map(esc).join(", ")}</b>${(() => { const d = [...new Set(items.map((b) => pct(b.src)).filter(Boolean))]; return d.length === 1 ? ` for ${d[0]}` : ""; })()}. The codex earns a commission${items.some((b) => !b.src.code) ? ` on coded links only` : ""}` : ". These links earn the codex nothing"}.</span>
       ${items.map((b) => `
         <a class="buy-btn" href="${esc(b.href)}" target="_blank" rel="noopener${b.src.code ? " sponsored" : ""}">
-          <span class="buy-logo" style="${b.src.logoBg ? `background:${esc(b.src.logoBg)}` : ""}">${b.src.logo ? `<img src="${esc(b.src.logo)}" alt="">` : esc(b.src.name.slice(0, 2).toUpperCase())}</span>
+          ${b.src.logo ? `<span class="buy-logo" style="${b.src.logoBg ? `background:${esc(b.src.logoBg)}` : ""}"><img src="${esc(b.src.logo)}" alt=""></span>` : ""}
           <span class="buy-lab"><b>Shop at ${esc(b.src.name)}</b>${b.label && b.label !== b.src.name ? `<small>${esc(b.label.replace(/^.*?·\s*/, ""))}</small>` : ""}</span><span class="buy-go" aria-hidden="true">&rarr;</span>
         </a>`).join("")}
     </div>`;

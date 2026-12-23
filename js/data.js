@@ -220,7 +220,7 @@ window.ATLAS = {
         name: "1MinAnabolics", handle: "Maximum Pharma Archive", href: "https://maxpharma.wiki/",
         image: "img/creator-1minanabolics.png", accent: "#a69d88", accent2: "#6e6757",
         known: "The Maximum Pharma Archive, a searchable reference of compounds with per-claim evidence grading.",
-        text: "Along with ScientificSean, the reason this codex exists at all — his archive gave me the idea, and I'm taking this somewhere of its own rather than leaving it a copy of his. He's who I watch for the extreme end: he pushes the envelope in his own research and reports what he finds either way, good or bad, so nobody else has to.",
+        text: "Along with ScientificSean, the reason this codex exists at all: his archive gave me the idea, and I'm taking this somewhere of its own rather than leaving it a copy of his. He's who I watch for the extreme end: he pushes the envelope in his own research and reports what he finds either way, good or bad, so nobody else has to.",
         topics: [["Archive", "archive.html"], ["Evidence grades", "about.html"]],
         linkLabel: "maxpharma.wiki"
       },
@@ -236,7 +236,7 @@ window.ATLAS = {
         name: "Vigorous Steve", handle: "vigoroussteve.com", href: "https://vigoroussteve.com/",
         image: "img/creator-vigorous-steve.png", imagePos: "50% 22%", accent: "#86a877", accent2: "#4a6b32",
         known: "Years of harm-reduction education on performance-enhancing drugs, their side effects and what to monitor.",
-        text: "One of the two who started all of this for me. Steve and Leo are why I got into this side of research in the first place, and his harm-reduction framing — what to watch and when to stop, rather than how much to take — is the line this codex tries to hold.",
+        text: "One of the two who started all of this for me. Steve and Leo are why I got into this side of research in the first place, and his harm-reduction framing (what to watch and when to stop, rather than how much to take) is the line this codex tries to hold.",
         topics: [["Monitoring", "entry.html?slug=blood-work-and-monitoring"], ["AAS", "codex.html?cat=aas"]],
         linkLabel: "vigoroussteve.com"
       },
