@@ -14,6 +14,7 @@
 const fs = require("fs"), vm = require("vm"), path = require("path");
 const root = path.join(__dirname, "..");
 const CHECK = process.argv.includes("--check");
+const norm0 = (s) => s.replace(/\r\n/g, "\n");
 
 const order = [...fs.readFileSync(path.join(root, "js/load.js"), "utf8").match(/\[([^\]]+)\]/)[1].matchAll(/"([^"]+)"/g)]
   .map((m) => m[1]).filter((f) => f !== "app").map((f) => `js/${f}.js`);
@@ -359,6 +360,15 @@ if (hasUrl) {
     ...top.map((p) => url(p === "index.html" ? SITE : SITE + p, p === "index.html" || p === "codex.html" || p === "archive.html" ? latest : "")),
     ...A.entries.map((e) => url(SITE + rel(e), e.updated)), ...STK.map((x) => url(SITE + stackRel(x), x.updated || "")), ...(VS.length ? [url(SITE + "vs/", "")] : []), ...VS.map(([a, b]) => url(SITE + vsRel(a, b), [a.updated, b.updated].sort().pop())), `</urlset>`, ``].join("\n"));
 }
+
+/* Cache busting. Every page's script and stylesheet links carry ?v=<fingerprint of all of js/ and css/>, and
+ * js/load.js hands the same ?v= to the scripts it loads. Without it, phones kept running yesterday's app.js
+ * after a refresh. The fingerprint reads line endings as LF, so a Windows checkout and the server agree. */
+const assetFiles = ["js", "css"].flatMap((d) => fs.readdirSync(path.join(root, d)).filter((f) => /\.(js|css)$/.test(f)).sort().map((f) => path.join(d, f)));
+const VERSION = require("crypto").createHash("sha1").update(assetFiles.map((f) => f + "\0" + norm0(fs.readFileSync(path.join(root, f), "utf8"))).join("\0")).digest("hex").slice(0, 10);
+const stamp = (h) => h.replace(/((?:src|href)="(?:js|css)\/[\w.-]+\.(?:js|css))(?:\?v=[\w]*)?"/g, (m, a) => `${a}?v=${VERSION}"`);
+for (const p of [...top, "entry.html", "stack.html"]) if (!files.has(p)) files.set(p, fs.readFileSync(path.join(root, p), "utf8").replace(/\r\n/g, "\n"));
+for (const [p, c] of files) if (p.endsWith(".html")) files.set(p, stamp(c));
 
 // Entry folders left behind by a renamed or removed slug.
 const stale = [];
