@@ -928,6 +928,9 @@ window.ATLAS = {
       category: "guides", status: "Guide", added: "2026-02-15", updated: "2026-05-01",
       tags: ["methodology", "evidence"],
       summary: "What Phase 1, 2, 3 and 4 trials actually test, and why a preclinical result says little about effects in humans.",
+      simple: [
+        {"heading":"The short version","points":["<strong>Before people:</strong> cell and animal work shows a mechanism is plausible, not that it is safe or works in humans.","<strong>Phase 1:</strong> a small group, often healthy volunteers, to check safety and how the body handles the compound.","<strong>Phase 2:</strong> finding the dose and a first look at whether it works in the people it is meant for.","<strong>Phase 3:</strong> large randomized trials that confirm it works and is safe. Approval decisions rest on these.","<strong>Phase 4:</strong> watching after approval for rare side effects."],"to":"part-1","more":"Each phase in the full guide"}
+      ],
       sections: [
         { heading: "Preclinical", body: "<p>Cell and animal work shows whether a mechanism is plausible. It does not show that the compound is safe or effective in humans.</p>" },
         { heading: "Phase 1", body: "<p>Small studies, often in healthy volunteers, that look at safety, tolerability and pharmacokinetics.</p>" },
@@ -941,6 +944,9 @@ window.ATLAS = {
       category: "guides", status: "Guide", added: "2026-03-20", updated: "2026-06-12",
       tags: ["pharmacokinetics", "chemistry"],
       summary: "Why native peptides break down within minutes and how chemists stretch that to days.",
+      simple: [
+        {"heading":"The short version","points":["Natural peptides are broken down by enzymes and filtered out by the kidneys within minutes.","Chemists make them last longer by swapping in sturdier amino acids, attaching a fatty acid so they ride on albumin in the blood (semaglutide), adding an albumin-binding piece (CJC-1295 with DAC), or PEGylating or ring-closing them."],"to":"part-1","more":"The full guide"}
+      ],
       sections: [
         { heading: "The problem", body: "<p>Native peptides are cleaved quickly by proteases and filtered by the kidneys.</p>" },
         { heading: "Common strategies", body: "<ul><li>Amino-acid substitution (e.g. D-amino acids, Aib)</li><li>Fatty-acid acylation for albumin binding (semaglutide)</li><li>Albumin-binding complexes (CJC-1295 with DAC)</li><li>PEGylation and cyclization</li></ul>" }
@@ -951,6 +957,10 @@ window.ATLAS = {
       category: "guides", status: "Guide", added: "2026-07-07", updated: "2026-09-25",
       tags: ["methodology", "evidence", "critical reading"],
       summary: "A short checklist for judging claims about any compound: who ran the study, in whom, and how large it was.",
+      simple: [
+        {"heading":"The short version","points":["Was it done in people, animals or cells?","Was it randomized and controlled, and how many took part?","Has another group repeated it, and who paid for it?"],"to":"part-1","more":"The checklist"},
+        {"heading":"The codex's evidence badges","points":["<strong>Human RCT:</strong> randomized trials in people. <strong>Established:</strong> settled pharmacology.","<strong>Human obs:</strong> observational data in people. <strong>Animal</strong> and <strong>in vitro:</strong> lab work only.","<strong>Anecdotal:</strong> user reports. <strong>Contested:</strong> evidence both ways. <strong>Unknown:</strong> no data."],"to":"part-2","more":"Evidence badges in full"}
+      ],
       sections: [
         { heading: "Checklist", body: "<ol><li>Was it done in humans, animals or cells?</li><li>Was it randomized and controlled?</li><li>How many participants?</li><li>Has an independent group replicated it?</li><li>Who funded it?</li></ol>" },
         { heading: "Evidence badges in the codex", body: "<p><strong>human rct</strong>: randomized controlled trials in people. <strong>established</strong>: settled pharmacology. <strong>human obs</strong>: observational human data. <strong>animal</strong> and <strong>in vitro</strong>: preclinical only. <strong>anecdotal</strong>: user reports. <strong>contested</strong>: evidence points both ways. <strong>unknown</strong>: no data.</p>" }
