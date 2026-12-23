@@ -1692,6 +1692,10 @@
         ]
       }
     ],
+    "eloralintide": [
+      { "where": "US", "kind": "unapproved", "status": "Not FDA approved", "text": "No approved eloralintide product in Drugs@FDA.", "refs": [1000] },
+      { "where": "CA", "kind": "unapproved", "status": "No authorized product", "text": "The Drug Product Database has no eloralintide product in any status. A manufacturer cannot sell a drug in dosage form in Canada without a drug identification number.", "refs": [1303, 1304] }
+    ],
     "cagrilintide": [
       {
         "where": "US",

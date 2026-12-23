@@ -15,6 +15,7 @@
     ["semaglutide", "retatrutide"],
     ["semaglutide", "liraglutide"],
     ["semaglutide", "cagrilintide"],
+    ["cagrilintide", "eloralintide"],
     ["metformin", "berberine"],
     // Repair peptides
     ["bpc-157", "tb-500"],

@@ -33,6 +33,9 @@ window.ATLAS.dosing = {
     ["Trial arms", "2.4 mg weekly, alone or with semaglutide 2.4 mg weekly"], ["Duration studied", "68 weeks"],
     ["Earlier dose-finding", "0.3 to 4.5 mg weekly over 26 weeks in phase 2"]],
     note: "No label exists. A cardiovascular outcomes trial of the combination (REDEFINE 3) has not reported." },
+  eloralintide: { source: "Phase 2 trial (48 weeks)", evidence: "human rct", refs: [4567, 4570], rows: [
+    ["Fixed-dose arms", "1, 3, 6 or 9 mg weekly from the first dose"], ["Stepped arms", "3 mg for 4 weeks, 6 mg for 4 weeks, then 9 mg; or 6 mg for 20 weeks, then 9 mg"], ["Duration studied", "48 weeks"]],
+    note: "No label exists. Starting at 6 mg without a step-up caused the most nausea, vomiting and stopping. Phase 3 trials (ENLIGHTEN) had not reported when this entry was written." },
   mazdutide: { source: "Phase 3 trials (GLORY-1 and a type 2 diabetes trial)", evidence: "human rct", refs: [417, 418, 419], rows: [
     ["Trial arms", "4 mg or 6 mg weekly"], ["Duration studied", "48 weeks in both trials"]],
     note: "Approved in China; its Chinese label is the authority there, and its dosing is not reproduced here." },

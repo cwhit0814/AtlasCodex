@@ -81,6 +81,7 @@
     tirzepatide: { markers: [...G.glp1], watch: ["Severe abdominal pain", "Persistent vomiting with poor fluid intake"] },
     retatrutide: { markers: [...G.glp1, ["Resting heart rate", "Rose with dose in the phase 2 trial, peaking around 24 weeks"]], watch: ["Burning, tingling or altered skin sensation, which was reported more often than with placebo, and more often at higher doses, in phase 3"] },
     cagrilintide: { markers: [...G.glp1] },
+    eloralintide: { markers: [...G.glp1, ["Resting heart rate", "Fell with dose in the trials; one participant stopped for slow heart rate"]], watch: ["Fatigue, which rose with dose", "Mood changes: three people at the top phase 1 dose stopped for mood-related events"] },
     mazdutide: { markers: [...G.glp1, ["Resting heart rate", "Rises modestly"]] },
     survodutide: { markers: [...G.glp1, ["Resting heart rate", "Rises with dose"], ["Liver enzymes", "Studied in fatty liver disease, where liver markers are the endpoint"]] },
     orforglipron: { markers: [...G.glp1] },

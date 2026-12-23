@@ -227,6 +227,11 @@
     4492: "Lidocaine topical prescribing information, Pharmacokinetics and metabolism section. Direct Rx, revised 3/2026. US FDA label via DailyMed: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00725e5b-694c-b9e1-e063-6294a90a4182",
     4493: "Tangphao O et al. Pharmacokinetics of intravenous and oral L-arginine in normal volunteers. Br J Clin Pharmacol 1999;47:261-6.",
     4494: "Moinard C et al. Dose-ranging effects of citrulline administration on plasma amino acids and hormonal patterns in healthy subjects: the Citrudose pharmacokinetic study. Br J Nutr 2008;99:855-62.",
+    4565: "Briere DA et al. Eloralintide (LY3841136), a novel amylin receptor agonist for the treatment of obesity: From discovery to clinical proof of concept. Mol Metab 2025;102:102271. PMID 41109426.",
+    4566: "Bhattachar S et al. Eloralintide, a selective, long-acting amylin receptor agonist for treatment of obesity: Phase 1 proof of concept. Diabetes Obes Metab 2026;28(4):2651-2660. PMID 41559929.",
+    4567: "Billings LK et al. Eloralintide, a selective amylin receptor agonist for the treatment of obesity: a 48-week phase 2, multicentre, double-blind, randomised, placebo-controlled trial. Lancet 2025;406(10520):2631-2643. PMID 41207310.",
+    4569: "Eli Lilly and Company announcement. Lilly's EloraTZP combination of eloralintide and tirzepatide delivered greater weight loss and A1C reduction vs tirzepatide 15 mg in adults with obesity and type 2 diabetes. 30 September 2026. https://www.prnewswire.com/news-releases/lillys-eloratzp-combination-of-eloralintide-and-tirzepatide-delivered-greater-weight-loss-and-a1c-reduction-vs-tirzepatide-15-mg-in-adults-with-obesity-and-type-2-diabetes-302894480.html",
+    4570: "ClinicalTrials.gov. Eloralintide phase 3 program (ENLIGHTEN-1 NCT07321886, ENLIGHTEN-2 NCT07282600, ENLIGHTEN-10 NCT07900633 and others). https://clinicaltrials.gov/search?intr=eloralintide",
     4495: "Schwedhelm E et al. Pharmacokinetic and pharmacodynamic properties of oral L-citrulline and L-arginine: impact on nitric oxide metabolism. Br J Clin Pharmacol 2008;65:51-9."
   });
 })(window.ATLAS);

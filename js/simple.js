@@ -150,6 +150,18 @@
         "It is not neutral on blood sugar: fasting glucose rose in its trials."
       ]
     },
+    "eloralintide": {
+      use: "Taken for fat loss and appetite control, often added to tirzepatide or retatrutide. It is still in phase 3 trials.",
+      gives: [
+        ["About 20% average weight loss at 9 mg over 48 weeks, against 0.4% on placebo, in a phase 2 trial", "human rct"],
+        ["Up to about 11% weight loss, after placebo, in 12 weeks at the top phase 1 dose", "human rct"]
+      ],
+      wont: [
+        "It is not an approved medicine, and its phase 3 trials have not reported.",
+        "Its long-term safety is unknown: the longest trial ran 48 weeks.",
+        "It does not come as a checked product outside Lilly's trials: research-market vials are unregulated."
+      ]
+    },
     "cagrilintide": {
       use: "Taken for fat loss, alone or with semaglutide. It is still in phase 3 trials.",
       gives: [

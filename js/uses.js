@@ -27,7 +27,7 @@
     {
       id: "fatloss", name: "Fat loss",
       note: "Appetite, energy expenditure and fat breakdown.",
-      slugs: ["semaglutide", "tirzepatide", "retatrutide", "cagrilintide", "mazdutide", "survodutide", "orforglipron", "naltrexone", "bupropion", "tesofensine",
+      slugs: ["semaglutide", "tirzepatide", "retatrutide", "cagrilintide", "eloralintide", "mazdutide", "survodutide", "orforglipron", "naltrexone", "bupropion", "tesofensine",
         "clenbuterol", "albuterol", "mirabegron", "t3", "ephedrine", "yohimbine", "dnp", "bam15", "1-3-dmaa", "1-4-dmaa",
         "aod-9604", "hgh-frag-176-191", "tesamorelin", "5-amino-1mq", "l-carnitine",
         "metformin", "berberine", "gw501516", "slu-pp-332", "mots-c", "growth-hormone", "amphetamine", "anavar",
