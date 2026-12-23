@@ -489,6 +489,10 @@ p + p { margin-top: 0.85em; }
   .band:hover { background: color-mix(in srgb, var(--accent) 16%, var(--surface)); }
   .band:hover .band-name { color: var(--ink); }
 }
+/* Home: twenty-odd fields read as a wrapping row of chips above the list, not a column that runs far past it. */
+#browse .browse { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+#browse .tabs { flex-direction: row; flex-wrap: wrap; position: static; }
+#browse .tab { flex: 0 0 auto; width: auto; gap: .6rem; }
 @media (max-width: 56rem) {
   .browse { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
   .tabs { flex-direction: row; flex-wrap: wrap; position: static; }
@@ -729,6 +733,9 @@ p + p { margin-top: 0.85em; }
 .buy-support:active { transform: scale(.98); }
 @media (hover: hover) and (pointer: fine) { .buy-support:hover { background: color-mix(in srgb, var(--accent) 28%, var(--surface)); } }
 
+.buy-lab { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }
+.buy-lab b { font-weight: 600; white-space: nowrap; }
+.buy-lab small { font-size: .8em; font-weight: 500; opacity: .8; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .buy-go { margin-left: auto; padding-left: .5rem; transition: transform var(--t-hover) var(--ease-out); }
 @media (hover: hover) and (pointer: fine) { .buy-btn:hover .buy-go { transform: translateX(3px); } }
 

@@ -1552,7 +1552,7 @@ ${newsletterBlock("footer")}
         <span class="buy-title">Listed at ${esc(hit.name)}. Code <b>${esc(hit.code)}</b>${pct(hit) ? ` for ${pct(hit)}` : ""}. The codex earns a commission.</span>
         <a class="buy-btn" href="${esc(withRef(hit.href, hit.code))}" target="_blank" rel="noopener sponsored">
           <span class="buy-logo" style="${hit.logoBg ? `background:${esc(hit.logoBg)}` : ""}">${hit.logo ? `<img src="${esc(hit.logo)}" alt="">` : esc(hit.name.slice(0, 2).toUpperCase())}</span>
-          <span>Shop ${esc(e.name)} at ${esc(hit.name)}</span><span class="buy-go" aria-hidden="true">&rarr;</span>
+          <span class="buy-lab"><b>Shop at ${esc(hit.name)}</b><small>${esc(e.name)}</small></span><span class="buy-go" aria-hidden="true">&rarr;</span>
         </a>
       </div>`;
     }
@@ -1571,7 +1571,7 @@ ${newsletterBlock("footer")}
       ${items.map((b) => `
         <a class="buy-btn" href="${esc(b.href)}" target="_blank" rel="noopener${b.src.code ? " sponsored" : ""}">
           <span class="buy-logo" style="${b.src.logoBg ? `background:${esc(b.src.logoBg)}` : ""}">${b.src.logo ? `<img src="${esc(b.src.logo)}" alt="">` : esc(b.src.name.slice(0, 2).toUpperCase())}</span>
-          <span>${esc(b.label || b.src.name)}</span><span class="buy-go" aria-hidden="true">&rarr;</span>
+          <span class="buy-lab"><b>Shop at ${esc(b.src.name)}</b>${b.label && b.label !== b.src.name ? `<small>${esc(b.label.replace(/^.*?·\s*/, ""))}</small>` : ""}</span><span class="buy-go" aria-hidden="true">&rarr;</span>
         </a>`).join("")}
     </div>`;
   }
