@@ -78,9 +78,10 @@
     document.addEventListener("click", onClick, true);
     document.addEventListener("auxclick", (ev) => ev.button === 1 && onClick(ev), true);
   }
-  // A compound's product links from js/buy.js, each with its source and the referral code added. Banned compounds get none.
+  /* A compound's product links from js/buy.js, each with its source and the referral code added. Banned compounds
+   * show theirs too (owner's decision, 2026-12-23); their panel adds a plain line on the ban beside the links. */
   const buyFor = (e) => {
-    if (!e || String(e.status).toLowerCase() === "banned") return [];
+    if (!e) return [];
     const sources = (A.support && A.support.sources) || [];
     return ((A.buy || {})[e.slug] || [])
       .map((b) => ({ ...b, src: sources.find((s) => s.id === b.source) }))
@@ -99,12 +100,38 @@
     b.textContent = "Copied";
     setTimeout(() => (b.innerHTML = html), 1400);
   });
-  // Is this compound named in the source's own "popular" list? Banned compounds never get a shop prompt.
+  // Is this compound named in the source's own "popular" list?
   const listedAt = (e) => {
     const s = mainSource();
-    if (!s || !e || e.type !== "compound" || String(e.status).toLowerCase() === "banned") return null;
+    if (!s || !e || e.type !== "compound") return null;
     return (s.popular || []).some((p) => p.slug === e.slug) ? s : null;
   };
+  /* "Where it's sold": the compound's own listings, placed where a reader finishes, after the risks and
+   * the watch list. It states where the product is sold and what the code does, never that it should be
+   * bought, and the commission and the legal line sit inside the panel, beside the links. A banned compound
+   * adds a line on the ban; a compound with no listing gets nothing here (the generic support sheet covers it). */
+  function soldAt(e) {
+    const items = buyFor(e);
+    const hit = !items.length && listedAt(e);
+    const rows = items.length ? items.map((b) => ({ href: b.href, src: b.src, label: b.label || b.src.name }))
+      : hit ? [{ href: withRef(hit.href, hit.code), src: hit, label: hit.name }] : [];
+    if (!rows.length) return "";
+    const coded = rows.find((r) => r.src.code);
+    const s = coded && coded.src;
+    // The coded source sells research-labelled products whatever the compound's own status, so the line follows the shop.
+    const research = !!s;
+    const banned = String(e.status).toLowerCase() === "banned";
+    return `<div class="sold">
+        <div class="sold-rows">${rows.map((r) => `<a class="sold-row" href="${esc(r.href)}" target="_blank" rel="noopener${r.src.code ? " sponsored" : ""}">
+            <span class="buy-logo sold-logo" style="${r.src.logoBg ? `background:${esc(r.src.logoBg)}` : ""}">${r.src.logo ? `<img src="${esc(r.src.logo)}" alt="">` : esc(r.src.name.slice(0, 2).toUpperCase())}</span>
+            <span class="sold-name"><b>${esc(e.name)}</b><span>${esc(r.label.replace(/^.*?·\s*/, "") === r.label ? `at ${r.src.name}` : `${r.label.replace(/^.*?·\s*/, "")} at ${r.src.name}`)}</span></span>
+            <span class="sold-go">Shop ${esc(r.src.name)} <span aria-hidden="true">&rarr;</span></span>
+          </a>`).join("")}</div>
+        ${s ? `<div class="sold-code"><p>Code <b>${esc(s.code)}</b>${pct(s) ? ` takes ${pct(s)} your order` : " supports the codex"} at ${esc(s.name)}.</p><button class="code-btn" type="button" data-code="${esc(s.code)}">Copy code <b>${esc(s.code)}</b></button></div>` : ""}
+        ${banned ? `<p class="sold-ban">${esc(e.name)} is banned for human use in many countries. Read its legal status and risks before anything else.</p>` : ""}
+        <p class="fine">${s ? "Affiliate link: the codex earns a commission, at no extra cost to you." : "These links earn the codex nothing."} A listing is not an endorsement or a dose.${research ? " Products sold for research are not sold for human use." : ""} Check the law where you are.</p>
+      </div>`;
+  }
   // A compact gold card for side zones (codex and archive filters).
   function supportCard() {
     const s = mainSource();
@@ -237,6 +264,9 @@
   }
 
   const icons = {
+    // Brand marks for the owner's profiles, drawn in currentColor so they sit in the site's own ink.
+    instagram: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>',
+    tiktok: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>',
     search: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
     sun: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',
     moon: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
@@ -316,6 +346,8 @@
     const page = document.body.dataset.page;
     const S = A.site;
     const here = (p) => (p === page ? ' aria-current="page"' : "");
+    // The owner's profiles, with their marks: icon only in the header, mark and name elsewhere.
+    const social = (cls, named) => (S.socials || []).map((x) => `<a class="${cls}" href="${esc(x.url)}" rel="me noopener" target="_blank"${named ? "" : ` aria-label="Atlas Codex on ${esc(x.name)}" title="${esc(x.name)}"`}>${icons[x.name.toLowerCase()] || ""}${named ? `<span>${esc(x.name)}</span>` : ""}</a>`).join("");
     const header = $("#site-header");
     // Skip link: the first stop for keyboard readers, straight past the header and the support line.
     const main = $("main");
@@ -332,8 +364,10 @@
           <a class="link" href="coaching.html"${here("coaching")}>Coaching</a>
           <a class="link" href="credits.html"${here("credits")}>Credits</a>
           <button class="link nav-theme" id="theme-toggle-2" type="button">Switch theme</button>
+          <span class="nav-social">${social("link", true)}</span>
         </nav>
         <div class="top-tools">
+          <span class="top-social">${social("icon-btn", false)}</span>
           <button class="icon-btn" id="theme-toggle" type="button" aria-label="${root.dataset.theme === "dark" ? "Switch to the light theme" : "Switch to the dark theme"}">${root.dataset.theme === "dark" ? icons.sun : icons.moon}</button>
           <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
           <button class="button quiet" id="search-open" type="button" title="Search (${isMac ? "⌘K" : "Ctrl K"} or /)" aria-label="Search">${icons.search}<span class="wide">Search</span></button>
@@ -353,11 +387,12 @@
           <button type="button" class="link" data-act="search">Search the codex</button>
           <button type="button" class="link" data-act="ask">Ask the archive</button>
           <a class="link" href="support.html">Support the codex</a>
+          ${(S.socials || []).length ? `<div class="foot-social"><p>Follow <b>@theatlascodex</b></p><div>${social("foot-soc", true)}</div></div>` : ""}
         </div>
         <div class="foot-cols">
           <div><h2>Browse</h2><ul class="plain"><li><a class="link" href="codex.html">Every entry</a></li><li><a class="link" href="archive.html">Archive</a></li><li><a class="link" href="stacks.html">Stacks</a></li><li><a class="link" href="vs/">Comparisons</a></li><li><a class="link" href="codex.html?cat=guides">Guides</a></li><li><a class="link" href="compare.html">Compare structures</a></li></ul></div>
           <div><h2>The codex</h2><ul class="plain"><li><a class="link" href="about.html">About</a></li><li><a class="link" href="about.html#method">How entries are made</a></li><li><a class="link" href="about.html#grades">Evidence grades</a></li><li><a class="link" href="about.html#glossary">Glossary</a></li><li><a class="link" href="credits.html">Credits</a></li></ul></div>
-          <div><h2>Elsewhere</h2><ul class="plain"><li><a class="link" href="coaching.html">Work with me</a></li><li><a class="link" href="support.html">Support me</a></li><li><a class="link" href="about.html#contact">Request an entry</a></li><li><a class="link" href="about.html#contact">Report an error</a></li>${(S.socials || []).map((x) => `<li><a class="link" href="${esc(x.url)}" rel="me noopener" target="_blank">${esc(x.name)}</a></li>`).join("")}</ul></div>
+          <div><h2>Elsewhere</h2><ul class="plain"><li><a class="link" href="coaching.html">Work with me</a></li><li><a class="link" href="support.html">Support me</a></li><li><a class="link" href="about.html#contact">Request an entry</a></li><li><a class="link" href="about.html#contact">Report an error</a></li></ul></div>
         </div>
       </div>
 ${newsletterBlock("footer")}
@@ -1071,7 +1106,9 @@ ${newsletterBlock("footer")}
       const vs = (A.versus || []).filter((p) => p.includes(e.slug)).map(([x, y]) => [bySlug(x), bySlug(y)]).filter(([x, y]) => x && y);
       if (vs.length) out.push(sec("compared", "Compared with", "Side by side, from each record. Neither is ranked.", `<ul class="vs-list">${vs.map(([x, y]) => `<li><a class="link" href="vs/${encodeURIComponent(x.slug + "-vs-" + y.slug)}/">${esc(x.name)} vs ${esc(y.name)}</a></li>`).join("")}</ul>`, false));
       if (A.site.coaching) out.push(sec("coaching", "Coaching", "", coachingSheet(), false));
-      if (mainSource()) out.push(sec("support", "Support", "", supportBand(true), false));
+      const soldFull = isCompound ? soldAt(e) : "";
+      if (soldFull) out.push(sec("sold", "Where it's sold", "", soldFull, false));
+      else if (mainSource()) out.push(sec("support", "Support", "", supportBand(true), false));
       // The record: dates, a citation to copy, a printable copy to take to a clinician, and the way to report an error.
       const here = /^https?:/.test(location.protocol) ? new URL(entryUrl(e), document.baseURI).href : "";
       const cite = `Atlas Codex. “${e.name}.” Last updated ${fmtDate(e.updated)}.${here ? " " + here : ""}`;
@@ -1148,6 +1185,9 @@ ${newsletterBlock("footer")}
         if (inStacks.length) simpleOut.push(ssec("stacks", "What it goes with", `<p class="soft simple-intro">Combinations in the codex that include it, graded on the pair itself. A stack here describes the record, not a recommendation.</p><div class="bands">${inStacks.map((x, i) => stackBand(x, i)).join("")}</div>`));
 
         if (noteBody) simpleOut.push(ssec("note", "Editor's note", noteBody));
+        const sold = soldAt(e);
+        if (sold) simpleOut.push(ssec("sold", "Where it's sold", sold));
+        else if (mainSource()) simpleOut.push(ssec("support", "Support", supportBand(true)));
         simpleOut.push(`<section class="wrap spread entry-sec simple-sec simple-foot"><div class="side"></div><div class="main">
             <button class="button quiet to-full" type="button" data-to="">Read the full record</button>
             <p class="disclaimer" style="margin-top:1.5rem">${esc(A.site.disclaimer)}</p>
@@ -1487,7 +1527,7 @@ ${newsletterBlock("footer")}
         <span class="buy-title">Listed at ${esc(hit.name)}. Code <b>${esc(hit.code)}</b>${pct(hit) ? ` for ${pct(hit)}` : ""}. The codex earns a commission.</span>
         <a class="buy-btn" href="${esc(withRef(hit.href, hit.code))}" target="_blank" rel="noopener sponsored">
           <span class="buy-logo" style="${hit.logoBg ? `background:${esc(hit.logoBg)}` : ""}">${hit.logo ? `<img src="${esc(hit.logo)}" alt="">` : esc(hit.name.slice(0, 2).toUpperCase())}</span>
-          <span>Shop ${esc(e.name)} at ${esc(hit.name)}</span>
+          <span>Shop ${esc(e.name)} at ${esc(hit.name)}</span><span class="buy-go" aria-hidden="true">&rarr;</span>
         </a>
       </div>`;
     }
@@ -1495,7 +1535,7 @@ ${newsletterBlock("footer")}
       const s = mainSource();
       if (!s) return `<div class="buy" data-rise style="--i:2"><span class="buy-title">Buy from</span><span class="buy-none">No current listing</span></div>`;
       return `<div class="buy" data-rise style="--i:2">
-        <span class="buy-title">${String(e.status).toLowerCase() === "banned" ? "Banned for human use. No source is linked for this compound." : "No product listing for this compound."}</span>
+        <span class="buy-title">${String(e.status).toLowerCase() === "banned" ? "Banned for human use. No product listing for this compound." : "No product listing for this compound."}</span>
         <a class="buy-support" href="${esc(withRef(s.href, s.code))}" target="_blank" rel="noopener sponsored"><strong>Support the codex at ${esc(s.name)}</strong><span>Use code <b>${esc(s.code)}</b>${forOff(s)}. The codex earns a commission.</span></a>
       </div>`;
     }
@@ -1505,7 +1545,7 @@ ${newsletterBlock("footer")}
       ${items.map((b) => `
         <a class="buy-btn" href="${esc(b.href)}" target="_blank" rel="noopener${b.src.code ? " sponsored" : ""}">
           <span class="buy-logo" style="${b.src.logoBg ? `background:${esc(b.src.logoBg)}` : ""}">${b.src.logo ? `<img src="${esc(b.src.logo)}" alt="">` : esc(b.src.name.slice(0, 2).toUpperCase())}</span>
-          <span>${esc(b.label || b.src.name)}</span>
+          <span>${esc(b.label || b.src.name)}</span><span class="buy-go" aria-hidden="true">&rarr;</span>
         </a>`).join("")}
     </div>`;
   }

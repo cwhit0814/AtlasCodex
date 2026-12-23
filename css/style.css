@@ -404,6 +404,15 @@ p + p { margin-top: 0.85em; }
 }
 @media (max-width: 22rem) { .wordmark { font-size: .9rem; letter-spacing: .04em; } }
 .nav-theme { display: none; text-align: left; }
+/* The owner's profiles. The header shows the two marks only where the bar has room to spare (it is the
+   width the nav starves on first); under that they move into the open menu, and the footer always has them. */
+.top-social { display: flex; }
+@media (max-width: 100rem) { .top-social { display: none; } }
+.nav-social { display: none; }
+@media (max-width: 58rem) {
+  .top.open .nav-social { display: flex; gap: 1.25rem; padding-top: .6rem; }
+  .nav-social a { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; font-family: var(--font-text) !important; font-weight: 500 !important; font-size: var(--step-small) !important; }
+}
 @media (max-width: 40rem) { .top.open .nav-theme { display: block; font-family: var(--font-display); font-weight: 600; font-size: var(--step-lead); padding: .3rem 0; } }
 
 /* ---------- support notice: one slim line under the header ---------- */
@@ -588,6 +597,11 @@ p + p { margin-top: 0.85em; }
 .foot-row { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); margin-top: 2.75rem; }
 .foot-places { grid-column: 1 / 6; display: flex; flex-direction: column; gap: .35rem; }
 .foot-places a, .foot-places button { font-family: var(--font-display); font-size: var(--step-lead); line-height: 1.2; text-align: left; color: var(--paper-ink); }
+.foot-social { margin-top: 1.5rem; }
+.foot-social p { font-size: var(--step-small); }
+.foot-social > div { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; }
+.foot-places .foot-soc { display: inline-flex; align-items: center; gap: .55rem; min-height: 2.75rem; padding: 0 1rem 0 .8rem; font-family: var(--font-text); font-size: var(--step-small); font-weight: 600; text-decoration: none; border: 1px solid color-mix(in srgb, var(--paper-ink) 35%, transparent); transition: background-color var(--t-hover) ease; }
+@media (hover: hover) and (pointer: fine) { .foot-places .foot-soc:hover { background: color-mix(in srgb, var(--paper-ink) 10%, transparent); } }
 .foot-cols { grid-column: 7 / 13; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); font-size: var(--step-small); }
 .foot-cols h2 { font-family: var(--font-text); font-weight: 600; font-size: var(--step-small); margin-bottom: .6rem; }
 .foot-cols ul { display: flex; flex-direction: column; gap: .4rem; }
@@ -714,6 +728,38 @@ p + p { margin-top: 0.85em; }
 .buy-support span b { color: var(--accent); }
 .buy-support:active { transform: scale(.98); }
 @media (hover: hover) and (pointer: fine) { .buy-support:hover { background: color-mix(in srgb, var(--accent) 28%, var(--surface)); } }
+
+.buy-go { margin-left: auto; padding-left: .5rem; transition: transform var(--t-hover) var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .buy-btn:hover .buy-go { transform: translateX(3px); } }
+
+/* "Where it's sold": a compound's own listings, after the risks. One gold action per row, the code
+   and its copy button under the rows, and the disclosure inside the same panel. */
+.sold { border: 1px solid color-mix(in srgb, var(--accent) 38%, var(--bg)); background: color-mix(in srgb, var(--accent) 6%, var(--surface)); }
+.sold-rows { display: grid; }
+.sold-row { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr) auto; align-items: center; gap: 1rem; padding: 1rem clamp(1rem, 2.5vw, 1.5rem); text-decoration: none; color: var(--ink); transition: background-color var(--t-hover) ease; }
+.sold-row + .sold-row { border-top: 1px solid color-mix(in srgb, var(--accent) 22%, var(--bg)); }
+.sold-logo { width: 3.25rem; height: 3.25rem; flex: none; }
+.sold-name { display: flex; flex-direction: column; gap: .15rem; min-width: 0; }
+.sold-name b { font-family: var(--font-display); font-weight: 600; font-size: var(--step-lead); line-height: 1.15; }
+.sold-name span { font-size: var(--step-small); color: var(--muted); }
+.sold-go { display: inline-flex; align-items: center; gap: .45rem; min-height: 2.75rem; padding: 0 1.1rem; background: var(--accent); color: var(--accent-ink); font-weight: 600; font-size: var(--step-small); white-space: nowrap; transition: transform var(--t-press) var(--ease-out); }
+.sold-go span { transition: transform var(--t-hover) var(--ease-out); }
+.sold-row:active .sold-go { transform: scale(.97); }
+@media (hover: hover) and (pointer: fine) {
+  .sold-row:hover { background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+  .sold-row:hover .sold-go span { transform: translateX(3px); }
+}
+.sold-code { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.25rem; padding: 1rem clamp(1rem, 2.5vw, 1.5rem); border-top: 1px solid color-mix(in srgb, var(--accent) 22%, var(--bg)); }
+.sold-code p { font-size: var(--step-small); }
+.sold-code p b { color: var(--accent); }
+.sold-ban { padding: 0 clamp(1rem, 2.5vw, 1.5rem) .6rem; font-size: var(--step-small); font-weight: 600; color: var(--ink); }
+.sold > .fine { padding: 0 clamp(1rem, 2.5vw, 1.5rem) 1rem; font-size: var(--step-small); color: var(--muted); max-width: 72ch; }
+@media (max-width: 40rem) {
+  .sold-row { grid-template-columns: 2.75rem minmax(0, 1fr); }
+  .sold-logo { width: 2.75rem; height: 2.75rem; }
+  .sold-go { grid-column: 1 / -1; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .buy-go, .sold-go, .sold-go span { transition: none; } }
 
 /* the support band that closes every entry */
 .support-sheet { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: center; background: color-mix(in srgb, var(--accent) 7%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent) 38%, var(--bg)); color: var(--ink); padding: clamp(1.25rem, 2.5vw, 2rem); }

@@ -294,6 +294,11 @@ body[data-page="entry"] .buy-support {
   body[data-page="entry"] .buy-support:hover { background: color-mix(in srgb, var(--accent) 14%, var(--surface)); }
 }
 body[data-page="entry"] .buy-logo { background: var(--surface-2); }
+/* The product link by the name is the page's one gold action, so it reads as a link out, not a label. */
+body[data-page="entry"] .buy-btn { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+@media (hover: hover) and (pointer: fine) {
+  body[data-page="entry"] .buy-btn:hover { background: color-mix(in srgb, var(--accent) 86%, var(--ink)); }
+}
 
 /* ---------- motion ---------- */
 /* One authored moment: the key strip wipes open, cell by cell, as the readings come up. Everything
