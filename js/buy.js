@@ -150,9 +150,6 @@ window.ATLAS.buy = {
   "oxytocin": [
     { source: "halfnattys", href: "https://halfnattys.is/product/oxytocin-peptide/", label: "Half Nattys · Vial" }
   ],
-  "hmg": [
-    { source: "halfnattys", href: "https://halfnattys.is/product/hmg-peptide/", label: "Half Nattys · Vial" }
-  ],
   "snap-8": [
     { source: "halfnattys", href: "https://halfnattys.is/product/snap-8-peptide/", label: "Half Nattys · Vial" }
   ],
