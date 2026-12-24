@@ -78,22 +78,344 @@
     },
 
     {
-      slug: "blood-work-and-monitoring", type: "article", name: "Blood Work and Monitoring",
-      category: "guides", status: "Guide", added: "2026-10-07", updated: "2026-10-07",
-      tags: ["blood work", "monitoring", "harm reduction", "methodology"],
-      summary: "What a full panel actually measures, why a baseline before anything is the single most valuable test, and which markers matter for which class of compound.",
-      simple: [
-        {"heading":"The short version","points":["Get tested before you start anything. Once a compound changes your hormones, you can never find out your untreated numbers.","A result inside the normal range can still be a big change for you.","Test at the same point in your dosing each time, and write down how long since your last dose."],"to":"part-1","more":"Why the baseline matters"},
-        {"heading":"What a full panel checks","points":["<strong>Hormones:</strong> testosterone, estradiol, LH, FSH, SHBG, prolactin, DHEA-S and thyroid.","<strong>Blood count:</strong> androgens thicken the blood by raising red cells.","<strong>Cholesterol:</strong> HDL is the marker androgens damage most, especially oral ones.","<strong>Liver:</strong> mostly for oral steroids. Hard training alone raises AST and ALT.","<strong>Kidney and sugar:</strong> creatinine reads high in muscular people, so it is easy to misread.","<strong>PSA</strong> for the prostate, and <strong>IGF-1</strong> as the readout of growth hormone."],"to":"part-2","more":"Every marker and why"},
-        {"heading":"When to test","points":["Before starting, once levels are stable during use, and after stopping to see whether your own production came back."],"to":"part-3","more":"Timing in full"},
-        {"heading":"What the codex leaves out","points":["Each compound page lists what to measure and why, but not target numbers. What a result means depends on you, the lab and the test, and acting on it is a medical decision.","Where direct lab testing is restricted, use a lawful provider or a clinician."],"to":"part-4","more":"What the codex does and does not list"}
+      "slug": "blood-work-and-monitoring",
+      "type": "article",
+      "name": "Blood and Urine Testing for Athletes on Steroids and Peptides",
+      "category": "guides",
+      "status": "Guide",
+      "added": "2026-10-07",
+      "updated": "2026-12-23",
+      "tags": [
+        "blood work",
+        "urine test",
+        "monitoring",
+        "hematocrit",
+        "lipids",
+        "ApoB",
+        "Lp(a)",
+        "liver",
+        "kidney",
+        "cystatin C",
+        "albumin-to-creatinine ratio",
+        "estradiol",
+        "IGF-1",
+        "potassium",
+        "fertility",
+        "anabolic steroids",
+        "growth hormone",
+        "SARMs",
+        "GLP-1",
+        "harm reduction"
       ],
-      sections: [
-        { heading: "The baseline is the test you cannot repeat", body: "<p>Once you have taken something that alters your hormones, you will never again know what your untreated values were. A pre-exposure panel is the only chance to record them, and it is what every later result is compared against. \"Normal range\" is a population range: it can hide a large personal change, because a reading at the bottom of the range may be far below where you personally started.</p><p>This matters most for anyone considering androgens. A baseline panel, and a semen analysis if fertility matters to you, are worth more than any supplement bought in the same month.</p>" },
-        { heading: "What a full panel covers", body: "<p>Panels are usually grouped by the system they describe:</p><ul><li><strong>Hormones</strong>: total and free testosterone, sensitive estradiol, LH, FSH, SHBG, prolactin, DHEA-S, and thyroid (TSH, free T3, free T4). These show both what is circulating and how hard the body's own production is being driven or suppressed.</li><li><strong>Blood count</strong>: hemoglobin, hematocrit, red and white cell counts, platelets. Androgens raise red cell mass, which thickens the blood.</li><li><strong>Lipids</strong>: total cholesterol, LDL, HDL, triglycerides. HDL is the marker most reliably damaged by androgens, especially oral 17α-alkylated ones.</li><li><strong>Liver</strong>: ALT, AST, ALP, bilirubin, albumin. Relevant to oral steroids above all. Note that hard training raises AST and ALT on its own, which is a common source of false alarm.</li><li><strong>Kidney and metabolic</strong>: creatinine with eGFR, BUN, electrolytes, fasting glucose, fasting insulin, HbA1c. Creatinine is raised by muscle mass alone, so it is easily misread in trained people.</li><li><strong>Prostate</strong>: PSA. A baseline matters more than any single later reading, and 5α-reductase inhibitors roughly halve it, which has to be accounted for in future screening.</li><li><strong>IGF-1</strong>: the practical readout of growth hormone exposure, since GH itself is released in pulses and a single measurement of it means little.</li></ul>" },
-        { heading: "Timing", body: "<p>Three points are worth capturing: before starting anything, during use once levels are stable, and after stopping to see whether the body's own production has recovered. Blood drawn on the day of an injection does not describe the same thing as blood drawn at the end of a dosing interval, so consistency in timing is what makes two results comparable. Record the time since the last dose alongside every result.</p>" },
-        { heading: "What the codex does and does not list", body: "<p>Every compound page carries a <strong>Monitoring</strong> section naming the markers that compound makes worth watching, and the reason why. It does not list target ranges or decision thresholds. That is deliberate: what a number means depends on the person, the assay and the lab, several of these markers are routinely misread in trained people, and acting on a result is a clinical decision. The job of the codex is to tell you what to measure and why it matters, not to interpret it for you.</p>" },
-        { heading: "Access", body: "<p>Direct-to-consumer lab testing is widely available, and several jurisdictions restrict it. Where it is restricted, the answer is to use a provider that operates lawfully in your area or to go through a clinician, not to misstate your address to a laboratory.</p>" }
+      "summary": "Which blood and urine markers to test on steroids, SARMs, growth hormone, peptides, insulin, thyroid hormone and diuretics; how to draw blood so training, hydration and biotin don't fake the results; and how long recovery takes after a cycle.",
+      "refs": [
+        4502,
+        4513,
+        4528,
+        4530,
+        4532,
+        4533,
+        4536,
+        4539,
+        4545,
+        4546,
+        4550,
+        4571,
+        4572,
+        4573,
+        4574,
+        4575,
+        4576,
+        4577,
+        4578,
+        4579,
+        4580,
+        4581,
+        4582,
+        4583,
+        4584,
+        4585,
+        4586,
+        4587,
+        4588,
+        4589,
+        4590,
+        4591,
+        4592,
+        4593,
+        4594,
+        4595,
+        4596,
+        4597,
+        4598,
+        4599,
+        4600,
+        4601,
+        4602,
+        4603,
+        4604,
+        4605,
+        4606,
+        4607,
+        4608,
+        4609,
+        4610,
+        4611,
+        4612,
+        4613,
+        4614,
+        4615,
+        4616,
+        4617,
+        4618,
+        4619,
+        4620,
+        4621,
+        4622,
+        4623,
+        4624,
+        4625,
+        4626,
+        4627,
+        4628,
+        4629,
+        4630,
+        4631,
+        4632,
+        4633,
+        4634,
+        4635,
+        4636,
+        4637,
+        4638,
+        4639,
+        4640,
+        4641,
+        4642,
+        4643,
+        4644,
+        4645,
+        4646,
+        4647,
+        4648,
+        4649,
+        4650,
+        4651,
+        4652,
+        4653,
+        4654,
+        4655,
+        4656,
+        4657,
+        4658,
+        4659,
+        4660,
+        4661,
+        4662,
+        4663,
+        4664,
+        4665,
+        4666,
+        4667,
+        4668,
+        4669,
+        4670,
+        4671,
+        4672,
+        4673,
+        4674,
+        4675
+      ],
+      "simple": [
+        {
+          "heading": "The short version",
+          "lede": "A normal checkup misses most of what steroids and peptides change, and training makes healthy people look sick on paper.",
+          "points": [
+            "Test before your first cycle. You can never get those numbers back.",
+            "Draw blood the same way every time: rested from training, hydrated, in the morning, off biotin.",
+            "Watch hematocrit, HDL and ApoB, blood pressure, liver, kidneys and your own hormone recovery.",
+            "Add a urine albumin test: it catches kidney damage before blood results do.",
+            "The codex tells you what to measure, not what your numbers should be. A doctor interprets them."
+          ],
+          "to": "part-1",
+          "more": "Why the standard panel misses things"
+        },
+        {
+          "heading": "Before you start",
+          "points": [
+            "A baseline panel, and a semen analysis if you might want children.",
+            "Normal ranges describe a population. A result can be normal and still far below where you started."
+          ],
+          "to": "part-2",
+          "more": "The baseline in full"
+        },
+        {
+          "heading": "Drawing blood properly",
+          "points": [
+            "No hard training for at least a few days. Lifting raises liver and muscle enzymes for up to a week.",
+            "Be hydrated, and sit down before the draw. Dehydration makes your blood look thicker.",
+            "Morning and fasted for testosterone. Same point after an injection every time.",
+            "Stop biotin supplements. Biotin can make testosterone and thyroid results wrong."
+          ],
+          "to": "part-3",
+          "more": "How to draw blood"
+        },
+        {
+          "heading": "Thick blood",
+          "points": [
+            "Hematocrit rises with dose, and high hematocrit goes with more clots and heart attacks.",
+            "The Endocrine Society stops replacement testosterone above 54%. That rule was written for replacement doses, not cycles.",
+            "Donating blood to bring it down drains iron: check ferritin if you do."
+          ],
+          "to": "part-4",
+          "more": "Blood count in full"
+        },
+        {
+          "heading": "Cholesterol and the heart",
+          "points": [
+            "Steroids crush HDL and raise ApoB, and orals and SARMs do it hardest.",
+            "Measure Lp(a) once, off cycle: steroids hide it.",
+            "Long-term users have more heart failure, heart attacks and high blood pressure. A blood-pressure cuff and an echo find what blood tests miss."
+          ],
+          "to": "part-5",
+          "more": "Lipids in full"
+        },
+        {
+          "heading": "Liver and kidneys",
+          "points": [
+            "Training raises AST and ALT. GGT and bilirubin don't, so they tell real liver injury apart.",
+            "Muscle raises creatinine. Add cystatin C for a truer kidney number.",
+            "Steroids can scar the kidneys. Protein in the urine is the first sign."
+          ],
+          "to": "part-7",
+          "more": "Liver in full"
+        },
+        {
+          "heading": "The urine test",
+          "points": [
+            "Ask for the albumin-to-creatinine ratio, not just a dipstick.",
+            "Use the first urine of the morning, not within 24 hours of training, and confirm a high result.",
+            "Blood on the dipstick with no red cells under the microscope can mean muscle breakdown."
+          ],
+          "to": "part-9",
+          "more": "Urine testing in full"
+        },
+        {
+          "heading": "Hormones and thyroid",
+          "points": [
+            "Ask for a sensitive (LC-MS/MS) estradiol: standard tests read too high in men.",
+            "Crashing estradiol costs bone and libido.",
+            "Test free T4 and free T3, not total thyroid hormone, on steroids."
+          ],
+          "to": "part-10",
+          "more": "Hormones in full"
+        },
+        {
+          "heading": "Sugar, potassium and IGF-1",
+          "points": [
+            "Growth hormone and MK-677 raise blood sugar. Check fasting glucose and insulin, and IGF-1.",
+            "Insulin, clenbuterol, thyroid hormone and diuretics can drive potassium dangerously low or high."
+          ],
+          "to": "part-12",
+          "more": "Glucose in full"
+        },
+        {
+          "heading": "Coming off",
+          "points": [
+            "A year after stopping, a third of men in one study still had a low sperm count.",
+            "Repeat hormones and a semen analysis until they're back near your baseline."
+          ],
+          "to": "part-14",
+          "more": "Recovery in full"
+        },
+        {
+          "heading": "Get help now if",
+          "points": [
+            "Chest pain or a racing heart, spreading weakness, yellow eyes or dark urine, cola-coloured urine after training, or confusion on insulin."
+          ],
+          "to": "part-17",
+          "more": "When not to wait"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why the standard panel misses things",
+          "body": "<p>A routine physical checks a handful of markers against ranges built from untrained, unenhanced people. On gear that panel misses most of what matters, and misreads some of what it does catch. Androgens thicken the blood, flatten HDL, push blood pressure up and shut down your own testosterone and sperm production. Oral steroids and SARMs can injure the liver. Growth hormone and MK-677 push glucose up. Insulin, clenbuterol, thyroid hormone and diuretics move potassium around. Meanwhile the training itself makes healthy muscle look like a damaged liver, and a big lifter look like a failing kidney.</p><p>This guide sets out what to measure and why, how to draw the sample so the numbers mean something, and which markers each class of compound makes worth adding. It includes a urine test, because the earliest sign of kidney damage shows up in urine before it shows up in blood. It does not give you personal target numbers. Where a published guideline sets a cut-off, the guide reports it and says who it was written for, which is almost never someone on supraphysiological doses.</p><p class=\"refs-line\">References <a href=\"#ref-4571\">4571</a>, <a href=\"#ref-4572\">4572</a>, <a href=\"#ref-4573\">4573</a></p>"
+        },
+        {
+          "heading": "The baseline is the test you cannot repeat",
+          "body": "<p>Once you have taken something that alters your hormones, you will never again know your untreated values. A panel before your first cycle, plus a semen analysis if you might want children, is what every later result is compared against. It is worth more than any supplement you buy that month.</p><p>The reason is that a \"normal range\" describes a population, not you. Testosterone varies about 10% from week to week within one man, while the population range spans several-fold, so a result can sit inside the range and still be far below where you started. Sports scientists make the same point: population reference ranges are of limited use in athletes. A change only counts once it is bigger than the lab's error and your own normal variation added together, which is the idea behind a reference change value.</p><p class=\"refs-line\">References <a href=\"#ref-4574\">4574</a>, <a href=\"#ref-4575\">4575</a>, <a href=\"#ref-4576\">4576</a></p>"
+        },
+        {
+          "heading": "How to draw blood so the numbers mean something",
+          "body": "<p>Most bad results in lifters are bad samples. Control these and two panels months apart become comparable.</p><ul><li><strong>Stop hard training first.</strong> One hour of weightlifting raised AST, ALT, LDH, CK and myoglobin in healthy men for at least 7 days, while GGT, bilirubin and ALP stayed normal. Those men were new to lifting, and trained lifters probably rise less. Muscle damage varies enormously between people: the same arm workout produced peak CK anywhere from 236 to 25,244. No study sets a rest period for trained lifters. Two to three easy days is common practice, and a full week if liver enzymes are the question.</li><li><strong>Be hydrated, and sit down first.</strong> Plasma water falls about 2.4% for every 1% of body weight lost to dehydration, which concentrates the blood and pushes hematocrit and hemoglobin up. Posture moves blood volume too, and a tourniquet left on for about two minutes raised hematocrit by 2.4%.</li><li><strong>Morning, fasted, for testosterone.</strong> In men aged 30 to 40, testosterone was 20 to 25% lower at 4 pm than at 8 am, and food suppresses it. The Endocrine Society tells clinicians to measure it on two separate fasting mornings, because about 30% of men with a low first reading are normal on repeat. Lipids do not need fasting: after a normal meal triglycerides rise only about 0.3 mmol/L, and fasting is only worth it if a non-fasting triglyceride comes back above 5 mmol/L.</li><li><strong>Same point in the injection cycle every time.</strong> For testosterone enanthate or cypionate, the guideline measures midway between injections. Whatever point you choose, keep it, and write down how long it was since the last injection.</li><li><strong>Stop biotin.</strong> Many hair, skin and pre-workout products contain it. At 10 mg a day, 5 of 8 biotin-based competitive immunoassays read falsely high and 4 of 15 sandwich immunoassays read falsely low, and the FDA warns about it, troponin included. That covers testosterone and TSH. In one patient, the TSH interference lasted two weeks after she stopped.</li><li><strong>Same lab, same method.</strong> Assays differ, so a change of lab can look like a change in you.</li><li><strong>No donation or phlebotomy in the weeks before.</strong> After one donation, hemoglobin fell from 14.2 to 12.9 g/dL. Recovering 80% of it took a median of 31 days with iron supplements and 78 days without.</li></ul><p class=\"refs-line\">References <a href=\"#ref-4572\">4572</a>, <a href=\"#ref-4577\">4577</a>, <a href=\"#ref-4578\">4578</a>, <a href=\"#ref-4579\">4579</a>, <a href=\"#ref-4580\">4580</a>, <a href=\"#ref-4581\">4581</a>, <a href=\"#ref-4582\">4582</a>, <a href=\"#ref-4583\">4583</a>, <a href=\"#ref-4584\">4584</a>, <a href=\"#ref-4585\">4585</a>, <a href=\"#ref-4586\">4586</a>, <a href=\"#ref-4587\">4587</a></p>"
+        },
+        {
+          "heading": "Blood count: how thick the blood is",
+          "body": "<p>Hematocrit and hemoglobin are the markers that matter most on injectable androgens. In a trial of 25 to 600 mg of testosterone enanthate a week, both rose in a straight line with dose, and more in older men than young ones. Even at replacement doses, men on testosterone were nearly four times as likely as men on placebo to pass a hematocrit of 50%.</p><ul><li><strong>What the guideline says.</strong> The Endocrine Society checks hematocrit before starting, at 3 to 6 months and then yearly. Above 54%, it stops testosterone until the level falls, looks for low oxygen and sleep apnea, and restarts at a lower dose. A hematocrit above 48% before starting (50% at altitude) counts as high risk. These rules were written for replacement doses in men with low testosterone. Applying them to enhanced athletes is an extrapolation, and doses on cycle are often several times higher.</li><li><strong>Why it matters.</strong> Men on testosterone whose hematocrit reached 52% or more had more heart attacks, strokes and clots in the first year than those who stayed normal (5.15% against 3.87%). In a population study, the risk of a venous clot was 1.63 times higher in the first six months of testosterone treatment.</li><li><strong>Donating blood to bring it down has a cost.</strong> Among men on testosterone who donated repeatedly, 44% still had hemoglobin of 180 g/L or more. Among frequent male blood donors, 18% had no iron stores left and 47% were making red cells with too little iron. Testosterone itself lowers ferritin. Phlebotomy drains iron and leaves a lower hematocrit made of iron-starved cells, so anyone bleeding regularly should add ferritin.</li><li><strong>False highs.</strong> Dehydration and a long tourniquet both raise the reading. Repeat a high result under good conditions before acting on it.</li></ul><p class=\"refs-line\">References <a href=\"#ref-4588\">4588</a>, <a href=\"#ref-4589\">4589</a>, <a href=\"#ref-4582\">4582</a>, <a href=\"#ref-4590\">4590</a>, <a href=\"#ref-4591\">4591</a>, <a href=\"#ref-4592\">4592</a>, <a href=\"#ref-4593\">4593</a>, <a href=\"#ref-4594\">4594</a>, <a href=\"#ref-4532\">4532</a>, <a href=\"#ref-4580\">4580</a></p>"
+        },
+        {
+          "heading": "Lipids: HDL, LDL, ApoB and Lp(a)",
+          "body": "<p>HDL is the marker steroids damage most reliably, and oral compounds do it worst.</p><ul><li><strong>Stacks.</strong> During self-administered steroid cycles, HDL fell from 1.08 to 0.43 mmol/L and ApoB rose from 0.96 to 1.32 g/L. Six weeks after stopping, neither had returned to baseline. Nandrolone 200 mg a week on its own did not change HDL or ApoB.</li><li><strong>Orals against injectables.</strong> Stanozolol 6 mg a day cut HDL by 33% and its HDL2 part by 71%, and raised LDL by 29%. Testosterone 200 mg a week cut HDL by only 9%, and LDL fell 16%.</li><li><strong>SARMs.</strong> LGD-4033 at 1 mg a day for 21 days lowered HDL by 19.4 mg/dL. The change reversed after stopping.</li><li><strong>Ask for ApoB.</strong> European guidelines prefer ApoB because it counts every particle that can block an artery, which LDL cholesterol does not.</li><li><strong>Lp(a) once, off cycle.</strong> Lp(a) is mostly inherited, and guidelines say to measure it at least once in a lifetime. Steroids lower it: in the same cycle study it fell from 189 to 32 U/L. A value measured on cycle can look falsely reassuring, so take it at baseline or well after stopping.</li><li><strong>Other drugs.</strong> The anastrozole label says to consider monitoring cholesterol. Raloxifene lowered total cholesterol slightly, from 5.7 to 5.5 mmol/L, and tamoxifen lowered cholesterol and Lp(a).</li></ul><p>Fasting is not needed for a lipid panel unless triglycerides come back very high.</p><p class=\"refs-line\">References <a href=\"#ref-4595\">4595</a>, <a href=\"#ref-4596\">4596</a>, <a href=\"#ref-4597\">4597</a>, <a href=\"#ref-4598\">4598</a>, <a href=\"#ref-4599\">4599</a>, <a href=\"#ref-4600\">4600</a>, <a href=\"#ref-4601\">4601</a>, <a href=\"#ref-4602\">4602</a>, <a href=\"#ref-4603\">4603</a>, <a href=\"#ref-4583\">4583</a></p>"
+        },
+        {
+          "heading": "Heart and blood pressure",
+          "body": "<p>The harm steroids do to the heart shows up poorly in blood tests, which is why it gets missed.</p><ul><li>Long-term users had a lower pumping fraction than non-users (52% against 63%), and the more steroids a man had used over his lifetime, the more coronary plaque he had.</li><li>Users had higher 24-hour blood pressure than controls (132 against 124 mmHg systolic), and half of them had systolic hypertension against 17% of controls.</li><li>In a Danish registry following 1,189 users for about 11 years, users had three times the rate of heart attack, 2.4 times the rate of venous clots, 8.9 times the rate of cardiomyopathy and 3.6 times the rate of heart failure. Their death rate was 2.8 times that of non-users.</li></ul><p>Two blood markers come with catches. NT-proBNP, the heart-strain marker, is pushed down by testosterone: each extra gram of weekly dose went with a 4.3% lower value, so a normal result on gear reassures less than it should. hs-CRP needs two samples about two weeks apart, a result above 10 mg/L should be thrown out and repeated, and exercise raises it in the short term, so do not draw it after a hard session. The checks that actually find heart damage are a home blood-pressure cuff, an ECG and an echocardiogram, which are worth raising with a doctor if you use long term.</p><p class=\"refs-line\">References <a href=\"#ref-4604\">4604</a>, <a href=\"#ref-4528\">4528</a>, <a href=\"#ref-4605\">4605</a>, <a href=\"#ref-4606\">4606</a>, <a href=\"#ref-4607\">4607</a>, <a href=\"#ref-4608\">4608</a>, <a href=\"#ref-4609\">4609</a></p>"
+        },
+        {
+          "heading": "Liver: what training fakes and what it doesn't",
+          "body": "<p>Lifting raises AST and ALT on its own, and they come from muscle as well as liver. GGT and bilirubin do not rise with training, which makes them the tie-breakers.</p><ul><li>In bodybuilders, both on and off steroids, CK, AST and ALT were raised while GGT stayed normal.</li><li>CK in healthy athletes runs far above lab ranges: one study put the athletes' range at 82 to 1,083 U/L for men and 47 to 513 for women.</li><li>Across a year-long steroid cycle study, ALT rose an average of 18.7 U/L.</li></ul><p>Real liver injury from steroids and SARMs usually looks different: it is cholestatic, with bilirubin far higher than the enzymes. In steroid liver injury, bilirubin ran high, and kidney injury followed in those with deep jaundice. In one SARM case, bilirubin passed 30 mg/dL with only slight enzyme rises. In an Australian series of 23 cases, injury began a median of 58 days into use, and blood results took a median of 175 days to normalise. Steroids can also cause peliosis hepatis, blood-filled cysts in the liver. Yellow eyes or skin, dark urine, pale stools or itching mean stop and get seen, whatever the last panel said.</p><p class=\"refs-line\">References <a href=\"#ref-4572\">4572</a>, <a href=\"#ref-4610\">4610</a>, <a href=\"#ref-4611\">4611</a>, <a href=\"#ref-4530\">4530</a>, <a href=\"#ref-4612\">4612</a>, <a href=\"#ref-4613\">4613</a>, <a href=\"#ref-4614\">4614</a>, <a href=\"#ref-4615\">4615</a></p>"
+        },
+        {
+          "heading": "Kidneys: creatinine, cystatin C and eGFR",
+          "body": "<p>The standard kidney number, eGFR, is calculated from creatinine, and creatinine comes from muscle. Active men had higher creatinine than sedentary men (1.04 against 0.95 mg/dL) with the same cystatin C, which muscle mass does not affect. Creatine supplements cause a small, temporary rise in creatinine without changing true filtration, and diets high in protein did not change kidney function across 28 trials. A big lifter's eGFR can therefore look like early kidney disease when the kidneys are fine.</p><p>The fix is to add cystatin C. The 2024 KDIGO kidney guideline says to use creatinine and cystatin C together when cystatin C is available, and names bodybuilding and steroids as situations where creatinine misleads. It also notes that steroid use can affect cystatin C, so neither number is perfect on gear.</p><p>The kidney risk is real underneath the noise. Ten bodybuilders developed a scarring kidney disease, focal segmental glomerulosclerosis, after long steroid use, leaking an average of 10.1 g of protein a day. Long-term steroid users had a lower eGFR on the combined creatinine and cystatin C formula than non-users (91.4 against 104.8). Evidence that growth hormone harms the kidneys in athletes is not conclusive. Cystatin C in the blood and albumin in the urine together give the clearest picture.</p><p class=\"refs-line\">References <a href=\"#ref-4573\">4573</a>, <a href=\"#ref-4616\">4616</a>, <a href=\"#ref-4617\">4617</a>, <a href=\"#ref-4618\">4618</a>, <a href=\"#ref-4619\">4619</a>, <a href=\"#ref-4620\">4620</a>, <a href=\"#ref-4533\">4533</a>, <a href=\"#ref-4621\">4621</a>, <a href=\"#ref-4622\">4622</a></p>"
+        },
+        {
+          "heading": "The urine test",
+          "body": "<p>A urine sample catches kidney damage early, while blood results still look normal. Ask for the <strong>albumin-to-creatinine ratio</strong> (ACR), not just a dipstick.</p><ul><li><strong>What ACR measures.</strong> KDIGO grades albumin in the urine as normal to mildly raised (below 30 mg/g, or 3 mg/mmol), moderately raised (30 to 300 mg/g) or severely raised (above 300 mg/g). A standard dipstick only measures total protein, misses early leakage and does not allow for how concentrated the urine is.</li><li><strong>Use the first urine of the morning, and confirm.</strong> In one study, a first-morning sample found raised albumin in 7.5% of people, close to the 10.0% found by a full 24-hour collection, while random samples flagged 22 to 25%. A raised result needs repeating: diabetes guidelines want two of three samples abnormal over 3 to 6 months.</li><li><strong>Do not test after training.</strong> Exercise within 24 hours, fever, infection, very high blood sugar and very high blood pressure all raise ACR without any kidney damage. Protein after exercise turned up in 18 to 100% of athletes and lasted one to six days. After a marathon, ACR rose from 6.4 to 22 mg/g, and after an ultramarathon from 5.4 to 50.</li><li><strong>Steroid users.</strong> In a small study, bodybuilders on steroids had higher urine albumin and protein ratios than bodybuilders on supplements alone. The scarring kidney disease seen in bodybuilders shows up first as protein in the urine.</li><li><strong>Blood on the dipstick.</strong> Blood in the urine after hard exercise is common and usually clears. If it lasts beyond 24 to 72 hours it needs investigating. A dipstick positive for blood with no red cells under the microscope means myoglobin from muscle breakdown. Weightlifting accounted for 14.8% of 772 exertional rhabdomyolysis cases in one review, with an average CK of 31,481. A high CK alone is not rhabdomyolysis, though: after one hard arm workout, 51 of 203 people passed 10,000 with no change in kidney function.</li><li><strong>Sugar in the urine.</strong> SGLT2 diabetes drugs put 64 to 78 g of glucose a day into the urine by design. Otherwise, glucose in urine means blood sugar is running high. One young bodybuilder on growth hormone and testosterone arrived with a blood glucose of 1,166 mg/dL.</li><li><strong>Hydration.</strong> Colour and specific gravity give a rough guide to hydration. Athletic trainers recommend first-morning colour or specific gravity together with thirst and body weight, because samples later in the day are confounded by what you drank and ate. Specific gravity lags behind when you are losing or regaining fluid quickly, and colour is a field tool, not a lab one.</li><li><strong>Stones.</strong> A high-protein, low-carbohydrate diet raised urine calcium from 160 to 258 mg a day and cut citrate, which protects against stones, from 763 to 449. That study had only ten people.</li></ul><p class=\"refs-line\">References <a href=\"#ref-4620\">4620</a>, <a href=\"#ref-4623\">4623</a>, <a href=\"#ref-4624\">4624</a>, <a href=\"#ref-4625\">4625</a>, <a href=\"#ref-4626\">4626</a>, <a href=\"#ref-4627\">4627</a>, <a href=\"#ref-4533\">4533</a>, <a href=\"#ref-4628\">4628</a>, <a href=\"#ref-4629\">4629</a>, <a href=\"#ref-4630\">4630</a>, <a href=\"#ref-4631\">4631</a>, <a href=\"#ref-4632\">4632</a>, <a href=\"#ref-4502\">4502</a>, <a href=\"#ref-4633\">4633</a>, <a href=\"#ref-4513\">4513</a>, <a href=\"#ref-4634\">4634</a></p>"
+        },
+        {
+          "heading": "Sex hormones: testosterone, SHBG, estradiol, LH and FSH",
+          "body": "<p>On cycle, total testosterone tells you about your dose and when you drew blood, not about your health. The hormones earn their place at baseline, during recovery and when something feels wrong.</p><ul><li><strong>SHBG.</strong> Steroids cut SHBG by 80 to 90%, and it stayed low for 16 weeks after stopping. Calculated free testosterone depends on SHBG, so treat it with caution on gear. Very low HDL, very low SHBG and an unexplained high red cell count are what tell doctors a patient is using steroids, so it is better to say so up front.</li><li><strong>Estradiol: ask for the sensitive test.</strong> Standard estradiol immunoassays read too high in men, by 6 to 74% depending on the assay. At low levels they barely agreed with mass spectrometry, and CRP interfered with them. The Endocrine Society has warned that the low estradiol levels found in men are hard to measure accurately. Ask for an LC-MS/MS (\"sensitive\") estradiol.</li><li><strong>Crashing estradiol has costs.</strong> In men, estradiol above 10 pg/mL with testosterone above 200 ng/dL was generally enough to prevent bone loss, and estrogen deficiency by itself increased body fat and lowered sexual function. On anastrozole 1 mg, estradiol fell from 15 to 12 pg/mL and spine bone density fell. The anastrozole label says to consider bone-density monitoring.</li><li><strong>LH and FSH.</strong> Both drop to near zero on gear, because your brain stops signalling the testes. Their return is the first sign of recovery. Clomiphene raises LH, FSH, testosterone, SHBG and estradiol.</li><li><strong>Prolactin.</strong> It is often blamed for side effects on nandrolone and trenbolone. The human evidence is thin: one small study found it raised in bodybuilders, another found it normal, and there are no human studies of trenbolone and prolactin. Test it if there are symptoms, such as lactation or loss of libido.</li><li><strong>PSA.</strong> The Endocrine Society suggests discussing prostate monitoring with men aged 55 to 69 on testosterone, and from 40 for men at higher risk. It refers men to a urologist after a confirmed rise of more than 1.4 ng/mL in the first year or a confirmed PSA above 4.0. Raloxifene raised PSA by 17% in older men.</li></ul><p class=\"refs-line\">References <a href=\"#ref-4635\">4635</a>, <a href=\"#ref-4571\">4571</a>, <a href=\"#ref-4636\">4636</a>, <a href=\"#ref-4637\">4637</a>, <a href=\"#ref-4638\">4638</a>, <a href=\"#ref-4639\">4639</a>, <a href=\"#ref-4640\">4640</a>, <a href=\"#ref-4641\">4641</a>, <a href=\"#ref-4642\">4642</a>, <a href=\"#ref-4601\">4601</a>, <a href=\"#ref-4643\">4643</a>, <a href=\"#ref-4644\">4644</a>, <a href=\"#ref-4645\">4645</a>, <a href=\"#ref-4582\">4582</a>, <a href=\"#ref-4602\">4602</a></p>"
+        },
+        {
+          "heading": "Thyroid",
+          "body": "<p>Steroids lower the protein that carries thyroid hormone, so total T4 and T3 fall. In one study of bodybuilders, TSH and free T4 stayed normal while the totals dropped. Another found TSH and free T4 fell as well. Test TSH, free T4 and free T3, not the totals, and do not start thyroid hormone because of a low total T4 on cycle.</p><p>Thyroid hormone misuse is common: up to 25% of steroid users also take it, according to the literature review in one case report. Taking T3 produces a recognisable pattern, with T3 very high and both TSH and free T4 suppressed to undetectable. One bodybuilder on liothyronine had sudden paralysis from low potassium. Over the long term, a suppressed TSH (below 0.10) went with 1.61 times the rate of hip fracture and 3.57 times the rate of spine fracture, and an overactive thyroid with more atrial fibrillation and higher death rates. Those figures come from people whose own thyroid was overactive, not from people taking tablets, but the hormone is the same.</p><p class=\"refs-line\">References <a href=\"#ref-4645\">4645</a>, <a href=\"#ref-4646\">4646</a>, <a href=\"#ref-4647\">4647</a>, <a href=\"#ref-4648\">4648</a>, <a href=\"#ref-4649\">4649</a>, <a href=\"#ref-4650\">4650</a></p>"
+        },
+        {
+          "heading": "Glucose, insulin, HbA1c and IGF-1",
+          "body": "<p>Growth hormone and the compounds that release it work against insulin.</p><ul><li><strong>Growth hormone.</strong> Healthy older people given growth hormone were somewhat more likely to develop diabetes and impaired fasting glucose. In athletes, it added about 2.1 kg of lean mass without improving strength. IGF-1 is the marker of how much growth hormone you are exposed to. For comparison, acromegaly is confirmed when IGF-1 passes 1.3 times the upper limit for age, but that is a disease cut-off, not a safe limit.</li><li><strong>Tesamorelin.</strong> Its label says to monitor IGF-1 and check glucose before and during treatment. In its trials, 47% of patients had an IGF-1 more than 2 standard deviations above normal.</li><li><strong>MK-677.</strong> Over a year, fasting glucose rose an average of 0.3 mmol/L, insulin sensitivity fell and cortisol rose. In another trial, fasting glucose went from 5.4 to 6.8 mmol/L within 4 weeks while IGF-1 rose from 141 to 265. A third found fasting glucose unchanged but the glucose tolerance test worse, so fasting glucose alone can miss the effect. Fasting insulin adds the missing half.</li><li><strong>HbA1c needs care.</strong> It reflects the roughly 120-day life of a red cell. Diabetes guidelines say to use plasma glucose instead after blood loss, transfusion or red cell breakdown. Iron deficiency raises HbA1c by about 0.66 percentage points, and iron depletion in repeat donors nudged it up as well. Fructosamine is the alternative when red cells are unreliable.</li><li><strong>Insulin.</strong> The risk is low blood sugar, not high. Bodybuilders have been hospitalised in hypoglycemic comas, one after injecting 70 units of short-acting insulin. IGF-1 can cause profound hypoglycemia too.</li><li><strong>GLP-1 drugs.</strong> Their labels report amylase and lipase rising 20 to 39% without pancreatitis, with the meaning unknown in the absence of symptoms, so lipase is a test for abdominal pain, not a routine one. They say to check kidney function if vomiting or diarrhea could dehydrate you. Gallstones were reported in 1.6% on semaglutide against 0.7% on placebo.</li></ul><p class=\"refs-line\">References <a href=\"#ref-4651\">4651</a>, <a href=\"#ref-4545\">4545</a>, <a href=\"#ref-4652\">4652</a>, <a href=\"#ref-4653\">4653</a>, <a href=\"#ref-4546\">4546</a>, <a href=\"#ref-4654\">4654</a>, <a href=\"#ref-4655\">4655</a>, <a href=\"#ref-4656\">4656</a>, <a href=\"#ref-4657\">4657</a>, <a href=\"#ref-4658\">4658</a>, <a href=\"#ref-4659\">4659</a>, <a href=\"#ref-4660\">4660</a>, <a href=\"#ref-4661\">4661</a>, <a href=\"#ref-4662\">4662</a>, <a href=\"#ref-4663\">4663</a>, <a href=\"#ref-4664\">4664</a></p>"
+        },
+        {
+          "heading": "Electrolytes: potassium, sodium and magnesium",
+          "body": "<p>Several common compounds move potassium, and potassium that is too low or too high stops the heart.</p><ul><li><strong>Insulin</strong> pushes potassium into the cells. Its label warns that untreated low potassium can cause breathing paralysis, dangerous heart rhythms and death.</li><li><strong>Clenbuterol</strong> caused low potassium, high blood sugar, raised troponin and raised CK in poison-centre reports, with effects lasting more than 24 hours and heart muscle injury in two patients. Troponin reached 4.71 ng/mL (normal below 0.04) in one man. In an outbreak of clenbuterol-contaminated heroin, lactate rose too, and 6 of 34 patients had heart muscle injury.</li><li><strong>Diuretics</strong> go both ways. A bodybuilder on triamterene and hydrochlorothiazide reached a potassium of 1.8 mmol/L with dangerous heart-rhythm changes. Another, on furosemide and amiloride plus potassium supplements, reached 6.7 and had a heart attack.</li><li><strong>Spironolactone's</strong> label says to check potassium within a week of starting or changing the dose, and warns of low sodium, magnesium and calcium and high glucose. Telmisartan and similar blood-pressure drugs can raise potassium and creatinine, especially in combination.</li></ul><p>The hydration guide covers fluid and sodium in detail.</p><p class=\"refs-line\">References <a href=\"#ref-4665\">4665</a>, <a href=\"#ref-4550\">4550</a>, <a href=\"#ref-4666\">4666</a>, <a href=\"#ref-4667\">4667</a>, <a href=\"#ref-4536\">4536</a>, <a href=\"#ref-4539\">4539</a>, <a href=\"#ref-4668\">4668</a>, <a href=\"#ref-4669\">4669</a></p>"
+        },
+        {
+          "heading": "Coming off: recovery and fertility",
+          "body": "<p>Steroids switch off sperm production as well as testosterone, and both can be slow to come back.</p><ul><li>In the Dutch HAARLEM study, 77% of men had a total sperm count below 40 million during use. A year after stopping, 11% still had low testosterone and 34% still had a sperm count below 40 million.</li><li>In another study, LH took about 10.7 months to recover and sperm output about 14.1 months, with full recovery taking 6 to 18 months.</li><li>Among former users an average of 2.5 years off, 27.2% had testosterone below the lower reference limit (12.1 nmol/L). In another group, some men were still below 200 ng/dL 3 to 26 months after stopping.</li><li>In a retrospective study of 79 recreational bodybuilders, 87.5% of those given clomiphene plus hCG had normal semen at 12 months, against 69.2% on clomiphene alone and 58.6% with no treatment. It was not randomised.</li></ul><p>Semen analysis is a separate test from blood work. The WHO reference data put the 5th centile at 16 million sperm per mL, 30% progressive motility and 4% normal forms, and the authors say these are not a dividing line between fertile and infertile men. To track recovery, repeat LH, FSH, total testosterone, SHBG, estradiol and a semen analysis after stopping, and keep repeating until they are back near your baseline.</p><p class=\"refs-line\">References <a href=\"#ref-4670\">4670</a>, <a href=\"#ref-4671\">4671</a>, <a href=\"#ref-4672\">4672</a>, <a href=\"#ref-4673\">4673</a>, <a href=\"#ref-4674\">4674</a>, <a href=\"#ref-4675\">4675</a></p>"
+        },
+        {
+          "heading": "Which markers for which compounds",
+          "body": "<p><strong>Core panel for any enhanced athlete:</strong> full blood count; lipid panel with ApoB; liver panel with GGT and bilirubin; creatinine with cystatin C; sodium and potassium; fasting glucose and HbA1c; total testosterone, SHBG, sensitive estradiol, LH and FSH; TSH and free T4; urine albumin-to-creatinine ratio; Lp(a) once; and blood pressure.</p><p>Add to the core panel by compound class:</p><ul><li><strong>Injectable steroids:</strong> hematocrit first, then HDL, ApoB and blood pressure. Ferritin if you donate or bleed. Prolactin if there are symptoms. PSA by age.</li><li><strong>Oral steroids:</strong> GGT and bilirubin, and HDL.</li><li><strong>SARMs:</strong> HDL, liver panel with bilirubin, and LH, FSH and testosterone.</li><li><strong>Growth hormone, MK-677 and GH peptides:</strong> IGF-1, fasting glucose and fasting insulin, and HbA1c.</li><li><strong>GLP-1 drugs:</strong> creatinine and electrolytes if vomiting or diarrhea, and HbA1c. Lipase only for abdominal pain.</li><li><strong>Insulin:</strong> glucose and potassium.</li><li><strong>Thyroid hormone:</strong> TSH, free T3, free T4 and potassium.</li><li><strong>Clenbuterol:</strong> potassium and glucose. Chest pain means an emergency department and troponin, not a home panel.</li><li><strong>Diuretics, spironolactone and blood-pressure drugs:</strong> sodium, potassium, magnesium and creatinine.</li><li><strong>Aromatase inhibitors:</strong> sensitive estradiol and lipids, and bone density with long use.</li><li><strong>Recovery (SERMs, hCG):</strong> LH, FSH, testosterone, estradiol, SHBG and semen analysis.</li></ul><p>Each compound page in the codex has a Monitoring section with the markers for that compound and the reasons.</p><p class=\"refs-line\">References <a href=\"#ref-4582\">4582</a>, <a href=\"#ref-4620\">4620</a>, <a href=\"#ref-4598\">4598</a>, <a href=\"#ref-4601\">4601</a>, <a href=\"#ref-4653\">4653</a>, <a href=\"#ref-4663\">4663</a>, <a href=\"#ref-4668\">4668</a></p>"
+        },
+        {
+          "heading": "How often to test",
+          "body": "<p>The only published schedule is for testosterone replacement: testosterone and hematocrit at 3 to 6 months, at 12 months and then yearly. No guideline covers supraphysiological use, so the schedule coaches use is practice, not evidence:</p><ul><li>a baseline before the first cycle, with a semen analysis;</li><li>four to six weeks into a cycle, once levels are stable, and again after any big change in compounds or doses;</li><li>near the end of the cycle;</li><li>after stopping, repeated until your own hormones and sperm count return;</li><li>at least yearly on a cruise or on replacement, with hematocrit more often if it runs high.</li></ul><p>Draw each panel the same way, as the section on drawing blood sets out, or the schedule is wasted.</p><p class=\"refs-line\">References <a href=\"#ref-4582\">4582</a>, <a href=\"#ref-4575\">4575</a></p>"
+        },
+        {
+          "heading": "Reading results, and when not to wait",
+          "body": "<p>Compare each result with your own baseline first and the lab range second. One odd number is a reason to repeat it under good conditions, not to change everything. The codex does not give target ranges or tell you what to do about a result. What a number means depends on you, the lab and the method, several of these markers are routinely misread in trained people, and acting on a result is a medical decision. Take the panel to a doctor and tell them what you take, because the results will usually show it anyway.</p><p><strong>Get emergency help, without waiting for a panel, if you have:</strong></p><ul><li>chest pain or a racing heart, especially on clenbuterol or thyroid hormone;</li><li>weakness spreading to paralysis, a sign of a dangerous potassium level;</li><li>yellow eyes or skin, dark urine or pale stools;</li><li>urine the colour of cola with severe muscle pain after training;</li><li>confusion, sweating or collapse on insulin.</li></ul><p><strong>Access.</strong> Direct-to-consumer lab testing is widely available, and some countries and states restrict it. Where it is restricted, use a provider that operates lawfully where you live, or go through a clinician. Do not give a laboratory a false address.</p><p class=\"refs-line\">References <a href=\"#ref-4571\">4571</a>, <a href=\"#ref-4576\">4576</a>, <a href=\"#ref-4665\">4665</a>, <a href=\"#ref-4536\">4536</a>, <a href=\"#ref-4629\">4629</a></p>"
+        }
+      ],
+      "related": [
+        "testosterone",
+        "growth-hormone",
+        "mk-677",
+        "anastrozole",
+        "clomiphene",
+        "clenbuterol",
+        "semaglutide",
+        "hydration-and-electrolytes"
       ]
     },
     {
@@ -142,6 +464,111 @@
   );
 
   Object.assign(A.references, {
+    4571: "Anawalt BD et al. Diagnosis and Management of Anabolic Androgenic Steroid Use. J Clin Endocrinol Metab 2019;104(7):2490-2500. PMID 30753550.",
+    4572: "Pettersson J et al. Muscular exercise can cause highly pathological liver function tests in healthy men. Br J Clin Pharmacol 2008;65(2):253-9. PMID 17764474.",
+    4573: "Baxmann AC et al. Influence of muscle mass and physical activity on serum and urinary creatinine and serum cystatin C. Clin J Am Soc Nephrol 2008;3(2):348-54. PMID 18235143.",
+    4574: "Itkonen O et al. The European biological variation study (EuBIVAS): Biological variation data for testosterone, follicle stimulating hormone, prolactin, luteinizing hormone and dehydroepiandrosterone sulfate in men. Clin Chim Acta 2024;555:117806. PMID 38341016.",
+    4575: "Pedlar CR et al. Blood Biomarker Profiling and Monitoring for High-Performance Physiology and Nutrition: Current Perspectives, Limitations and Recommendations. Sports Med 2019;49(Suppl 2):185-198. PMID 31691931.",
+    4576: "Fraser CG et al. Reference change values. Clin Chem Lab Med 2011;50(5):807-12. PMID 21958344.",
+    4577: "Nosaka K et al. Variability in serum creatine kinase response after eccentric exercise of the elbow flexors. Int J Sports Med 1996;17(2):120-7. PMID 8833714.",
+    4578: "Costill DL et al. Muscle water and electrolytes following varied levels of dehydration in man. J Appl Physiol 1976;40(1):6-11. PMID 1248983.",
+    4579: "Harrison MH et al. Effects on thermal stress and exercise on blood volume in humans. Physiol Rev 1985;65(1):149-209. PMID 3880897.",
+    4580: "Lippi G et al. The influence of the tourniquet time on hematological testing for antidoping purposes. Int J Sports Med 2006;27(5):359-62. PMID 16729374.",
+    4581: "Brambilla DJ et al. The effect of diurnal variation on clinical measurement of serum testosterone and other sex hormone levels in men. J Clin Endocrinol Metab 2009;94(3):907-13. PMID 19088162.",
+    4582: "Bhasin S et al. Testosterone Therapy in Men With Hypogonadism: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab 2018;103(5):1715-1744. PMID 29562364.",
+    4583: "Nordestgaard BG et al. Fasting is not routinely required for determination of a lipid profile: clinical and laboratory implications including flagging at desirable concentration cut-points-a joint consensus statement from the European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine. Eur Heart J 2016;37(25):1944-58. PMID 27122601.",
+    4584: "Li D et al. Association of Biotin Ingestion With Performance of Hormone and Nonhormone Assays in Healthy Adults. JAMA 2017;318(12):1150-1160. PMID 28973622.",
+    4585: "US Food and Drug Administration. Testing for Biotin Interference in In Vitro Diagnostic Devices. Guidance for industry and FDA staff. https://www.fda.gov/media/127915/download",
+    4586: "Stieglitz HM et al. Suspected Testosterone-Producing Tumor in a Patient Taking Biotin Supplements. J Endocr Soc 2018;2(6):563-569. PMID 29942920.",
+    4587: "Kiss JE et al. Oral iron supplementation after blood donation: a randomized clinical trial. JAMA 2015;313(6):575-83. PMID 25668261.",
+    4588: "Coviello AD et al. Effects of graded doses of testosterone on erythropoiesis in healthy young and older men. J Clin Endocrinol Metab 2008;93(3):914-9. PMID 18160461.",
+    4589: "Calof OM et al. Adverse events associated with testosterone replacement in middle-aged and older men: a meta-analysis of randomized, placebo-controlled trials. J Gerontol A Biol Sci Med Sci 2005;60(11):1451-7. PMID 16339333.",
+    4590: "Ory J et al. Secondary Polycythemia in Men Receiving Testosterone Therapy Increases Risk of Major Adverse Cardiovascular Events and Venous Thromboembolism in the First Year of Therapy. J Urol 2022;207(6):1295-1301. PMID 35050717.",
+    4591: "Martinez C et al. Testosterone treatment and risk of venous thromboembolism: population based case-control study. BMJ 2016;355:i5968. PMID 27903495.",
+    4592: "Chin-Yee B et al. Blood donation and testosterone replacement therapy. Transfusion 2017;57(3):578-581. PMID 28150363.",
+    4593: "Cable RG et al. Iron deficiency in blood donors: the REDS-II Donor Iron Status Evaluation (RISE) study. Transfusion 2012;52(4):702-11. PMID 22023513.",
+    4594: "Artz AS et al. Markers of Iron Flux during Testosterone-Mediated Erythropoiesis in Older Men with Unexplained or Iron-Deficiency Anemia. J Clin Endocrinol Metab 2020;105(11):3396-403. PMID 32785689.",
+    4595: "Hartgens F et al. Effects of androgenic-anabolic steroids on apolipoproteins and lipoprotein (a). Br J Sports Med 2004;38(3):253-9. PMID 15155420.",
+    4596: "Thompson PD et al. Contrasting effects of testosterone and stanozolol on serum lipoprotein levels. JAMA 1989;261(8):1165-8. PMID 2915439.",
+    4597: "Basaria S et al. The safety, pharmacokinetics, and effects of LGD-4033, a novel nonsteroidal oral, selective androgen receptor modulator, in healthy young men. J Gerontol A Biol Sci Med Sci 2013;68(1):87-95. PMID 22459616.",
+    4598: "Mach F et al. 2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk. Eur Heart J 2020;41(1):111-188. PMID 31504418.",
+    4599: "Sniderman AD et al. Apolipoprotein B Particles and Cardiovascular Disease: A Narrative Review. JAMA Cardiol 2019;4(12):1287-1295. PMID 31642874.",
+    4600: "Kronenberg F et al. Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement. Eur Heart J 2022;43(39):3925-3946. PMID 36036785.",
+    4601: "Anastrozole tablets prescribing information. Accord Healthcare. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03586c40-eb32-45c5-beb7-6762a6b78790",
+    4602: "Duschek EJ et al. Effects of raloxifene on gonadotrophins, sex hormones, bone turnover and lipids in healthy elderly men. Eur J Endocrinol 2004;150(4):539-46. PMID 15080785.",
+    4603: "Nóvoa FJ et al. Effects of tamoxifen on lipid profile and coagulation parameters in male patients with pubertal gynecomastia. Horm Res 2002;57(5-6):187-91. PMID 12053091.",
+    4604: "Baggish AL et al. Cardiovascular Toxicity of Illicit Anabolic-Androgenic Steroid Use. Circulation 2017;135(21):1991-2002. PMID 28533317.",
+    4605: "Windfeld-Mathiasen J et al. Cardiovascular Disease in Anabolic Androgenic Steroid Users. Circulation 2025;151(12):828-834. PMID 39945117.",
+    4606: "Windfeld-Mathiasen J et al. Mortality Among Users of Anabolic Steroids. JAMA 2024;331(14):1229-1230. PMID 38483396.",
+    4607: "Bachmann KN et al. Effect of Testosterone on Natriuretic Peptide Levels. J Am Coll Cardiol 2019;73(11):1288-1296. PMID 30898204.",
+    4608: "Pearson TA et al. Markers of inflammation and cardiovascular disease: application to clinical and public health practice: A statement for healthcare professionals from the Centers for Disease Control and Prevention and the American Heart Association. Circulation 2003;107(3):499-511. PMID 12551878.",
+    4609: "Kasapis C et al. The effects of physical activity on serum C-reactive protein and inflammatory markers: a systematic review. J Am Coll Cardiol 2005;45(10):1563-9. PMID 15893167.",
+    4610: "Dickerman RD et al. Anabolic steroid-induced hepatotoxicity: is it overstated?. Clin J Sport Med 1999;9(1):34-9. PMID 10336050.",
+    4611: "Mougios V et al. Reference intervals for serum creatine kinase in athletes. Br J Sports Med 2007;41(10):674-8. PMID 17526622.",
+    4612: "Robles-Diaz M et al. Distinct phenotype of hepatotoxicity associated with illicit use of anabolic androgenic steroids. Aliment Pharmacol Ther 2015;41(1):116-25. PMID 25394890.",
+    4613: "Mertens JE et al. Liver Injury after Selective Androgen Receptor Modulator Intake: A Case Report and Review of the Literature. Z Gastroenterol 2024;62(6):935-943. PMID 37871633.",
+    4614: "Nash E et al. Drug-induced liver injury from selective androgen receptor modulators, anabolic-androgenic steroids and bodybuilding supplements in Australia. Aliment Pharmacol Ther 2024;59(8):953-961. PMID 38372012.",
+    4615: "Cabasso A et al. Peliosis hepatis in a young adult bodybuilder. Med Sci Sports Exerc 1994;26(1):2-4. PMID 8133732.",
+    4616: "Naeini EK et al. Effect of creatine supplementation on kidney function: a systematic review and meta-analysis. BMC Nephrol 2025;26(1):622. PMID 41199218.",
+    4617: "de Souza E Silva A et al. Effects of Creatine Supplementation on Renal Function: A Systematic Review and Meta-Analysis. J Ren Nutr 2019;29(6):480-489. PMID 31375416.",
+    4618: "Devries MC et al. Changes in Kidney Function Do Not Differ between Healthy Adults Consuming Higher- Compared with Lower- or Normal-Protein Diets: A Systematic Review and Meta-Analysis. J Nutr 2018;148(11):1760-1775. PMID 30383278.",
+    4619: "Antonio J et al. A High Protein Diet Has No Harmful Effects: A One-Year Crossover Study in Resistance-Trained Males. J Nutr Metab 2016;2016:9104792. PMID 27807480.",
+    4620: "Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int 2024;105(4S):S117-S314. PMID 38490803.",
+    4621: "Hudson JI et al. Glomerular Filtration Rate and Supraphysiologic-Dose Anabolic-Androgenic Steroid Use: A Cross-sectional Cohort Study. Am J Kidney Dis 2020;76(1):152-155. PMID 32362416.",
+    4622: "Davani-Davari D et al. The potential effects of anabolic-androgenic steroids and growth hormone as commonly used sport supplements on the kidney: a systematic review. BMC Nephrol 2019;20(1):198. PMID 31151420.",
+    4623: "Witte EC et al. First morning voids are more reliable than spot urine samples to assess microalbuminuria. J Am Soc Nephrol 2009;20(2):436-43. PMID 19092125.",
+    4624: "American Diabetes Association Professional Practice Committee. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2026. Diabetes Care 2026;49(Suppl 1):S246-S260. PMID 41358881.",
+    4625: "Shephard RJ et al. Exercise proteinuria and hematuria: current knowledge and future directions. J Sports Med Phys Fitness 2016;56(9):1060-76. PMID 25854772.",
+    4626: "Wołyniec W et al. Factors influencing post-exercise proteinuria after marathon and ultramarathon races. Biol Sport 2020;37(1):33-40. PMID 32205908.",
+    4627: "Ozkurt S et al. Assessment of Renal Function of Bodybuilders Using Anabolic Androgenic Steroids and Diet Supplements. Cureus 2023;15(8):e43058. PMID 37680426.",
+    4628: "Holmes FC et al. Renal injury in sport. Curr Sports Med Rep 2003;2(2):103-9. PMID 12831667.",
+    4629: "Bäcker HC et al. Exertional Rhabdomyolysis in Athletes: Systematic Review and Current Perspectives. Clin J Sport Med 2023;33(2):187-194. PMID 36877581.",
+    4630: "Clarkson PM et al. Serum creatine kinase levels and renal function measures in exertional muscle damage. Med Sci Sports Exerc 2006;38(4):623-7. PMID 16679975.",
+    4631: "Jardiance (empagliflozin) prescribing information. Boehringer Ingelheim. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565",
+    4632: "Geraci MJ et al. New onset diabetes associated with bovine growth hormone and testosterone abuse in a young body builder. Hum Exp Toxicol 2011;30(12):2007-12. PMID 21558143.",
+    4633: "Popowski LA et al. Blood and urinary measures of hydration status during progressive acute dehydration. Med Sci Sports Exerc 2001;33(5):747-53. PMID 11323543.",
+    4634: "Reddy ST et al. Effect of low-carbohydrate high-protein diets on acid-base balance, stone-forming propensity, and calcium metabolism. Am J Kidney Dis 2002;40(2):265-74. PMID 12148098.",
+    4635: "Ruokonen A et al. Response of serum testosterone and its precursor steroids, SHBG and CBG to anabolic steroid and testosterone self-administration in man. J Steroid Biochem 1985;23(1):33-8. PMID 3160892.",
+    4636: "Handelsman DJ et al. Performance of direct estradiol immunoassays with human male serum samples. Clin Chem 2014;60(3):510-7. PMID 24334824.",
+    4637: "Huhtaniemi IT et al. Comparison of serum testosterone and estradiol measurements in 3174 European men using platform immunoassay and mass spectrometry; relevance for the diagnostics in aging men. Eur J Endocrinol 2012;166(6):983-91. PMID 22423144.",
+    4638: "Ohlsson C et al. Comparisons of immunoassay and mass spectrometry measurements of serum estradiol levels and their influence on clinical association studies in men. J Clin Endocrinol Metab 2013;98(6):E1097-102. PMID 23633197.",
+    4639: "Rosner W et al. Challenges to the measurement of estradiol: an endocrine society position statement. J Clin Endocrinol Metab 2013;98(4):1376-87. PMID 23463657.",
+    4640: "Finkelstein JS et al. Gonadal steroid-dependent effects on bone turnover and bone mineral density in men. J Clin Invest 2016;126(3):1114-25. PMID 26901812.",
+    4641: "Finkelstein JS et al. Gonadal steroids and body composition, strength, and sexual function in men. N Engl J Med 2013;369(11):1011-22. PMID 24024838.",
+    4642: "Burnett-Bowie SA et al. Effects of aromatase inhibition on bone mineral density and bone turnover in older men with low testosterone levels. J Clin Endocrinol Metab 2009;94(12):4785-92. PMID 19820017.",
+    4643: "Huijben M et al. Clomiphene citrate for men with hypogonadism: a systematic review and meta-analysis. Andrology 2022;10(3):451-469. PMID 34933414.",
+    4644: "Qasim Ali L et al. A hormonal side effect of anabolic steroids among a sample of Baghdad male bodybuilders. Steroids 2024;209:109465. PMID 38945388.",
+    4645: "Deyssig R et al. Ingestion of androgenic-anabolic steroids induces mild thyroidal impairment in male body builders. J Clin Endocrinol Metab 1993;76(4):1069-71. PMID 8473383.",
+    4646: "Alèn M et al. Androgenic-anabolic steroid effects on serum thyroid, pituitary and steroid hormones in athletes. Am J Sports Med 1987;15(4):357-61. PMID 3661817.",
+    4647: "van Bokhorst QNE et al. A 29-year-old Bodybuilder with Liothyronine-induced Thyrotoxic Hypokalaemic Periodic Paralysis. Eur J Case Rep Intern Med 2021;8(3):002362. PMID 33869098.",
+    4648: "Warner BE et al. Delayed diagnosis of T3 supplementation in a bodybuilder presenting with tachycardia and features of sepsis. BMJ Case Rep 2020;13(1). PMID 31937628.",
+    4649: "Blum MR et al. Subclinical thyroid dysfunction and fracture risk: a meta-analysis. JAMA 2015;313(20):2055-65. PMID 26010634.",
+    4650: "Collet TH et al. Subclinical hyperthyroidism and the risk of coronary heart disease and mortality. Arch Intern Med 2012;172(10):799-809. PMID 22529182.",
+    4651: "Liu H et al. Systematic review: the safety and efficacy of growth hormone in the healthy elderly. Ann Intern Med 2007;146(2):104-15. PMID 17227934.",
+    4652: "Giustina A et al. Consensus on criteria for acromegaly diagnosis and remission. Pituitary 2024;27(1):7-22. PMID 37923946.",
+    4653: "Egrifta SV (tesamorelin) prescribing information. Theratechnologies. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d783378-b02d-4f19-99dd-0fc91a042224",
+    4654: "Chapman IM et al. Stimulation of the growth hormone (GH)-insulin-like growth factor I axis by daily oral administration of a GH secretogogue (MK-677) in healthy elderly subjects. J Clin Endocrinol Metab 1996;81(12):4249-57. PMID 8954023.",
+    4655: "Svensson J et al. Two-month treatment of obese subjects with the oral growth hormone (GH) secretagogue MK-677 increases GH secretion, fat-free mass, and energy expenditure. J Clin Endocrinol Metab 1998;83(2):362-9. PMID 9467542.",
+    4656: "American Diabetes Association Professional Practice Committee. 2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025. Diabetes Care 2025;48(Suppl 1):S27-S49. PMID 39651986.",
+    4657: "Souza EMC et al. Interference of iron deficiency in glycated hemoglobin testing and its clinical implications: a systematic review and meta-analysis. Biochem Med (Zagreb) 2026;36(3):030503. PMID 42828220.",
+    4658: "Jheng JH et al. HbA1c interpretation in repeat whole-blood donors: cumulative donation and iron depletion. Lab Med 2026;57(6). PMID 43125561.",
+    4659: "Danese E et al. Advantages and pitfalls of fructosamine and glycated albumin in the diagnosis and treatment of diabetes. J Diabetes Sci Technol 2015;9(2):169-76. PMID 25591856.",
+    4660: "Konrad C et al. [Insulin as an anabolic: hypoglycemia in the bodybuilding world]. Anasthesiol Intensivmed Notfallmed Schmerzther 1998;33(7):461-3. PMID 9728265.",
+    4661: "Heidet M et al. Severe Hypoglycemia Due to Cryptic Insulin Use in a Bodybuilder. J Emerg Med 2019;56(3):279-281. PMID 30527564.",
+    4662: "Holt RI et al. Growth hormone, IGF-I and insulin and their abuse in sport. Br J Pharmacol 2008;154(3):542-56. PMID 18376417.",
+    4663: "Zepbound (tirzepatide) injection prescribing information. Eli Lilly and Company. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
+    4664: "Wegovy (semaglutide) injection prescribing information. Novo Nordisk. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f5e548d0-cc79-4c34-a3f5-e20a5b8b6564",
+    4665: "Humulin R (insulin human) prescribing information. Eli Lilly and Company. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b519bd83-038c-4ec5-a231-a51ec5cc291f",
+    4666: "Huckins DS et al. Myocardial ischemia associated with clenbuterol abuse: report of two cases. J Emerg Med 2013;44(2):444-9. PMID 22633759.",
+    4667: "Hoffman RS et al. A descriptive study of an outbreak of clenbuterol-containing heroin. Ann Emerg Med 2008;52(5):548-53. PMID 18501476.",
+    4668: "Aldactone (spironolactone) prescribing information. Pfizer. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc",
+    4669: "Telmisartan tablets prescribing information. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09d31eee-cd22-4918-a889-3eb4d2969525",
+    4670: "Smit DL et al. Disruption and recovery of testicular function during and after androgen abuse: the HAARLEM study. Hum Reprod 2021;36(4):880-890. PMID 33550376.",
+    4671: "Shankara-Narayana N et al. Rate and Extent of Recovery from Reproductive and Cardiac Dysfunction Due to Androgen Abuse in Men. J Clin Endocrinol Metab 2020;105(6). PMID 32030409.",
+    4672: "Rasmussen JJ et al. Former Abusers of Anabolic Androgenic Steroids Exhibit Decreased Testosterone Levels and Hypogonadal Symptoms Years after Cessation: A Case-Control Study. PLoS One 2016;11(8):e0161208. PMID 27532478.",
+    4673: "Kanayama G et al. Prolonged hypogonadism in males following withdrawal from anabolic-androgenic steroids: an under-recognized problem. Addiction 2015;110(5):823-31. PMID 25598171.",
+    4674: "İbis MA et al. Post-cycle therapy after short-term anabolic-androgenic steroid use: comparative outcomes in recreational bodybuilders. BJU Int 2026;137(1):154-165. PMID 41147237.",
+    4675: "Campbell MJ et al. Distribution of semen examination results 2020 - A follow up of data collated for the WHO semen analysis manual 2010. Andrology 2021;9(3):817-822. PMID 33528873.",
     4501: "Thomas DT, Erdman KA, Burke LM. American College of Sports Medicine Joint Position Statement. Nutrition and Athletic Performance. Med Sci Sports Exerc 2016;48(3):543-68. PMID 26891166.",
     4502: "McDermott BP et al. National Athletic Trainers' Association Position Statement: Fluid Replacement for the Physically Active. J Athl Train 2017;52(9):877-895. PMID 28985128.",
     4503: "Godek SF, Bartolozzi AR, Godek JJ. Sweat rate and fluid turnover in American football players compared with runners in a hot and humid environment. Br J Sports Med 2005;39(4):205-11. PMID 15793087.",
