@@ -12,7 +12,7 @@ The primary reader is a self-experimenter who is already using a peptide, anabol
 
 ## Product Purpose
 
-Atlas Codex is an open reference library of peptides and research compounds: 245 compound entries and 8 guides. Each entry covers what the compound is, its structure, its mechanism and receptor activity, a risk grid graded by evidence, the human clinical record, pharmacokinetics, monitoring and references. Success means a reader leaves knowing what the evidence supports, how strong that evidence is, and what to watch for, without having been told what to do.
+Atlas Codex is an open reference library of peptides and research compounds: 245 compound entries and 10 guides. Each entry covers what the compound is, its structure, its mechanism and receptor activity, a risk grid graded by evidence, the human clinical record, pharmacokinetics, monitoring and references. Success means a reader leaves knowing what the evidence supports, how strong that evidence is, and what to watch for, without having been told what to do.
 
 ## Positioning
 
@@ -24,7 +24,7 @@ It sits in the same space as Tanner Tattered's FAQ and 1MinAnabolics' Maximum Ph
 - **Every claim still graded, and the record still outranks the creators.** The evidence grade sits beside the claim it belongs to, and the strength of a reported figure is derived from how many independent sources report it rather than asserted. Where a creator's view and the published record disagree, the record is what the record section says; the disagreement is named rather than resolved by deletion.
 - **A simple view first, the full record one press away** (owner's decision, 2026-12-21). Every compound page opens on a plain-language view: what it is used for, what the record shows and how strongly, what it won't do, how people run it, what to watch, and the stacks it sits in. It is assembled from the record, plus hand-written lines in `js/simple.js` that are filled a compound at a time, and it never says more than the full record: each claim keeps its evidence grade beside it, each reported dose keeps its named source and confidence grade, and every section links through to its part of the full record. A reader's choice of view is remembered in their browser, and print always takes the full record.
 - **The same structure on every compound.** Each entry has the same sections (profile scores, risk grid, mechanism, trials, PK, dosing, monitoring), so compounds can be compared side by side.
-- **A broader, curated catalog.** 245 compound entries and 8 guides. It covers compounds the others skip and leaves out ones that don't belong. Its overlap with Tanner's list is expected to shrink.
+- **A broader, curated catalog.** 245 compound entries and 10 guides. It covers compounds the others skip and leaves out ones that don't belong. Its overlap with Tanner's list is expected to shrink.
 
 ## Operating Context
 
@@ -57,7 +57,7 @@ It sits in the same space as Tanner Tattered's FAQ and 1MinAnabolics' Maximum Ph
 
 ## Evidence on Hand
 
-- 245 compound entries and 8 guides, carrying 1,527 PubMed-linked and primary-source references, PubChem structure images, 15 stacks, and dosing, PK and monitoring data.
+- 245 compound entries and 10 guides, carrying 1,694 PubMed-linked and primary-source references, PubChem structure images, 15 stacks, and dosing, PK and monitoring data.
 - Creator images in `img/creator-*.{png,webp}`, used with permission, and the Half Nattys logo in `img/halfnattys.png`.
 - Absences: no user testimonials, no community size, no traffic or usage numbers, and no clinician or expert review of entries. Future work must not invent any of these.
 
