@@ -644,7 +644,24 @@
         4828,
         4829,
         4830,
-        4831],
+        4831,
+        4832,
+        4833,
+        4834,
+        4835,
+        4836,
+        4837,
+        4838,
+        4839,
+        4840,
+        4841,
+        4842,
+        4843,
+        4844,
+        4845,
+        4846,
+        4847,
+        4848],
       "simple": [
         {
           "heading": "The short version",
@@ -683,13 +700,15 @@
         {
           "heading": "Add-ons and the 19-nors",
           "points": [
-            "Masteron and primobolan add androgen without estrogen; on a low testosterone base estradiol can crash.",
-            "Running both does the same job twice.",
+            "Masteron, primobolan and EQ all add androgen with little estrogen, which is what makes a higher testosterone base tolerable.",
+            "Which of the three suits you is individual, and no trial separates them. Run one at a time.",
+            "EQ is widely reported to pull estradiol down. The mechanism behind that is a lead, not a measured fact.",
+            "Running two of them does the same job twice.",
             "The prolactin and \"deca dick\" claims about nandrolone and tren are weakly supported.",
             "Tren with nandrolone stacks two poorly understood drugs with no shown benefit."
           ],
           "to": "part-6",
-          "more": "Masteron and primobolan"
+          "more": "The secondary compounds"
         },
         {
           "heading": "The heart keeps the score",
@@ -775,8 +794,8 @@
           "body": "<p>The rule against stacking two orals is near universal among careful coaches, and it is worth being honest about where it comes from. No study has compared one oral with two. The rule rests on mechanism and on what the case reports show.</p><ul><li>Two alkylated orals use the same route through the liver and cause the same cholestatic injury. Their load adds; nothing suggests their benefit does.</li><li>Both flatten HDL. There is no second compound to offset the first.</li><li>In an Australian series of 23 liver-injury cases involving 40 drugs, taking several agents at once was common, one patient needed a transplant, and liver tests took a median of 175 days to return to normal.</li><li>One case: oxymetholone added to testosterone pushed bilirubin to 24.6 mg/dL within a month.</li></ul><p>The same logic covers an oral steroid with an oral SARM, which has its own liver-injury case reports (see the SARM section).</p><p><strong>The codex's position.</strong> Do not run two orals at once, and do not pair an oral steroid with an oral SARM. If an oral is used, the careful version is one compound, for a short run, with liver tests and lipids checked before and after.</p><p class=\"coach-view\"><strong>Coach view.</strong> Irons names Anadrol and \"a bunch of different orals\", along with tren and heavy GH, as the things that push bloodwork bad enough to force a break. Across his Q&amp;A archive he says he does not use or recommend orals at all, and when asked about rotating orals every two weeks he called it possible but unnecessary. Neither coach was found stating the two-oral rule in so many words; it is the codex's position.</p><p class=\"refs-line\">References <a href=\"#ref-4614\">4614</a>, <a href=\"#ref-4696\">4696</a>, <a href=\"#ref-4595\">4595</a>, <a href=\"#ref-4678\">4678</a>, <a href=\"#ref-4824\">4824</a></p>"
         },
         {
-          "heading": "Masteron and primobolan: the DHT add-ons",
-          "body": "<p>Masteron and primobolan are derived from DHT and do not turn into estradiol. That is why they get added: they bring more androgen without more estrogen. It is also their main trap.</p><ul><li><strong>Estradiol can crash.</strong> If the testosterone base is low and a non-aromatizing compound carries the stack, estradiol can fall too far, and the Finkelstein trial shows what that costs in fat, libido and erections.</li><li><strong>HDL may suffer.</strong> When aromatization is blocked, HDL tends to fall. That is inferred from aromatase-inhibitor studies, not measured for these two drugs.</li><li><strong>No trials at athlete doses.</strong> What is known about them in athletes comes from mechanism and experience.</li></ul><p class=\"coach-view\"><strong>Coach view.</strong> Irons describes primobolan, masteron and equipoise as add-ons that exist mainly to add milligrams and hold estrogen down so more testosterone can be run. He would not add masteron to a low testosterone dose (\"I don't see the point\") and would raise the testosterone first. He finds primobolan and masteron roughly interchangeable, so running both does the same job twice.</p><p><strong>The codex's position.</strong> One DHT add-on on a solid testosterone base is the common coaching pattern. Both together doubles the cost and the androgen load for one job.</p><p class=\"refs-line\">References <a href=\"#ref-4641\">4641</a>, <a href=\"#ref-4685\">4685</a>, <a href=\"#ref-4697\">4697</a>, <a href=\"#ref-4698\">4698</a>, <a href=\"#ref-4699\">4699</a>, <a href=\"#ref-4687\">4687</a>, <a href=\"#ref-4700\">4700</a></p>"
+          "heading": "The secondary compounds: masteron, primobolan and EQ",
+          "body": "<p>Three compounds do the same job in a stack: masteron, primobolan and equipoise. Masteron and primobolan come from DHT and do not turn into estradiol at all. Equipoise is not a DHT derivative and it does aromatize, but far less than testosterone, so the same logic applies. All three add androgen, and so milligrams, while holding estrogen down, which is what makes a higher testosterone base tolerable.</p><p><strong>Which of the three suits a person is individual.</strong> No trial at athlete doses separates them, so the choice comes down to how someone responds: side effects, how they look, and what their bloodwork does. A good number of lifters prefer equipoise to the other two; others get on better with primobolan or masteron and find equipoise does less for them, or costs them more in appetite or blood pressure. Nobody has studied it, so the honest answer is to pick one, run it alone on a steady base, and read your own results.</p><ul><li><strong>Estradiol can crash.</strong> If the testosterone base is low and a non-aromatizing compound carries the stack, estradiol can fall too far, and the Finkelstein trial shows what that costs in fat, libido and erections. That risk is shared by all three.</li><li><strong>HDL may suffer.</strong> When aromatization is blocked, HDL tends to fall. That is inferred from aromatase-inhibitor studies, not measured for these drugs.</li><li><strong>Equipoise is slow.</strong> Its long ester takes many weeks to reach a steady level, so judging it early tells you little.</li><li><strong>Why EQ seems to hold estrogen down.</strong> Users and coaches report estradiol falling on equipoise, sometimes sharply. The mechanism usually given, that it aromatizes at about half the rate of testosterone, has no measured human source we could find, so treat that number as folklore. There is a real lead, though: one of boldenone's minor urinary metabolites is boldione, and boldione permanently inactivates aromatase in laboratory preparations of the human enzyme. Nobody has measured how much boldione reaches tissue in a man taking equipoise, so the chain is plausible and untested. Animal results disagree: estradiol fell in treated rats and rose in treated rabbits, in small studies with assays of uncertain accuracy, and a fall could just as easily come from suppressed natural testosterone.</li><li><strong>Masteron and primobolan have no such mechanism on record.</strong> Drostanolone was used against breast cancer decades ago, but we found no paper showing it inhibits aromatase, and none showing methenolone lowers estradiol in men. They hold estrogen down by displacing testosterone milligrams, not by acting on the enzyme.</li><li><strong>No trials at athlete doses.</strong> What is known about any of them in athletes comes from mechanism and experience.</li></ul><p class=\"coach-view\"><strong>Coach view.</strong> Irons describes primobolan, masteron and equipoise as add-ons that exist mainly to add milligrams and hold estrogen down so more testosterone can be run. He would not add masteron to a low testosterone dose (\"I don't see the point\") and would raise the testosterone first. He finds primobolan and masteron roughly interchangeable, so running both does the same job twice.</p><p class=\"editor-note\"><b>Editor's note.</b> My own preference, offered as experience and not as evidence: masteron and primobolan do a good job of holding estrogen down at higher testosterone doses, though how well they work depends on the person and some people get little from them. Equipoise is my favourite secondary compound by a distance, and in my experience it controls estrogen better than almost any other compound, most of the time. That last part is a user report, not a measured finding, and the section above explains how thin the mechanism underneath it is. Plenty of lifters feel the other way and rate primobolan or masteron above it, which is rather the point. This is the part of a stack where individual response decides, so run one at a time and judge it on your own bloodwork.</p><p><strong>The codex's position.</strong> One secondary compound on a solid testosterone base is the common coaching pattern. Two of them together doubles the cost and the androgen load for one job. Which one suits you is a question for your own bloodwork, not a ranking anybody can publish.</p><p class=\"refs-line\">References <a href=\"#ref-4641\">4641</a>, <a href=\"#ref-4685\">4685</a>, <a href=\"#ref-4697\">4697</a>, <a href=\"#ref-4698\">4698</a>, <a href=\"#ref-4699\">4699</a>, <a href=\"#ref-4687\">4687</a>, <a href=\"#ref-4700\">4700</a>, <a href=\"#ref-4843\">4843</a>, <a href=\"#ref-4844\">4844</a>, <a href=\"#ref-4845\">4845</a>, <a href=\"#ref-4846\">4846</a>, <a href=\"#ref-4847\">4847</a>, <a href=\"#ref-4848\">4848</a></p>"
         },
         {
           "heading": "Nandrolone and trenbolone: the 19-nors",
@@ -841,6 +860,7 @@
         "nandrolone",
         "masteron",
         "primobolan",
+        "equipoise",
         "anadrol",
         "growth-hormone",
         "mk-677",
@@ -1155,6 +1175,12 @@
   );
 
   Object.assign(A.references, {
+    4843: "Milewich L et al. Metabolism of 1,4-androstadiene-3,17-dione by human placental microsomes. Enzyme properties and kinetic parameters in the formation of estrogens and 17 beta-hydroxy-1,4-androstadien-3-one. J Steroid Biochem 1981;14(11):1115-25. PMID 7311525.",
+    4844: "Covey DF et al. A new hypothesis based on suicide substrate inhibitor studies for the mechanism of action of aromatase. Cancer Res 1982;42(8 Suppl):3327s-3333s. PMID 7083195.",
+    4845: "Schänzer W et al. Metabolism of boldenone in man: gas chromatographic/mass spectrometric identification of urinary excreted metabolites and determination of excretion rates. Biol Mass Spectrom 1992;21(1):3-16. PMID 1591280.",
+    4846: "Behairy A et al. The Modulatory Role of Vitamin C in Boldenone Undecylenate Induced Testicular Oxidative Damage and Androgen Receptor Dysregulation in Adult Male Rats. Antioxidants (Basel) 2020;9(11). PMID 33126548.",
+    4847: "Mohammed HH et al. Effects of boldenone undecylenate on growth performance, maintenance behaviour, reproductive hormones and carcass traits of growing rabbits. Pol J Vet Sci 2016;19(2):245-51. PMID 27487497.",
+    4848: "Takahashi M et al. Endocrinological and pathological effects of anabolic-androgenic steroid in male rats. Endocr J 2004;51(4):425-34. PMID 15351799.",
     4832: "Stevenson S. Muscle Minds 189: Putting It All Together for Peak Week [video]. Think BIG Bodybuilding Media, 2 July 2026 (coach opinion; 0:29:45 to 1:15:03; sells coaching). https://www.youtube.com/watch?v=oR0txv6XqWc",
     4833: "Rambod H. The Truth podcast, episode 65: carb loading Q&A [video]. YouTube, 30 August 2022 (coach opinion; 0:18:08 to 0:20:15; Evogen is his own company). https://www.youtube.com/watch?v=60pI2Bs8F58",
     4834: "Rambod H. The Truth podcast, episode 77: common prep mistakes [video]. YouTube, 13 January 2023 (coach opinion; 0:10:57 to 0:44:32). https://www.youtube.com/watch?v=pkfRZ8CQ0xs",
