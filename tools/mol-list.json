@@ -1,0 +1,1010 @@
+[
+ {
+  "slug": "semaglutide",
+  "name": "Semaglutide",
+  "pubchem": "semaglutide",
+  "smiles": null
+ },
+ {
+  "slug": "tirzepatide",
+  "name": "Tirzepatide",
+  "pubchem": "tirzepatide",
+  "smiles": null
+ },
+ {
+  "slug": "retatrutide",
+  "name": "Retatrutide",
+  "pubchem": "retatrutide",
+  "smiles": null
+ },
+ {
+  "slug": "bpc-157",
+  "name": "BPC-157",
+  "pubchem": "BPC 157",
+  "smiles": null
+ },
+ {
+  "slug": "ghk-cu",
+  "name": "GHK-Cu",
+  "pubchem": "GHK-Cu",
+  "smiles": "C1=C(N=CN1)C[C@@H](C(=O)N[C@@H](CCCCN)C(=O)[O-])[N-]C(=O)C[NH-].[Cu+2]"
+ },
+ {
+  "slug": "ipamorelin",
+  "name": "Ipamorelin",
+  "pubchem": "ipamorelin",
+  "smiles": "CC(C)(C(=O)N[C@@H](CC1=CN=CN1)C(=O)N[C@H](CC2=CC3=CC=CC=C3C=C2)C(=O)N[C@H](CC4=CC=CC=C4)C(=O)N[C@@H](CCCCN)C(=O)N)N"
+ },
+ {
+  "slug": "cjc-1295",
+  "name": "CJC-1295",
+  "pubchem": "CJC-1295",
+  "smiles": null
+ },
+ {
+  "slug": "epitalon",
+  "name": "Epitalon",
+  "pubchem": "epitalon",
+  "smiles": "C[C@@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)NCC(=O)O)N"
+ },
+ {
+  "slug": "mots-c",
+  "name": "MOTS-c",
+  "pubchem": "MOTS-c",
+  "smiles": null
+ },
+ {
+  "slug": "selank",
+  "name": "Selank",
+  "pubchem": "selank",
+  "smiles": "C[C@H]([C@@H](C(=O)N[C@@H](CCCCN)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCN=C(N)N)C(=O)N2CCC[C@H]2C(=O)NCC(=O)N3CCC[C@H]3C(=O)O)N)O"
+ },
+ {
+  "slug": "semax",
+  "name": "Semax",
+  "pubchem": "semax",
+  "smiles": "CSCC[C@@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CC1=CN=CN1)C(=O)N[C@@H](CC2=CC=CC=C2)C(=O)N3CCC[C@H]3C(=O)NCC(=O)N4CCC[C@H]4C(=O)O)N"
+ },
+ {
+  "slug": "bremelanotide",
+  "name": "Bremelanotide",
+  "pubchem": "bremelanotide",
+  "smiles": null
+ },
+ {
+  "slug": "thymosin-alpha-1",
+  "name": "Thymosin Alpha-1",
+  "pubchem": "thymalfasin",
+  "smiles": null
+ },
+ {
+  "slug": "dihexa",
+  "name": "Dihexa",
+  "pubchem": "dihexa",
+  "smiles": "CCCCCC(=O)N[C@@H](CC1=CC=C(C=C1)O)C(=O)N[C@@H]([C@@H](C)CC)C(=O)NCCCCCC(=O)N"
+ },
+ {
+  "slug": "testosterone",
+  "name": "Testosterone",
+  "pubchem": "testosterone",
+  "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2O)CCC4=CC(=O)CC[C@]34C"
+ },
+ {
+  "slug": "masteron",
+  "name": "Masteron",
+  "pubchem": "drostanolone",
+  "smiles": "C[C@@H]1C[C@]2([C@@H](CC[C@@H]3[C@@H]2CC[C@]4([C@H]3CC[C@@H]4O)C)CC1=O)C"
+ },
+ {
+  "slug": "equipoise",
+  "name": "Equipoise",
+  "pubchem": "boldenone undecylenate",
+  "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2OC(=O)CCCCCCCCC=C)CCC4=CC(=O)C=C[C@]34C"
+ },
+ {
+  "slug": "anavar",
+  "name": "Anavar",
+  "pubchem": "oxandrolone",
+  "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@]2(C)O)CC[C@@H]4[C@@]3(COC(=O)C4)C"
+ },
+ {
+  "slug": "anadrol",
+  "name": "Anadrol",
+  "pubchem": "oxymetholone",
+  "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@]2(C)O)CC[C@@H]4[C@@]3(C/C(=C/O)/C(=O)C4)C"
+ },
+ {
+  "slug": "superdrol",
+  "name": "Superdrol",
+  "pubchem": "methasterone",
+  "smiles": "C[C@@H]1C[C@]2([C@@H](CC[C@@H]3[C@@H]2CC[C@]4([C@H]3CC[C@]4(C)O)C)CC1=O)C"
+ },
+ {
+  "slug": "piracetam",
+  "name": "Piracetam",
+  "pubchem": "piracetam",
+  "smiles": "C1CC(=O)N(C1)CC(=O)N"
+ },
+ {
+  "slug": "aniracetam",
+  "name": "Aniracetam",
+  "pubchem": "aniracetam",
+  "smiles": "COC1=CC=C(C=C1)C(=O)N2CCCC2=O"
+ },
+ {
+  "slug": "oxiracetam",
+  "name": "Oxiracetam",
+  "pubchem": "oxiracetam",
+  "smiles": "C1C(CN(C1=O)CC(=O)N)O"
+ },
+ {
+  "slug": "pramiracetam",
+  "name": "Pramiracetam",
+  "pubchem": "pramiracetam",
+  "smiles": "CC(C)N(CCNC(=O)CN1CCCC1=O)C(C)C"
+ },
+ {
+  "slug": "phenylpiracetam",
+  "name": "Phenylpiracetam",
+  "pubchem": "phenylpiracetam",
+  "smiles": "C1C(CN(C1=O)CC(=O)N)C2=CC=CC=C2"
+ },
+ {
+  "slug": "nefiracetam",
+  "name": "Nefiracetam",
+  "pubchem": "nefiracetam",
+  "smiles": "CC1=C(C(=CC=C1)C)NC(=O)CN2CCCC2=O"
+ },
+ {
+  "slug": "prl-8-53",
+  "name": "PRL-8-53",
+  "pubchem": "PRL-8-53",
+  "smiles": "CN(CCC1=CC(=CC=C1)C(=O)OC)CC2=CC=CC=C2.Cl"
+ },
+ {
+  "slug": "9-me-bc",
+  "name": "9-Me-BC",
+  "pubchem": "9-methyl-beta-carboline",
+  "smiles": "CN1C2=CC=CC=C2C3=C1C=NC=C3"
+ },
+ {
+  "slug": "nsi-189",
+  "name": "NSI-189 Phosphate",
+  "pubchem": "NSI-189",
+  "smiles": "CC(C)CCNC1=C(C=CC=N1)C(=O)N2CCN(CC2)CC3=CC=CC=C3"
+ },
+ {
+  "slug": "coluracetam",
+  "name": "Coluracetam",
+  "pubchem": "coluracetam",
+  "smiles": "CC1=C(OC2=NC3=C(CCCC3)C(=C12)NC(=O)CN4CCCC4=O)C"
+ },
+ {
+  "slug": "fasoracetam",
+  "name": "Fasoracetam",
+  "pubchem": "fasoracetam",
+  "smiles": "C1CCN(CC1)C(=O)[C@H]2CCC(=O)N2"
+ },
+ {
+  "slug": "sunifiram",
+  "name": "Sunifiram",
+  "pubchem": "sunifiram",
+  "smiles": "CCC(=O)N1CCN(CC1)C(=O)C2=CC=CC=C2"
+ },
+ {
+  "slug": "unifiram",
+  "name": "Unifiram",
+  "pubchem": "unifiram",
+  "smiles": "C1CC(=O)N2C1CN(CC2)S(=O)(=O)C3=CC=C(C=C3)F"
+ },
+ {
+  "slug": "flmodafinil",
+  "name": "Flmodafinil",
+  "pubchem": "flmodafinil",
+  "smiles": "C1=CC(=CC=C1C(C2=CC=C(C=C2)F)S(=O)CC(=O)N)F"
+ },
+ {
+  "slug": "cyclazodone",
+  "name": "Cyclazodone",
+  "pubchem": "cyclazodone",
+  "smiles": "C1CC1N=C2NC(=O)C(O2)C3=CC=CC=C3"
+ },
+ {
+  "slug": "thozalinone",
+  "name": "Thozalinone",
+  "pubchem": "thozalinone",
+  "smiles": "CN(C)C1=NC(=O)C(O1)C2=CC=CC=C2"
+ },
+ {
+  "slug": "bpap",
+  "name": "BPAP",
+  "pubchem": "1-(benzofuran-2-yl)-2-propylaminopentane",
+  "smiles": "CCCC(CC1=CC2=CC=CC=C2O1)NCCC"
+ },
+ {
+  "slug": "ce-123",
+  "name": "CE-123",
+  "pubchem": "ce-123",
+  "smiles": "C1=CC=C(C=C1)C(C2=CC=CC=C2)S(=O)CC3=CN=CS3"
+ },
+ {
+  "slug": "kw-6356",
+  "name": "KW-6356",
+  "pubchem": "kw-6356",
+  "smiles": "CC1=NC=C(C=C1)C(=O)NC2=NC(=C(S2)C(=O)C3CCOCC3)C4=CC=CO4"
+ },
+ {
+  "slug": "tranylcypromine",
+  "name": "Tranylcypromine",
+  "pubchem": "tranylcypromine",
+  "smiles": "C1C(C1N)C2=CC=CC=C2"
+ },
+ {
+  "slug": "alpha-gpc",
+  "name": "Alpha-GPC",
+  "pubchem": "choline alfoscerate",
+  "smiles": "C[N+](C)(C)CCOP(=O)([O-])OC[C@@H](CO)O"
+ },
+ {
+  "slug": "bemethyl",
+  "name": "Bemethyl",
+  "pubchem": "2-(ethylthio)benzimidazole",
+  "smiles": "CCSC1=NC2=CC=CC=C2N1"
+ },
+ {
+  "slug": "nooglutyl",
+  "name": "Nooglutyl",
+  "pubchem": "nooglutyl",
+  "smiles": "C1=C(C=NC=C1O)C(=O)N[C@@H](CCC(=O)O)C(=O)O"
+ },
+ {
+  "slug": "gb-115",
+  "name": "GB-115",
+  "pubchem": "GB-115",
+  "smiles": "C1=CC=C(C=C1)CCCCCC(=O)NCC(=O)N[C@@H](CC2=CNC3=CC=CC=C32)C(=O)N"
+ },
+ {
+  "slug": "neboglamine",
+  "name": "Neboglamine",
+  "pubchem": "neboglamine",
+  "smiles": "CC1(CCC(CC1)NC(=O)[C@H](CCC(=O)O)N)C"
+ },
+ {
+  "slug": "isrib",
+  "name": "ISRIB",
+  "pubchem": "ISRIB",
+  "smiles": "C1CC(CCC1NC(=O)COC2=CC=C(C=C2)Cl)NC(=O)COC3=CC=C(C=C3)Cl"
+ },
+ {
+  "slug": "j-147",
+  "name": "J-147",
+  "pubchem": "J147",
+  "smiles": "CC1=CC(=C(C=C1)N(C(=O)C(F)(F)F)/N=C/C2=CC(=CC=C2)OC)C"
+ },
+ {
+  "slug": "cms-121",
+  "name": "CMS121",
+  "pubchem": "cms-121",
+  "smiles": "C1CCC(C1)OC2=CC(=NC3=CC=CC=C32)C4=CC(=C(C=C4)O)O"
+ },
+ {
+  "slug": "adrafinil",
+  "name": "Adrafinil",
+  "pubchem": "adrafinil",
+  "smiles": "C1=CC=C(C=C1)C(C2=CC=CC=C2)S(=O)CC(=O)NO"
+ },
+ {
+  "slug": "gw501516",
+  "name": "Cardarine",
+  "pubchem": "GW501516",
+  "smiles": "CC1=C(C=CC(=C1)SCC2=C(N=C(S2)C3=CC=C(C=C3)C(F)(F)F)C)OCC(=O)O"
+ },
+ {
+  "slug": "slu-pp-332",
+  "name": "SLU-PP-332",
+  "pubchem": "SLU-PP-332",
+  "smiles": "C1=CC=C2C=C(C=CC2=C1)/C=N/NC(=O)C3=CC=C(C=C3)O"
+ },
+ {
+  "slug": "bam15",
+  "name": "BAM15",
+  "pubchem": "BAM15",
+  "smiles": "C1=CC=C(C(=C1)NC2=NC3=NON=C3N=C2NC4=CC=CC=C4F)F"
+ },
+ {
+  "slug": "atx-304",
+  "name": "ATX-304",
+  "pubchem": "O304",
+  "smiles": "C1=CC(=CC=C1CN2C(=O)N=C(S2)NC(=O)C3=CC=C(C=C3)Cl)Cl"
+ },
+ {
+  "slug": "tak-653",
+  "name": "TAK-653",
+  "pubchem": "TAK-653",
+  "smiles": "CC1=CN2CCS(=O)(=O)N=C2C(=N1)C3=CC=C(C=C3)OC4CCCCC4"
+ },
+ {
+  "slug": "1-3-dmaa",
+  "name": "1,3-DMAA",
+  "pubchem": "methylhexanamine",
+  "smiles": "CCC(C)CC(C)N"
+ },
+ {
+  "slug": "1-4-dmaa",
+  "name": "1,4-DMAA",
+  "pubchem": "5-methylhexan-2-amine",
+  "smiles": "CC(C)CCC(C)N"
+ },
+ {
+  "slug": "clenbuterol",
+  "name": "Clenbuterol",
+  "pubchem": "clenbuterol",
+  "smiles": "CC(C)(C)NCC(C1=CC(=C(C(=C1)Cl)N)Cl)O"
+ },
+ {
+  "slug": "albuterol",
+  "name": "Albuterol",
+  "pubchem": "albuterol",
+  "smiles": "CC(C)(C)NCC(C1=CC(=C(C=C1)O)CO)O"
+ },
+ {
+  "slug": "mirabegron",
+  "name": "Mirabegron",
+  "pubchem": "mirabegron",
+  "smiles": "C1=CC=C(C=C1)[C@H](CNCCC2=CC=C(C=C2)NC(=O)CC3=CSC(=N3)N)O"
+ },
+ {
+  "slug": "gc-1",
+  "name": "GC-1",
+  "pubchem": "sobetirome",
+  "smiles": "CC1=CC(=CC(=C1CC2=CC(=C(C=C2)O)C(C)C)C)OCC(=O)O"
+ },
+ {
+  "slug": "resmetirom",
+  "name": "Resmetirom",
+  "pubchem": "resmetirom",
+  "smiles": "CC(C)C1=CC(=NNC1=O)OC2=C(C=C(C=C2Cl)N3C(=O)NC(=O)C(=N3)C#N)Cl"
+ },
+ {
+  "slug": "t3",
+  "name": "T3",
+  "pubchem": "liothyronine",
+  "smiles": "C1=CC(=C(C=C1OC2=C(C=C(C=C2I)C[C@@H](C(=O)O)N)I)I)O"
+ },
+ {
+  "slug": "dnp",
+  "name": "DNP",
+  "pubchem": "2,4-dinitrophenol",
+  "smiles": "C1=CC(=C(C=C1[N+](=O)[O-])[N+](=O)[O-])O"
+ },
+ {
+  "slug": "yohimbine",
+  "name": "Yohimbine",
+  "pubchem": "yohimbine",
+  "smiles": "COC(=O)[C@H]1[C@H](CC[C@@H]2[C@@H]1C[C@H]3C4=C(CCN3C2)C5=CC=CC=C5N4)O"
+ },
+ {
+  "slug": "ephedrine",
+  "name": "Ephedrine",
+  "pubchem": "ephedrine",
+  "smiles": "C[C@@H]([C@@H](C1=CC=CC=C1)O)NC"
+ },
+ {
+  "slug": "aod-9604",
+  "name": "AOD-9604",
+  "pubchem": "AOD-9604",
+  "smiles": null
+ },
+ {
+  "slug": "5-amino-1mq",
+  "name": "5-Amino-1MQ",
+  "pubchem": "5-amino-1-methylquinolinium",
+  "smiles": "C[N+]1=CC=CC2=C(C=CC=C21)N"
+ },
+ {
+  "slug": "tesofensine",
+  "name": "Tesofensine",
+  "pubchem": "tesofensine",
+  "smiles": "CCOC[C@H]1[C@H]2CC[C@H](N2C)C[C@@H]1C3=CC(=C(C=C3)Cl)Cl"
+ },
+ {
+  "slug": "nandrolone",
+  "name": "Nandrolone",
+  "pubchem": "nandrolone",
+  "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2O)CCC4=CC(=O)CC[C@H]34"
+ },
+ {
+  "slug": "dianabol",
+  "name": "Dianabol",
+  "pubchem": "methandrostenolone",
+  "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@]2(C)O)CCC4=CC(=O)C=C[C@]34C"
+ },
+ {
+  "slug": "halotestin",
+  "name": "Halotestin",
+  "pubchem": "fluoxymesterone",
+  "smiles": "C[C@]12CCC(=O)C=C1CC[C@@H]3[C@@]2([C@H](C[C@]4([C@H]3CC[C@]4(C)O)C)O)F"
+ },
+ {
+  "slug": "ment",
+  "name": "MENT",
+  "pubchem": "trestolone",
+  "smiles": "C[C@@H]1CC2=CC(=O)CC[C@@H]2[C@@H]3[C@@H]1[C@@H]4CC[C@@H]([C@]4(CC3)C)O"
+ },
+ {
+  "slug": "primobolan",
+  "name": "Primobolan",
+  "pubchem": "metenolone",
+  "smiles": "CC1=CC(=O)C[C@H]2[C@]1([C@H]3CC[C@]4([C@H]([C@@H]3CC2)CC[C@@H]4O)C)C"
+ },
+ {
+  "slug": "proviron",
+  "name": "Proviron",
+  "pubchem": "mesterolone",
+  "smiles": "C[C@H]1CC(=O)C[C@H]2[C@]1([C@H]3CC[C@]4([C@H]([C@@H]3CC2)CC[C@@H]4O)C)C"
+ },
+ {
+  "slug": "trenbolone",
+  "name": "Trenbolone",
+  "pubchem": "trenbolone",
+  "smiles": "C[C@]12C=CC3=C4CCC(=O)C=C4CC[C@H]3[C@@H]1CC[C@@H]2O"
+ },
+ {
+  "slug": "turinabol",
+  "name": "Turinabol",
+  "pubchem": "4-chlorodehydromethyltestosterone",
+  "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@]2(C)O)CCC4=C(C(=O)C=C[C@]34C)Cl"
+ },
+ {
+  "slug": "winstrol",
+  "name": "Winstrol",
+  "pubchem": "stanozolol",
+  "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@]2(C)O)CC[C@@H]4[C@@]3(CC5=C(C4)NN=C5)C"
+ },
+ {
+  "slug": "ostarine",
+  "name": "Ostarine",
+  "pubchem": "enobosarm",
+  "smiles": "C[C@](COC1=CC=C(C=C1)C#N)(C(=O)NC2=CC(=C(C=C2)C#N)C(F)(F)F)O"
+ },
+ {
+  "slug": "lgd-4033",
+  "name": "LGD-4033",
+  "pubchem": "ligandrol",
+  "smiles": "C1C[C@@H](N(C1)C2=CC(=C(C=C2)C#N)C(F)(F)F)[C@H](C(F)(F)F)O"
+ },
+ {
+  "slug": "rad-140",
+  "name": "RAD-140",
+  "pubchem": "RAD140",
+  "smiles": "CC1=C(C=CC(=C1Cl)C#N)N[C@@H](C2=NN=C(O2)C3=CC=C(C=C3)C#N)[C@H](C)O"
+ },
+ {
+  "slug": "anastrozole",
+  "name": "Anastrozole",
+  "pubchem": "anastrozole",
+  "smiles": "CC(C)(C#N)C1=CC(=CC(=C1)CN2C=NC=N2)C(C)(C)C#N"
+ },
+ {
+  "slug": "exemestane",
+  "name": "Exemestane",
+  "pubchem": "exemestane",
+  "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CCC2=O)CC(=C)C4=CC(=O)C=C[C@]34C"
+ },
+ {
+  "slug": "letrozole",
+  "name": "Letrozole",
+  "pubchem": "letrozole",
+  "smiles": "C1=CC(=CC=C1C#N)C(C2=CC=C(C=C2)C#N)N3C=NC=N3"
+ },
+ {
+  "slug": "tamoxifen",
+  "name": "Tamoxifen",
+  "pubchem": "tamoxifen",
+  "smiles": "CC/C(=C(\\C1=CC=CC=C1)/C2=CC=C(C=C2)OCCN(C)C)/C3=CC=CC=C3"
+ },
+ {
+  "slug": "raloxifene",
+  "name": "Raloxifene",
+  "pubchem": "raloxifene",
+  "smiles": "C1CCN(CC1)CCOC2=CC=C(C=C2)C(=O)C3=C(SC4=C3C=CC(=C4)O)C5=CC=C(C=C5)O"
+ },
+ {
+  "slug": "enclomiphene",
+  "name": "Enclomiphene",
+  "pubchem": "enclomiphene",
+  "smiles": "CCN(CC)CCOC1=CC=C(C=C1)/C(=C(\\C2=CC=CC=C2)/Cl)/C3=CC=CC=C3"
+ },
+ {
+  "slug": "ghrp-2",
+  "name": "GHRP-2",
+  "pubchem": "pralmorelin",
+  "smiles": "C[C@H](C(=O)N[C@H](CC1=CC2=CC=CC=C2C=C1)C(=O)N[C@@H](C)C(=O)N[C@@H](CC3=CNC4=CC=CC=C43)C(=O)N[C@H](CC5=CC=CC=C5)C(=O)N[C@@H](CCCCN)C(=O)N)N"
+ },
+ {
+  "slug": "ghrp-6",
+  "name": "GHRP-6",
+  "pubchem": "GHRP-6",
+  "smiles": "CC(C(=O)NC(CC1=CNC2=CC=CC=C21)C(=O)NC(CC3=CC=CC=C3)C(=O)NC(CCCCN)C(=O)N)NC(=O)C(CC4=CNC5=CC=CC=C54)NC(=O)C(CC6=CN=CN6)N"
+ },
+ {
+  "slug": "hexarelin",
+  "name": "Hexarelin",
+  "pubchem": "hexarelin",
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C[C@H](C(=O)N[C@@H](C)C(=O)N[C@@H](CC3=CNC4=CC=CC=C43)C(=O)N[C@H](CC5=CC=CC=C5)C(=O)N[C@@H](CCCCN)C(=O)N)NC(=O)[C@H](CC6=CN=CN6)N"
+ },
+ {
+  "slug": "mk-677",
+  "name": "MK-677",
+  "pubchem": "ibutamoren",
+  "smiles": "CC(C)(C(=O)N[C@H](COCC1=CC=CC=C1)C(=O)N2CCC3(CC2)CN(C4=CC=CC=C34)S(=O)(=O)C)N"
+ },
+ {
+  "slug": "ecdysterone",
+  "name": "Ecdysterone",
+  "pubchem": "20-hydroxyecdysone",
+  "smiles": "C[C@]12CC[C@H]3C(=CC(=O)[C@H]4[C@@]3(C[C@@H]([C@@H](C4)O)O)C)[C@@]1(CC[C@@H]2[C@](C)([C@@H](CCC(C)(C)O)O)O)O"
+ },
+ {
+  "slug": "meldonium",
+  "name": "Meldonium",
+  "pubchem": "meldonium",
+  "smiles": "C[N+](C)(C)NCCC(=O)[O-]"
+ },
+ {
+  "slug": "l-carnitine",
+  "name": "L-Carnitine",
+  "pubchem": "levocarnitine",
+  "smiles": "C[N+](C)(C)C[C@@H](CC(=O)[O-])O"
+ },
+ {
+  "slug": "eloralintide",
+  "name": "Eloralintide",
+  "pubchem": "eloralintide",
+  "smiles": null
+ },
+ {
+  "slug": "orforglipron",
+  "name": "Orforglipron",
+  "pubchem": "orforglipron",
+  "smiles": "C[C@H]1C[C@]1(C2=NOC(=O)N2)N3C4=C(C=C(C=C4)[C@H]5CCOC(C5)(C)C)C=C3C(=O)N6CCC7=NN(C(=C7[C@@H]6C)N8C=CN(C8=O)C9=C(C1=C(C=C9)N(N=C1)C)F)C1=CC(=C(C(=C1)C)F)C"
+ },
+ {
+  "slug": "aicar",
+  "name": "AICAR",
+  "pubchem": "acadesine",
+  "smiles": "C1=NC(=C(N1[C@H]2[C@@H]([C@@H]([C@H](O2)CO)O)O)N)C(=O)N"
+ },
+ {
+  "slug": "sr-9009",
+  "name": "SR-9009",
+  "pubchem": "SR9009",
+  "smiles": "CCOC(=O)N1CCC(C1)CN(CC2=CC=C(C=C2)Cl)CC3=CC=C(S3)[N+](=O)[O-]"
+ },
+ {
+  "slug": "metformin",
+  "name": "Metformin",
+  "pubchem": "metformin",
+  "smiles": "CN(C)C(=N)N=C(N)N"
+ },
+ {
+  "slug": "berberine",
+  "name": "Berberine",
+  "pubchem": "berberine",
+  "smiles": "COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC"
+ },
+ {
+  "slug": "noopept",
+  "name": "Noopept",
+  "pubchem": "omberacetam",
+  "smiles": "CCOC(=O)CNC(=O)[C@@H]1CCCN1C(=O)CC2=CC=CC=C2"
+ },
+ {
+  "slug": "bromantane",
+  "name": "Bromantane",
+  "pubchem": "bromantane",
+  "smiles": "C1C2CC3CC1CC(C2)C3NC4=CC=C(C=C4)Br"
+ },
+ {
+  "slug": "emoxypine",
+  "name": "Emoxypine",
+  "pubchem": "emoxipine",
+  "smiles": "CCC1=C(C=CC(=N1)C)O"
+ },
+ {
+  "slug": "fladrafinil",
+  "name": "Fladrafinil",
+  "pubchem": "fladrafinil",
+  "smiles": "C1=CC(=CC=C1C(C2=CC=C(C=C2)F)S(=O)CC(=O)NO)F"
+ },
+ {
+  "slug": "nemifitide",
+  "name": "Nemifitide",
+  "pubchem": "nemifitide",
+  "smiles": "C1[C@H](CN([C@@H]1C(=O)N[C@@H](CCCN=C(N)N)C(=O)NCC(=O)N[C@@H](CC2=CNC3=CC=CC=C32)C(=O)N)C(=O)[C@H](CC4=CC=C(C=C4)F)N)O"
+ },
+ {
+  "slug": "taltirelin",
+  "name": "Taltirelin",
+  "pubchem": "taltirelin",
+  "smiles": "CN1C(=O)C[C@H](NC1=O)C(=O)N[C@@H](CC2=CN=CN2)C(=O)N3CCC[C@H]3C(=O)N"
+ },
+ {
+  "slug": "phenibut",
+  "name": "Phenibut",
+  "pubchem": "phenibut",
+  "smiles": "C1=CC=C(C=C1)C(CC(=O)O)CN"
+ },
+ {
+  "slug": "picamilon",
+  "name": "Picamilon",
+  "pubchem": "picamilon",
+  "smiles": "C1=CC(=CN=C1)C(=O)NCCCC(=O)O"
+ },
+ {
+  "slug": "methylene-blue",
+  "name": "Methylene Blue",
+  "pubchem": "methylene blue",
+  "smiles": "CN(C)C1=CC2=C(C=C1)N=C3C=CC(=[N+](C)C)C=C3S2.[Cl-]"
+ },
+ {
+  "slug": "oxytocin",
+  "name": "Oxytocin",
+  "pubchem": "oxytocin",
+  "smiles": "CC[C@H](C)[C@H]1C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CSSC[C@@H](C(=O)N[C@H](C(=O)N1)CC2=CC=C(C=C2)O)N)C(=O)N3CCC[C@H]3C(=O)N[C@@H](CC(C)C)C(=O)NCC(=O)N)CC(=O)N)CCC(=O)N"
+ },
+ {
+  "slug": "dsip",
+  "name": "DSIP",
+  "pubchem": "delta sleep-inducing peptide",
+  "smiles": "C[C@@H](C(=O)NCC(=O)NCC(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](C)C(=O)N[C@@H](CO)C(=O)NCC(=O)N[C@@H](CCC(=O)O)C(=O)O)NC(=O)[C@H](CC1=CNC2=CC=CC=C21)N"
+ },
+ {
+  "slug": "ss-31",
+  "name": "SS-31",
+  "pubchem": "elamipretide",
+  "smiles": "CC1=CC(=CC(=C1C[C@@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC2=CC=CC=C2)C(=O)N)NC(=O)[C@@H](CCCN=C(N)N)N)C)O"
+ },
+ {
+  "slug": "nad-plus",
+  "name": "NAD+",
+  "pubchem": "NAD+",
+  "smiles": "C1=CC(=C[N+](=C1)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)([O-])OP(=O)(O)OC[C@@H]3[C@H]([C@H]([C@@H](O3)N4C=NC5=C(N=CN=C54)N)O)O)O)O)C(=O)N"
+ },
+ {
+  "slug": "kpv",
+  "name": "KPV",
+  "pubchem": "Lys-Pro-Val",
+  "smiles": null
+ },
+ {
+  "slug": "ara-290",
+  "name": "ARA-290",
+  "pubchem": "cibinetide",
+  "smiles": null
+ },
+ {
+  "slug": "finasteride",
+  "name": "Finasteride",
+  "pubchem": "finasteride",
+  "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2C(=O)NC(C)(C)C)CC[C@@H]4[C@@]3(C=CC(=O)N4)C"
+ },
+ {
+  "slug": "dutasteride",
+  "name": "Dutasteride",
+  "pubchem": "dutasteride",
+  "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2C(=O)NC4=C(C=CC(=C4)C(F)(F)F)C(F)(F)F)CC[C@@H]5[C@@]3(C=CC(=O)N5)C"
+ },
+ {
+  "slug": "minoxidil",
+  "name": "Minoxidil",
+  "pubchem": "minoxidil",
+  "smiles": "C1CCN(CC1)C2=NC(=N)N(C(=C2)N)O"
+ },
+ {
+  "slug": "ketoconazole",
+  "name": "Ketoconazole",
+  "pubchem": "ketoconazole",
+  "smiles": "CC(=O)N1CCN(CC1)C2=CC=C(C=C2)OC[C@@H]3CO[C@@](O3)(CN4C=CN=C4)C5=C(C=C(C=C5)Cl)Cl"
+ },
+ {
+  "slug": "clascoterone",
+  "name": "Clascoterone",
+  "pubchem": "clascoterone",
+  "smiles": "CCC(=O)O[C@@]1(CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CCC4=CC(=O)CC[C@]34C)C)C(=O)CO"
+ },
+ {
+  "slug": "pyrilutamide",
+  "name": "Pyrilutamide",
+  "pubchem": "pyrilutamide",
+  "smiles": "CC1(C(=O)N(C(=S)N1C2=CC(=C(C=C2)C(=O)NC)F)C3=C(C(=C(C=C3)C#N)C(F)(F)F)F)C"
+ },
+ {
+  "slug": "topilutamide",
+  "name": "Topilutamide",
+  "pubchem": "topilutamide",
+  "smiles": "CC(CNC(=O)C(F)(F)F)(C(=O)NC1=CC(=C(C=C1)[N+](=O)[O-])C(F)(F)F)O"
+ },
+ {
+  "slug": "ru-58841",
+  "name": "RU-58841",
+  "pubchem": "RU58841",
+  "smiles": "CC1(C(=O)N(C(=O)N1CCCCO)C2=CC(=C(C=C2)C#N)C(F)(F)F)C"
+ },
+ {
+  "slug": "melanotan-1",
+  "name": "Melanotan I",
+  "pubchem": "afamelanotide",
+  "smiles": null
+ },
+ {
+  "slug": "melanotan-2",
+  "name": "Melanotan II",
+  "pubchem": "melanotan II",
+  "smiles": null
+ },
+ {
+  "slug": "rosuvastatin",
+  "name": "Rosuvastatin",
+  "pubchem": "rosuvastatin",
+  "smiles": "CC(C)C1=NC(=NC(=C1/C=C/[C@H](C[C@H](CC(=O)O)O)O)C2=CC=C(C=C2)F)N(C)S(=O)(=O)C"
+ },
+ {
+  "slug": "pitavastatin",
+  "name": "Pitavastatin",
+  "pubchem": "pitavastatin",
+  "smiles": "C1CC1C2=NC3=CC=CC=C3C(=C2/C=C/[C@H](C[C@H](CC(=O)O)O)O)C4=CC=C(C=C4)F"
+ },
+ {
+  "slug": "ezetimibe",
+  "name": "Ezetimibe",
+  "pubchem": "ezetimibe",
+  "smiles": "C1=CC(=CC=C1[C@@H]2[C@H](C(=O)N2C3=CC=C(C=C3)F)CC[C@@H](C4=CC=C(C=C4)F)O)O"
+ },
+ {
+  "slug": "telmisartan",
+  "name": "Telmisartan",
+  "pubchem": "telmisartan",
+  "smiles": "CCCC1=NC2=C(N1CC3=CC=C(C=C3)C4=CC=CC=C4C(=O)O)C=C(C=C2C)C5=NC6=CC=CC=C6N5C"
+ },
+ {
+  "slug": "nebivolol",
+  "name": "Nebivolol",
+  "pubchem": "nebivolol",
+  "smiles": "C1CC2=C(C=CC(=C2)F)OC1C(CNCC(C3CCC4=C(O3)C=CC(=C4)F)O)O"
+ },
+ {
+  "slug": "propranolol",
+  "name": "Propranolol",
+  "pubchem": "propranolol",
+  "smiles": "CC(C)NCC(COC1=CC=CC2=CC=CC=C21)O"
+ },
+ {
+  "slug": "ondansetron",
+  "name": "Ondansetron",
+  "pubchem": "ondansetron",
+  "smiles": "CC1=NC=CN1CC2CCC3=C(C2=O)C4=CC=CC=C4N3C"
+ },
+ {
+  "slug": "tropisetron",
+  "name": "Tropisetron",
+  "pubchem": "tropisetron",
+  "smiles": "CN1[C@@H]2CC[C@H]1CC(C2)OC(=O)C3=CNC4=CC=CC=C43"
+ },
+ {
+  "slug": "naltrexone",
+  "name": "Naltrexone",
+  "pubchem": "naltrexone",
+  "smiles": "C1CC1CN2CC[C@]34[C@@H]5C(=O)CC[C@]3([C@H]2CC6=C4C(=C(C=C6)O)O5)O"
+ },
+ {
+  "slug": "sildenafil",
+  "name": "Sildenafil",
+  "pubchem": "sildenafil",
+  "smiles": "CCCC1=NN(C2=C1N=C(NC2=O)C3=C(C=CC(=C3)S(=O)(=O)N4CCN(CC4)C)OCC)C"
+ },
+ {
+  "slug": "tadalafil",
+  "name": "Tadalafil",
+  "pubchem": "tadalafil",
+  "smiles": "CN1CC(=O)N2[C@@H](C1=O)CC3=C([C@H]2C4=CC5=C(C=C4)OCO5)NC6=CC=CC=C36"
+ },
+ {
+  "slug": "dapoxetine",
+  "name": "Dapoxetine",
+  "pubchem": "dapoxetine",
+  "smiles": "CN(C)[C@@H](CCOC1=CC=CC2=CC=CC=C21)C3=CC=CC=C3"
+ },
+ {
+  "slug": "trazodone",
+  "name": "Trazodone",
+  "pubchem": "trazodone",
+  "smiles": "C1CN(CCN1CCCN2C(=O)N3C=CC=CC3=N2)C4=CC(=CC=C4)Cl"
+ },
+ {
+  "slug": "doxepin",
+  "name": "Doxepin",
+  "pubchem": "doxepin",
+  "smiles": "CN(C)CCC=C1C2=CC=CC=C2COC3=CC=CC=C31"
+ },
+ {
+  "slug": "pramipexole",
+  "name": "Pramipexole",
+  "pubchem": "pramipexole",
+  "smiles": "CCCN[C@H]1CCC2=C(C1)SC(=N2)N"
+ },
+ {
+  "slug": "vitamin-b12",
+  "name": "Vitamin B12",
+  "pubchem": "cyanocobalamin",
+  "smiles": null
+ },
+ {
+  "slug": "glutathione",
+  "name": "Glutathione",
+  "pubchem": "glutathione",
+  "smiles": "C(CC(=O)N[C@@H](CS)C(=O)NCC(=O)O)[C@@H](C(=O)O)N"
+ },
+ {
+  "slug": "nicotine",
+  "name": "Nicotine",
+  "pubchem": "nicotine",
+  "smiles": "CN1CCC[C@H]1C2=CN=CC=C2"
+ },
+ {
+  "slug": "varenicline",
+  "name": "Varenicline",
+  "pubchem": "varenicline",
+  "smiles": "C1[C@@H]2CNC[C@H]1C3=CC4=NC=CN=C4C=C23"
+ },
+ {
+  "slug": "cytisine",
+  "name": "Cytisine",
+  "pubchem": "cytisine",
+  "smiles": "C1[C@H]2CNC[C@@H]1C3=CC=CC(=O)N3C2"
+ },
+ {
+  "slug": "bupropion",
+  "name": "Bupropion",
+  "pubchem": "bupropion",
+  "smiles": "CC(C(=O)C1=CC(=CC=C1)Cl)NC(C)(C)C"
+ },
+ {
+  "slug": "amphetamine",
+  "name": "Amphetamine (Adderall)",
+  "pubchem": "amphetamine",
+  "smiles": "CC(CC1=CC=CC=C1)N"
+ },
+ {
+  "slug": "lisdexamfetamine",
+  "name": "Lisdexamfetamine",
+  "pubchem": "lisdexamfetamine",
+  "smiles": "C[C@@H](CC1=CC=CC=C1)NC(=O)[C@H](CCCCN)N"
+ },
+ {
+  "slug": "methylphenidate",
+  "name": "Methylphenidate",
+  "pubchem": "methylphenidate",
+  "smiles": "COC(=O)C(C1CCCCN1)C2=CC=CC=C2"
+ },
+ {
+  "slug": "atomoxetine",
+  "name": "Atomoxetine",
+  "pubchem": "atomoxetine",
+  "smiles": "CC1=CC=CC=C1O[C@H](CCNC)C2=CC=CC=C2"
+ },
+ {
+  "slug": "viloxazine",
+  "name": "Viloxazine",
+  "pubchem": "viloxazine",
+  "smiles": "CCOC1=CC=CC=C1OCC2CNCCO2"
+ },
+ {
+  "slug": "guanfacine",
+  "name": "Guanfacine",
+  "pubchem": "guanfacine",
+  "smiles": "C1=CC(=C(C(=C1)Cl)CC(=O)N=C(N)N)Cl"
+ },
+ {
+  "slug": "modafinil",
+  "name": "Modafinil",
+  "pubchem": "modafinil",
+  "smiles": "C1=CC=C(C=C1)C(C2=CC=CC=C2)S(=O)CC(=O)N"
+ },
+ {
+  "slug": "liraglutide",
+  "name": "Liraglutide",
+  "pubchem": "liraglutide",
+  "smiles": null
+ },
+ {
+  "slug": "clomiphene",
+  "name": "Clomiphene",
+  "pubchem": "clomiphene",
+  "smiles": null
+ },
+ {
+  "slug": "cabergoline",
+  "name": "Cabergoline",
+  "pubchem": "cabergoline",
+  "smiles": null
+ },
+ {
+  "slug": "sirolimus",
+  "name": "Sirolimus",
+  "pubchem": "sirolimus",
+  "smiles": null
+ },
+ {
+  "slug": "acarbose",
+  "name": "Acarbose",
+  "pubchem": "acarbose",
+  "smiles": null
+ },
+ {
+  "slug": "creatine",
+  "name": "Creatine monohydrate",
+  "pubchem": "creatine",
+  "smiles": null
+ },
+ {
+  "slug": "nmn",
+  "name": "NMN (nicotinamide mononucleotide)",
+  "pubchem": "nicotinamide mononucleotide",
+  "smiles": null
+ },
+ {
+  "slug": "nicotinamide-riboside",
+  "name": "Nicotinamide riboside",
+  "pubchem": "nicotinamide riboside",
+  "smiles": null
+ },
+ {
+  "slug": "ashwagandha",
+  "name": "Ashwagandha",
+  "pubchem": "withaferin A",
+  "smiles": null
+ },
+ {
+  "slug": "tongkat-ali",
+  "name": "Tongkat ali",
+  "pubchem": "eurycomanone",
+  "smiles": null
+ },
+ {
+  "slug": "yk-11",
+  "name": "YK-11",
+  "pubchem": "YK-11",
+  "smiles": null
+ },
+ {
+  "slug": "andarine",
+  "name": "Andarine",
+  "pubchem": "andarine",
+  "smiles": null
+ },
+ {
+  "slug": "dhea",
+  "name": "DHEA",
+  "pubchem": "dehydroepiandrosterone",
+  "smiles": null
+ },
+ {
+  "slug": "melatonin",
+  "name": "Melatonin",
+  "pubchem": "melatonin",
+  "smiles": null
+ },
+ {
+  "slug": "caffeine",
+  "name": "Caffeine",
+  "pubchem": "caffeine",
+  "smiles": null
+ },
+ {
+  "slug": "ghk",
+  "name": "GHK",
+  "pubchem": "Glycyl-histidyl-lysine",
+  "smiles": null
+ }
+]

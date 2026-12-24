@@ -1273,7 +1273,7 @@ ${newsletterBlock("footer")}
       // head: the plate and the facts in the side zone, the name and the lede on the axis. The contents
       // list sits below, under the key strip, where it has the full width to run across.
       const comparable = A.structures && A.structures.smiles[e.slug];
-      const plate = e.pubchem ? `<figure class="plate-card" data-rise style="--i:0"><img alt="Structure drawing of ${esc(e.name)}" src="${plateUrl(e.pubchem, 500)}" width="500" height="500" onerror="this.closest('figure').remove()"></figure>${comparable ? `<a class="link plate-link" data-rise style="--i:0" href="compare.html?a=${encodeURIComponent(e.slug)}">Compare this structure</a>` : ""}` : "";
+      const plate = e.pubchem ? `<figure class="plate-card" data-mol="${esc(e.slug)}" data-rise style="--i:0"><img alt="Structure drawing of ${esc(e.name)}" src="${plateUrl(e.pubchem, 500)}" width="500" height="500" onerror="this.closest('figure').remove()"></figure>${comparable ? `<a class="link plate-link" data-rise style="--i:0" href="compare.html?a=${encodeURIComponent(e.slug)}">Compare this structure</a>` : ""}` : "";
       const intro = e.type === "article"
         ? `<div class="entry-intro" data-rise style="--i:2"><p>${esc(e.summary)}</p></div>`
         : `<div class="entry-intro simple-only" data-rise style="--i:2"><p>${esc(e.summary)}</p></div>
@@ -1632,5 +1632,7 @@ ${newsletterBlock("footer")}
     shell();
     (pages[document.body.dataset.page] || (() => {}))();
     reveal();
+    // The page is on screen. js/structure3d.js waits for this to wire the 2D/3D switch on a structure plate.
+    document.dispatchEvent(new CustomEvent("atlas:page"));
   });
 })();

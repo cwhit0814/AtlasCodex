@@ -1,0 +1,837 @@
+{
+ "1-3-dmaa": {
+  "atoms": 25,
+  "name": "methylhexanamine",
+  "source": "pubchem"
+ },
+ "1-4-dmaa": {
+  "atoms": 25,
+  "name": "5-methylhexan-2-amine",
+  "source": "pubchem"
+ },
+ "5-amino-1mq": {
+  "atoms": 23,
+  "name": "5-amino-1-methylquinolinium",
+  "source": "pubchem"
+ },
+ "9-me-bc": {
+  "atoms": 24,
+  "name": "9-methyl-beta-carboline",
+  "source": "pubchem"
+ },
+ "acarbose": {
+  "atoms": 87,
+  "name": "acarbose",
+  "source": "pubchem"
+ },
+ "adrafinil": {
+  "atoms": 35,
+  "name": "adrafinil",
+  "source": "pubchem"
+ },
+ "aicar": {
+  "atoms": 32,
+  "name": "acadesine",
+  "source": "pubchem"
+ },
+ "albuterol": {
+  "atoms": 38,
+  "name": "albuterol",
+  "source": "pubchem"
+ },
+ "alpha-gpc": {
+  "atoms": 36,
+  "name": "choline alfoscerate",
+  "source": "pubchem"
+ },
+ "amphetamine": {
+  "atoms": 23,
+  "name": "amphetamine",
+  "source": "pubchem"
+ },
+ "anadrol": {
+  "atoms": 56,
+  "name": "oxymetholone",
+  "source": "pubchem"
+ },
+ "anastrozole": {
+  "atoms": 41,
+  "name": "anastrozole",
+  "source": "pubchem"
+ },
+ "anavar": {
+  "atoms": 52,
+  "name": "oxandrolone",
+  "source": "pubchem"
+ },
+ "andarine": {
+  "atoms": 49,
+  "name": "andarine",
+  "source": "pubchem"
+ },
+ "aniracetam": {
+  "atoms": 29,
+  "name": "aniracetam",
+  "source": "pubchem"
+ },
+ "aod-9604": {
+  "atoms": 249,
+  "name": "AOD-9604",
+  "source": "computed"
+ },
+ "ara-290": {
+  "atoms": 172,
+  "name": "cibinetide",
+  "source": "computed"
+ },
+ "ashwagandha": {
+  "atoms": 72,
+  "name": "withaferin A",
+  "source": "pubchem"
+ },
+ "atomoxetine": {
+  "atoms": 40,
+  "name": "atomoxetine",
+  "source": "pubchem"
+ },
+ "atx-304": {
+  "atoms": 35,
+  "name": "O304",
+  "source": "pubchem"
+ },
+ "bam15": {
+  "atoms": 35,
+  "name": "BAM15",
+  "source": "pubchem"
+ },
+ "bemethyl": {
+  "atoms": 22,
+  "name": "2-(ethylthio)benzimidazole",
+  "source": "pubchem"
+ },
+ "berberine": {
+  "atoms": 43,
+  "name": "berberine",
+  "source": "pubchem"
+ },
+ "bpap": {
+  "atoms": 41,
+  "name": "1-(benzofuran-2-yl)-2-propylaminopentane",
+  "source": "pubchem"
+ },
+ "bpc-157": {
+  "atoms": 198,
+  "name": "BPC 157",
+  "source": "computed"
+ },
+ "bremelanotide": {
+  "atoms": 142,
+  "name": "bremelanotide",
+  "source": "computed"
+ },
+ "bromantane": {
+  "atoms": 38,
+  "name": "bromantane",
+  "source": "pubchem"
+ },
+ "bupropion": {
+  "atoms": 34,
+  "name": "bupropion",
+  "source": "pubchem"
+ },
+ "cabergoline": {
+  "atoms": 70,
+  "name": "cabergoline",
+  "source": "pubchem"
+ },
+ "caffeine": {
+  "atoms": 24,
+  "name": "caffeine",
+  "source": "pubchem"
+ },
+ "ce-123": {
+  "atoms": 36,
+  "name": "ce-123",
+  "source": "pubchem"
+ },
+ "cjc-1295": {
+  "atoms": 527,
+  "name": "CJC-1295",
+  "source": "computed"
+ },
+ "clascoterone": {
+  "atoms": 63,
+  "name": "clascoterone",
+  "source": "pubchem"
+ },
+ "clenbuterol": {
+  "atoms": 35,
+  "name": "clenbuterol",
+  "source": "pubchem"
+ },
+ "clomiphene": {
+  "atoms": 57,
+  "name": "clomiphene",
+  "source": "pubchem"
+ },
+ "cms-121": {
+  "atoms": 43,
+  "name": "cms-121",
+  "source": "pubchem"
+ },
+ "coluracetam": {
+  "atoms": 48,
+  "name": "coluracetam",
+  "source": "pubchem"
+ },
+ "creatine": {
+  "atoms": 18,
+  "name": "creatine",
+  "source": "pubchem"
+ },
+ "cyclazodone": {
+  "atoms": 28,
+  "name": "cyclazodone",
+  "source": "pubchem"
+ },
+ "cytisine": {
+  "atoms": 28,
+  "name": "cytisine",
+  "source": "pubchem"
+ },
+ "dapoxetine": {
+  "atoms": 46,
+  "name": "dapoxetine",
+  "source": "pubchem"
+ },
+ "dhea": {
+  "atoms": 49,
+  "name": "dehydroepiandrosterone",
+  "source": "pubchem"
+ },
+ "dianabol": {
+  "atoms": 50,
+  "name": "methandrostenolone",
+  "source": "pubchem"
+ },
+ "dihexa": {
+  "atoms": 80,
+  "name": "dihexa",
+  "source": "computed"
+ },
+ "dnp": {
+  "atoms": 17,
+  "name": "2,4-dinitrophenol",
+  "source": "pubchem"
+ },
+ "doxepin": {
+  "atoms": 42,
+  "name": "doxepin",
+  "source": "pubchem"
+ },
+ "dsip": {
+  "atoms": 108,
+  "name": "delta sleep-inducing peptide",
+  "source": "computed"
+ },
+ "dutasteride": {
+  "atoms": 67,
+  "name": "dutasteride",
+  "source": "pubchem"
+ },
+ "ecdysterone": {
+  "atoms": 78,
+  "name": "20-hydroxyecdysone",
+  "source": "pubchem"
+ },
+ "eloralintide": {
+  "atoms": 636,
+  "name": "eloralintide",
+  "source": "computed"
+ },
+ "emoxypine": {
+  "atoms": 21,
+  "name": "emoxipine",
+  "source": "pubchem"
+ },
+ "enclomiphene": {
+  "atoms": 57,
+  "name": "enclomiphene",
+  "source": "pubchem"
+ },
+ "ephedrine": {
+  "atoms": 27,
+  "name": "ephedrine",
+  "source": "pubchem"
+ },
+ "epitalon": {
+  "atoms": 49,
+  "name": "epitalon",
+  "source": "pubchem"
+ },
+ "equipoise": {
+  "atoms": 77,
+  "name": "boldenone undecylenate",
+  "source": "pubchem"
+ },
+ "exemestane": {
+  "atoms": 46,
+  "name": "exemestane",
+  "source": "pubchem"
+ },
+ "ezetimibe": {
+  "atoms": 51,
+  "name": "ezetimibe",
+  "source": "pubchem"
+ },
+ "fasoracetam": {
+  "atoms": 30,
+  "name": "fasoracetam",
+  "source": "pubchem"
+ },
+ "finasteride": {
+  "atoms": 63,
+  "name": "finasteride",
+  "source": "pubchem"
+ },
+ "fladrafinil": {
+  "atoms": 35,
+  "name": "fladrafinil",
+  "source": "pubchem"
+ },
+ "flmodafinil": {
+  "atoms": 34,
+  "name": "flmodafinil",
+  "source": "pubchem"
+ },
+ "gb-115": {
+  "atoms": 62,
+  "name": "GB-115",
+  "source": "pubchem"
+ },
+ "gc-1": {
+  "atoms": 48,
+  "name": "sobetirome",
+  "source": "pubchem"
+ },
+ "ghk": {
+  "atoms": 48,
+  "name": "Glycyl-histidyl-lysine",
+  "source": "pubchem"
+ },
+ "ghk-cu": {
+  "atoms": 48,
+  "name": "GHK-Cu",
+  "source": "pubchem"
+ },
+ "ghrp-2": {
+  "atoms": 115,
+  "name": "pralmorelin",
+  "source": "computed"
+ },
+ "ghrp-6": {
+  "atoms": 120,
+  "name": "GHRP-6",
+  "source": "computed"
+ },
+ "glutathione": {
+  "atoms": 37,
+  "name": "glutathione",
+  "source": "pubchem"
+ },
+ "guanfacine": {
+  "atoms": 24,
+  "name": "guanfacine",
+  "source": "pubchem"
+ },
+ "gw501516": {
+  "atoms": 48,
+  "name": "GW501516",
+  "source": "pubchem"
+ },
+ "halotestin": {
+  "atoms": 53,
+  "name": "fluoxymesterone",
+  "source": "pubchem"
+ },
+ "hexarelin": {
+  "atoms": 123,
+  "name": "hexarelin",
+  "source": "computed"
+ },
+ "ipamorelin": {
+  "atoms": 101,
+  "name": "ipamorelin",
+  "source": "computed"
+ },
+ "isrib": {
+  "atoms": 54,
+  "name": "ISRIB",
+  "source": "pubchem"
+ },
+ "j-147": {
+  "atoms": 42,
+  "name": "J147",
+  "source": "pubchem"
+ },
+ "ketoconazole": {
+  "atoms": 64,
+  "name": "ketoconazole",
+  "source": "pubchem"
+ },
+ "kpv": {
+  "atoms": 54,
+  "name": "Lys-Pro-Val",
+  "source": "pubchem"
+ },
+ "kw-6356": {
+  "atoms": 47,
+  "name": "kw-6356",
+  "source": "pubchem"
+ },
+ "l-carnitine": {
+  "atoms": 26,
+  "name": "levocarnitine",
+  "source": "pubchem"
+ },
+ "letrozole": {
+  "atoms": 33,
+  "name": "letrozole",
+  "source": "pubchem"
+ },
+ "lgd-4033": {
+  "atoms": 35,
+  "name": "ligandrol",
+  "source": "pubchem"
+ },
+ "liraglutide": {
+  "atoms": 531,
+  "name": "liraglutide",
+  "source": "computed"
+ },
+ "lisdexamfetamine": {
+  "atoms": 44,
+  "name": "lisdexamfetamine",
+  "source": "pubchem"
+ },
+ "masteron": {
+  "atoms": 54,
+  "name": "drostanolone",
+  "source": "pubchem"
+ },
+ "melanotan-1": {
+  "atoms": 229,
+  "name": "afamelanotide",
+  "source": "computed"
+ },
+ "melanotan-2": {
+  "atoms": 143,
+  "name": "melanotan II",
+  "source": "computed"
+ },
+ "melatonin": {
+  "atoms": 33,
+  "name": "melatonin",
+  "source": "pubchem"
+ },
+ "meldonium": {
+  "atoms": 24,
+  "name": "meldonium",
+  "source": "pubchem"
+ },
+ "ment": {
+  "atoms": 49,
+  "name": "trestolone",
+  "source": "pubchem"
+ },
+ "metformin": {
+  "atoms": 20,
+  "name": "metformin",
+  "source": "pubchem"
+ },
+ "methylene-blue": {
+  "atoms": 39,
+  "name": "methylene blue",
+  "source": "computed"
+ },
+ "methylphenidate": {
+  "atoms": 36,
+  "name": "methylphenidate",
+  "source": "pubchem"
+ },
+ "minoxidil": {
+  "atoms": 30,
+  "name": "minoxidil",
+  "source": "pubchem"
+ },
+ "mirabegron": {
+  "atoms": 52,
+  "name": "mirabegron",
+  "source": "pubchem"
+ },
+ "mk-677": {
+  "atoms": 73,
+  "name": "ibutamoren",
+  "source": "pubchem"
+ },
+ "modafinil": {
+  "atoms": 34,
+  "name": "modafinil",
+  "source": "pubchem"
+ },
+ "mots-c": {
+  "atoms": 305,
+  "name": "MOTS-c",
+  "source": "computed"
+ },
+ "nad-plus": {
+  "atoms": 71,
+  "name": "NAD+",
+  "source": "pubchem"
+ },
+ "naltrexone": {
+  "atoms": 48,
+  "name": "naltrexone",
+  "source": "pubchem"
+ },
+ "nandrolone": {
+  "atoms": 46,
+  "name": "nandrolone",
+  "source": "pubchem"
+ },
+ "nebivolol": {
+  "atoms": 54,
+  "name": "nebivolol",
+  "source": "pubchem"
+ },
+ "neboglamine": {
+  "atoms": 42,
+  "name": "neboglamine",
+  "source": "pubchem"
+ },
+ "nefiracetam": {
+  "atoms": 36,
+  "name": "nefiracetam",
+  "source": "pubchem"
+ },
+ "nemifitide": {
+  "atoms": 93,
+  "name": "nemifitide",
+  "source": "computed"
+ },
+ "nicotinamide-riboside": {
+  "atoms": 33,
+  "name": "nicotinamide riboside",
+  "source": "pubchem"
+ },
+ "nicotine": {
+  "atoms": 26,
+  "name": "nicotine",
+  "source": "pubchem"
+ },
+ "nmn": {
+  "atoms": 37,
+  "name": "nicotinamide mononucleotide",
+  "source": "pubchem"
+ },
+ "nooglutyl": {
+  "atoms": 31,
+  "name": "nooglutyl",
+  "source": "pubchem"
+ },
+ "noopept": {
+  "atoms": 45,
+  "name": "omberacetam",
+  "source": "pubchem"
+ },
+ "nsi-189": {
+  "atoms": 57,
+  "name": "NSI-189",
+  "source": "pubchem"
+ },
+ "ondansetron": {
+  "atoms": 41,
+  "name": "ondansetron",
+  "source": "pubchem"
+ },
+ "orforglipron": {
+  "atoms": 113,
+  "name": "orforglipron",
+  "source": "computed"
+ },
+ "ostarine": {
+  "atoms": 42,
+  "name": "enobosarm",
+  "source": "pubchem"
+ },
+ "oxiracetam": {
+  "atoms": 21,
+  "name": "oxiracetam",
+  "source": "pubchem"
+ },
+ "oxytocin": {
+  "atoms": 135,
+  "name": "oxytocin",
+  "source": "computed"
+ },
+ "phenibut": {
+  "atoms": 26,
+  "name": "phenibut",
+  "source": "pubchem"
+ },
+ "phenylpiracetam": {
+  "atoms": 30,
+  "name": "phenylpiracetam",
+  "source": "pubchem"
+ },
+ "picamilon": {
+  "atoms": 27,
+  "name": "picamilon",
+  "source": "pubchem"
+ },
+ "piracetam": {
+  "atoms": 20,
+  "name": "piracetam",
+  "source": "pubchem"
+ },
+ "pitavastatin": {
+  "atoms": 55,
+  "name": "pitavastatin",
+  "source": "pubchem"
+ },
+ "pramipexole": {
+  "atoms": 31,
+  "name": "pramipexole",
+  "source": "pubchem"
+ },
+ "pramiracetam": {
+  "atoms": 46,
+  "name": "pramiracetam",
+  "source": "pubchem"
+ },
+ "primobolan": {
+  "atoms": 52,
+  "name": "metenolone",
+  "source": "pubchem"
+ },
+ "prl-8-53": {
+  "atoms": 44,
+  "name": "PRL-8-53",
+  "source": "computed"
+ },
+ "propranolol": {
+  "atoms": 40,
+  "name": "propranolol",
+  "source": "pubchem"
+ },
+ "proviron": {
+  "atoms": 54,
+  "name": "mesterolone",
+  "source": "pubchem"
+ },
+ "pyrilutamide": {
+  "atoms": 48,
+  "name": "pyrilutamide",
+  "source": "pubchem"
+ },
+ "rad-140": {
+  "atoms": 44,
+  "name": "RAD140",
+  "source": "pubchem"
+ },
+ "raloxifene": {
+  "atoms": 61,
+  "name": "raloxifene",
+  "source": "pubchem"
+ },
+ "resmetirom": {
+  "atoms": 41,
+  "name": "resmetirom",
+  "source": "pubchem"
+ },
+ "rosuvastatin": {
+  "atoms": 61,
+  "name": "rosuvastatin",
+  "source": "pubchem"
+ },
+ "ru-58841": {
+  "atoms": 44,
+  "name": "RU58841",
+  "source": "pubchem"
+ },
+ "selank": {
+  "atoms": 110,
+  "name": "selank",
+  "source": "computed"
+ },
+ "semaglutide": {
+  "atoms": 582,
+  "name": "semaglutide",
+  "source": "computed"
+ },
+ "semax": {
+  "atoms": 108,
+  "name": "semax",
+  "source": "computed"
+ },
+ "sildenafil": {
+  "atoms": 63,
+  "name": "sildenafil",
+  "source": "pubchem"
+ },
+ "sirolimus": {
+  "atoms": 144,
+  "name": "sirolimus",
+  "source": "computed"
+ },
+ "slu-pp-332": {
+  "atoms": 36,
+  "name": "SLU-PP-332",
+  "source": "pubchem"
+ },
+ "sr-9009": {
+  "atoms": 53,
+  "name": "SR9009",
+  "source": "pubchem"
+ },
+ "ss-31": {
+  "atoms": 95,
+  "name": "elamipretide",
+  "source": "computed"
+ },
+ "sunifiram": {
+  "atoms": 36,
+  "name": "sunifiram",
+  "source": "pubchem"
+ },
+ "superdrol": {
+  "atoms": 57,
+  "name": "methasterone",
+  "source": "pubchem"
+ },
+ "t3": {
+  "atoms": 35,
+  "name": "liothyronine",
+  "source": "pubchem"
+ },
+ "tadalafil": {
+  "atoms": 48,
+  "name": "tadalafil",
+  "source": "pubchem"
+ },
+ "tak-653": {
+  "atoms": 49,
+  "name": "TAK-653",
+  "source": "pubchem"
+ },
+ "taltirelin": {
+  "atoms": 52,
+  "name": "taltirelin",
+  "source": "pubchem"
+ },
+ "tamoxifen": {
+  "atoms": 57,
+  "name": "tamoxifen",
+  "source": "pubchem"
+ },
+ "telmisartan": {
+  "atoms": 69,
+  "name": "telmisartan",
+  "source": "pubchem"
+ },
+ "tesofensine": {
+  "atoms": 44,
+  "name": "tesofensine",
+  "source": "pubchem"
+ },
+ "testosterone": {
+  "atoms": 49,
+  "name": "testosterone",
+  "source": "pubchem"
+ },
+ "thozalinone": {
+  "atoms": 27,
+  "name": "thozalinone",
+  "source": "pubchem"
+ },
+ "thymosin-alpha-1": {
+  "atoms": 432,
+  "name": "thymalfasin",
+  "source": "computed"
+ },
+ "tirzepatide": {
+  "atoms": 689,
+  "name": "tirzepatide",
+  "source": "computed"
+ },
+ "tongkat-ali": {
+  "atoms": 53,
+  "name": "eurycomanone",
+  "source": "pubchem"
+ },
+ "topilutamide": {
+  "atoms": 38,
+  "name": "topilutamide",
+  "source": "pubchem"
+ },
+ "tranylcypromine": {
+  "atoms": 21,
+  "name": "tranylcypromine",
+  "source": "pubchem"
+ },
+ "trazodone": {
+  "atoms": 48,
+  "name": "trazodone",
+  "source": "pubchem"
+ },
+ "trenbolone": {
+  "atoms": 42,
+  "name": "trenbolone",
+  "source": "pubchem"
+ },
+ "tropisetron": {
+  "atoms": 41,
+  "name": "tropisetron",
+  "source": "pubchem"
+ },
+ "turinabol": {
+  "atoms": 50,
+  "name": "4-chlorodehydromethyltestosterone",
+  "source": "pubchem"
+ },
+ "unifiram": {
+  "atoms": 35,
+  "name": "unifiram",
+  "source": "pubchem"
+ },
+ "varenicline": {
+  "atoms": 29,
+  "name": "varenicline",
+  "source": "pubchem"
+ },
+ "viloxazine": {
+  "atoms": 36,
+  "name": "viloxazine",
+  "source": "pubchem"
+ },
+ "vitamin-b12": {
+  "atoms": 181,
+  "name": "cyanocobalamin",
+  "source": "computed"
+ },
+ "winstrol": {
+  "atoms": 56,
+  "name": "stanozolol",
+  "source": "pubchem"
+ },
+ "yk-11": {
+  "atoms": 65,
+  "name": "YK-11",
+  "source": "pubchem"
+ },
+ "yohimbine": {
+  "atoms": 52,
+  "name": "yohimbine",
+  "source": "pubchem"
+ }
+}

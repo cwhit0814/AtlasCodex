@@ -338,7 +338,7 @@
     summary: "The last three amino acids of α-MSH, which keep its anti-inflammatory effect. It reduced colitis in mice. There are no human trials.",
     names: "A research peptide derived from α-melanocyte-stimulating hormone. Not in clinical development.",
     structure: "Lys-Pro-Val. Molecular weight about 342.4 g/mol.",
-    pubchem: "KPV peptide", p: [["Anti-inflammatory signal", 2], ["Human evidence", 0], ["Risk load", 1, 1], ["Evidence quality", 1]],
+    pubchem: "Lys-Pro-Val", p: [["Anti-inflammatory signal", 2], ["Human evidence", 0], ["Risk load", 1, 1], ["Evidence quality", 1]],
     r: [noHuman, vendor],
     a: [["NF-κB", "animal", "Reduced inflammatory signaling; enters intestinal cells through the PepT1 transporter"], ["Colitis", "animal", "Reduced inflammation in mouse colitis models"]],
     t: [], noTrials: "It has never been tested in human trials. The strongest evidence is from mice, where oral KPV, taken up through the PepT1 transporter, reduced chemically induced colitis and inflammatory cytokines.", noTrialsRefs: [639, 640],

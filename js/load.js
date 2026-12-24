@@ -7,4 +7,4 @@
 const atlasV = (() => { try { return new URL(document.currentScript.src).searchParams.get("v") || ""; } catch (e) { return ""; } })();
 ["data", "entries-aas", "entries-noots", "entries-noots-2", "entries-metabolic", "entries-fatloss", "builder", "entries-faq-1", "entries-faq-2",
   "entries-cns", "entries-products", "entries-guides", "pk", "pk-reported", "dosing", "dosing-reported", "monitoring", "interactions", "legal", "entries-new",
-  "refs-research", "refs-legal", "refs-pk", "refs-pk2", "anecdotes", "buy", "uses", "simple", "stacks", "versus", "app"].forEach((f) => document.write(`<script src="js/${f}.js${atlasV ? `?v=${atlasV}` : ""}"><\/script>`));
+  "refs-research", "refs-legal", "refs-pk", "refs-pk2", "anecdotes", "buy", "uses", "simple", "stacks", "versus", "structure3d", "app"].forEach((f) => document.write(`<script src="js/${f}.js${atlasV ? `?v=${atlasV}` : ""}"><\/script>`));

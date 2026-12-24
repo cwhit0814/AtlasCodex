@@ -364,7 +364,7 @@ if (hasUrl) {
 /* Cache busting. Every page's script and stylesheet links carry ?v=<fingerprint of all of js/ and css/>, and
  * js/load.js hands the same ?v= to the scripts it loads. Without it, phones kept running yesterday's app.js
  * after a refresh. The fingerprint reads line endings as LF, so a Windows checkout and the server agree. */
-const assetFiles = ["js", "css"].flatMap((d) => fs.readdirSync(path.join(root, d)).filter((f) => /\.(js|css)$/.test(f)).sort().map((f) => path.join(d, f)));
+const assetFiles = ["js", "css", "vendor"].flatMap((d) => fs.readdirSync(path.join(root, d)).filter((f) => /\.(js|css)$/.test(f)).sort().map((f) => path.join(d, f)));
 const VERSION = require("crypto").createHash("sha1").update(assetFiles.map((f) => f + "\0" + norm0(fs.readFileSync(path.join(root, f), "utf8"))).join("\0")).digest("hex").slice(0, 10);
 const stamp = (h) => h.replace(/((?:src|href)="(?:js|css)\/[\w.-]+\.(?:js|css))(?:\?v=[\w]*)?"/g, (m, a) => `${a}?v=${VERSION}"`);
 for (const p of [...top, "entry.html", "stack.html"]) if (!files.has(p)) files.set(p, fs.readFileSync(path.join(root, p), "utf8").replace(/\r\n/g, "\n"));
