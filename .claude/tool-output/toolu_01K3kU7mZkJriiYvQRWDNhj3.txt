@@ -1,0 +1,380 @@
+[navigate] Navigated to https://maxpharma.wiki/database?slug=trenbolone
+[computer:wait] Waited for 3 seconds
+[get_page_text] Title: Trenbolone - Maximum Pharma Archive
+URL: https://maxpharma.wiki/database?slug=trenbolone
+Source element: <main>
+---
+back to database
+
+// anabolic steroids
+
+Trenbolone
+
+19-nor
+· Injectable
+· not yet reviewed
+· 57 refs
+
+Names and origin
+Patented by Roussel-Uclaf in the early 1960s. Marketed for humans in France as Hexabolan by Laboratoires Phartec from 1972 to 1975, then as Parabolan by Negma Laboratoires from 1980 to 1997, when the authorization was withdrawn on the French medicines agency recommendation over off-label diversion. Veterinary trenbolone acetate implants were FDA-approved in the United States in 1987, and the compound has been explicitly prohibited by WADA since 1 January 2004.
+
+Structure
+A 19-nor built on an estratriene or trienolone scaffold: nandrolone's skeleton carrying additional double bonds at the 9 and 11 positions. The 17-alpha-methyl oral sister compound is methyltrienolone, also called R1881, which is a separate compound and is where the oral liver-toxicity literature actually sits.
+
+Profile
+Anabolism
+5/5
+MEMBERS
+5.0/5 · 7
+Strength
+5/5
+MEMBERS
+4.9/5 · 7
+Cosmetic / dryness
+4/5
+MEMBERS
+4.3/5 · 6
+Hair loss
+3/5
+MEMBERS
+2.7/5 · 6
+Risk load
+5/5
+MEMBERS
+4.7/5 · 6
+Evidence quality
+2/5
+Scored relative to other AAS at typical doses, not on an absolute scale.
+Member scores are unverified self-reported opinion and are not part of the archive’s assessment.
+Risk and monitoring
+Liver
+moderate
++
+Not established. The one short human study found no material change in measured liver proteins over about two weeks
+contested
+Lipids
+high
++
+Severe HDL suppression
+anecdotal
+Blood pressure
+high
++
+Increased
+anecdotal
+Hematocrit
++
+not yet filled
+Cardiac
+high
++
+Myocardial infarction and cardiac-marker elevation appear among aggregated case reports. Class-wide, elevated interleukin 8 and matrix metalloproteinase 9 are associated with myocardial pathology in anabolic steroid users
+human observational
+Renal
+moderate
++
+Kidney stress markers may rise. Acute kidney injury appears among the aggregated case reports, and animal exposure is described as causing dose-dependent kidney hypertrophy
+animal
+Gyno / prolactin
+moderate
+Progestogenic and prolactin-related effects are real and can be annoying to manage
+anecdotal
+Receptor and hormonal activity
+Androgen receptor
+in vitro
+Similar to dihydrotestosterone at the recombinant human androgen receptor. Figures against testosterone at 100 range from about 150 to 250, 190 to 197, and 348 depending on the assay
++
+
+relative to Testosterone, set to 100
+
+Trenbolone binds and activates the androgen receptor more strongly than testosterone. That much is consistent everywhere. The number is not, and the figures in circulation are not equally good. The strongest measurement is against the recombinant HUMAN androgen receptor, where 17beta-trenbolone showed affinity similar to dihydrotestosterone. That is a human receptor and a comparison to a real hormone rather than to an index, which is why it leads this row. A separate systematic panel, measuring androgen, progestin, mineralocorticoid and glucocorticoid binding in one study, reports about 197 against testosterone at 100. That is broadly consistent with the human result, since DHT sits in the same region on that kind of scale. The wider spread, from roughly 150 to 250 up to 348, comes from different assays in different models and is not a range of measurements of one quantity. A figure of 348 and a figure of 197 are not a disagreement about trenbolone so much as a difference between two experiments, and averaging them would produce a number nobody measured. A proposed consequence, argued rather than measured: high-affinity AR occupancy may sequester transcriptional coactivators shared with the estrogen receptor, weakening estradiol-driven transcription without lowering serum estradiol. Satellite-cell work found AR mRNA increased only at 0.001 nM, while higher concentrations produced about a 1.5-fold increase in thymidine incorporation. The step from that to an expanded AR pool at the exposures people actually use is a cross-model inference.
+
+Referenced: 175, 162, 4
+Anabolic : androgenic ratio
+animal
+No single ratio, but the dissociation is measured and it belongs to the dose: muscle up 35 to 40 percent at every dose, prostate held at control level only at the lowest
++
+Aromatase substrate
+established
+No - the 4,9,11-triene structure is resistant to aromatase
++
+Estrogen receptor
+in vitro
+Very weak direct activity. Relative binding around 0.183 to 0.2% of estradiol, with transcription reported not to scale meaningfully upward at higher concentrations
++
+Progesterone receptor
+in vitro
+Agonist. Slightly higher affinity than progesterone at the bovine progestin receptor; about 74 against progesterone at 100 in a separate rat panel
++
+Glucocorticoid receptor
+in vitro
+Concentration-dependent antagonist. Blocked dexamethasone-driven transcription in vitro, and produced adrenal changes and anti-catabolic effects in rats
++
+Mineralocorticoid / water retention
+mechanistic
+Minimal water retention. It does not aromatise
++
+5-alpha reductase
+mechanistic
+Not a substrate - resistant to 5-alpha reductase
++
+SHBG
+in vitro
+Binds human SHBG much more weakly than dihydrotestosterone
++
+Niche properties
+contested
+Proposed suppression of adipose aromatase via GR antagonism, AR and ER coactivator competition, weak mineralocorticoid binding, thyroid and prolactin effects in animals, and reproductive-axis suppression
++
+Human clinical record
+German clinical pharmacology study, the only controlled human administration located
+human observational
+a handful of volunteers, three for the anabolic record and four women / 5 or 10 mg / about two weeks
+Two of three subjects showed nitrogen retention and one did not. Urinary 17-ketosteroids fell. Four women had cycle disruption: two periods one to two weeks late, and two instances of longer-than-usual bleeding. Clotting and measured liver proteins were described as flat. The nitrogen-retention result is emphasised at 5 mg.
+German, print only, from the Hanover pharmacology literature. Route is not consistently clear, and exact totals and baseline tables are incomplete. Funding is not stated. This is a short pharmacological comparison rather than a therapeutic trial, and two weeks establishes nothing about long-term safety.
+Referenced: 156
+No controlled trial exists at the doses in use
+established
+negative finding
+A 2010 review states plainly that its authors are unaware of any published controlled studies of trenbolone administration in humans. The French marketing authorization was granted under standards that predate controlled clinical trials as a requirement, and the foundational dossier rested primarily on rat assays. The compound with one of the strongest reputations in the library has close to the weakest clinical file.
+Referenced: 161, 164, 165
+Malnutrition, cirrhosis and osteoporosis, 31 cases
+human observational
+31 patients with cirrhosis or other chronic liver disease / dose not recoverable / two months
+The authors reportedly described therapeutic effects. Numerical results are unavailable because the underlying publication could not be located.
+Known only through an indirect citation in an experimental pharmacology handbook. The identity of the paper, and even the formulation used, remain uncertain. It is frequently asserted that no human study of trenbolone exists at all. This one does.
+Aggregated case reports
+human observational
+13 adult men, ages 20 to 43 / combined weekly AAS doses 175 to 1,400 mg / durations not consistently recoverable
+Reported events include psychosis, delusions, violence, myocardial infarction, acute kidney injury, cholestatic hepatitis with jaundice, rhabdomyolysis with elevated creatine phosphokinase, fever, vomiting, muscle cramps, new-onset diabetes and hyperglycemia, hypertension, injection-depot infection, and severe inflammatory acne.
+Separate case reports aggregated by a speaker rather than a published series. Individual trenbolone doses are often unreported and multiple compounds were involved in many of them, with testosterone and methandrostenolone specifically named in relation to the psychiatric cases. One published murder case involved chronic metandienone and trenbolone together. None of this establishes a causal trenbolone-only outcome.
+Referenced: 177, 184
+Global Drug Survey 2024, health harms with and without trenbolone
+human observational
+1,146 men reporting past-year anabolic steroid use, mean age 31.5
+An international comparison of health harms between men who use anabolic steroids with trenbolone and without it. The citation annotation identifies the comparison but gives no numerical outcome, so no result is stated here.
+Referenced: 152
+Trenbolone, psychological distress and aggression
+human observational
+online survey, 282 males
+Higher trenbolone dose was significantly associated with higher verbal aggression after controlling for age and BMI. A companion qualitative study explored cognitive and psychological experiences in the same community.
+Referenced: 154, 153
+Dosing
+Typical range
+Lower range: 30-75 mg/week. Advanced: 75-300 mg/week. Very high exposure: 500-700+ mg/week, a range carrying substantially greater risk and strongly discouraged
+anecdotal
+Duration
++
+Six to eight weeks is the commonly stated maximum, or sooner if bloodwork deteriorates
+anecdotal
+Frequency
++
+Daily or every other day, as small divided administrations rather than one weekly injection
+anecdotal
+Timing
++
+Not a meaningful variable, even on the acetate
+mechanistic
+Cycle placement
++
+Commonly in the final weeks before a contest, and run alongside a testosterone base
+anecdotal
+Notes
+Several ranges circulate and they do not agree. The oldest figure is two 76 mg Parabolan ampoules weekly, about 100 mg of trenbolone base. Figures reaching 1,000 to 1,400 mg weekly appear at the top end. A much lower range of 50 to 75 mg weekly also circulates, treating anything above 75 mg weekly as disproportionately harmful, while acknowledging that tolerance at 350 mg weekly is reported. The only investigated human doses are 5 and 10 mg over about two weeks, far below every one of those figures. Historical label and patent doses, for the record: the Hexabolan label described one ampoule every 10 to 15 days at 50 mg of trenbolone base equivalent, and the patent posology for the hexahydrobenzylcarbonate ester was 25 to 250 mg. For women no sustainable dose is endorsed; 50 to 75 mg weekly split into daily administrations in the final weeks before a contest is reported, with nothing behind it.
+anecdotal
+Effects
+Lean mass
++
+Large and dry, and reported as the strongest of any compound in this library at equivalent milligrams
+anecdotal
+Strength
+Pronounced, and reported as arriving faster than the size does
+anecdotal
+Fullness
+Pronounced dry and lean appearance
+anecdotal
+Water retention
++
+Minimal
+mechanistic
+Fat loss
+Strong cosmetic fat-loss effect reported
+anecdotal
+Appetite
++
+Reports split, with suppression more commonly described than increase
+anecdotal
+Endurance
+Impaired, with shortness of breath
+anecdotal
+Recovery
++
+Improved recovery is commonly reported, and is undercut by the sleep disruption
+anecdotal
+Libido
++
+Changes reported in both directions
+contested
+Mood
+high
++
+Irritability, mood instability and verbal aggression, now measured rather than argued about
+human observational
+Hair and skin
+moderate
++
+Marked androgenic effect on scalp and skin
+anecdotal
+Neuro / mood
+high
++
+Anxiety, anhedonia, insomnia, not feeling like oneself, irritability and verbal aggression. Psychosis, delusions and violence appear in case reports
+human observational
+Pharmacokinetics
+Acetate
+t½ 1–3d
+secondary
+Enanthate
+t½ 4.5–11d
+app dataset
+Hexahydrobenzylcarbonate
+t½ ~8d
+app dataset
+Half life
++
+Acetate about 1 to 3 days, enanthate about 4.5 to 10.5 days, hexahydrobenzylcarbonate about 8 days
+anecdotal
+Time to peak
+not yet filled
+Bioavailability
++
+Oral bioavailability is poor relative to 17alpha-alkylated methyltestosterone
+mechanistic
+Detection window
++
+Single 10 mg oral unesterified dose: up to 6 days. Single 25 mg oral acetate: up to 32 days. Oral 0.04 mg/kg: beyond 72 hours, where the study ended
+human observational
+Metabolism notes
+Different esters mainly change half-life and clearance; Tren A carries the highest "tren cough" risk of the listed esters
+anecdotal
+References
+4
+Saartok T, Dahlberg E, Gustafsson JA. Relative binding affinity of anabolic-androgenic steroids: comparison of the binding to the androgen receptors in skeletal muscle and in prostate, as well as to sex hormone-binding globulin. Endocrinology. 1984;114(6):2100-2106.
+144
+Kruskemper HL, Noell G. Liver toxicity of a new anabolic agent: methyltrienolone (17alpha-methyl-4,9,11-estratriene-17beta-ol-3-one). Steroids. 1966;8(1):13-24. Concerns the 17alpha-methyl oral sister compound, not trenbolone itself.
+145
+Nomine G, Bucourt R, Pierdet A, inventors; Roussel-Uclaf, assignee. Nouveaux steroides estratrienes et procede de preparation. French patent FR1380414A. Filed 1962; granted 1964. The trenbolone base synthesis.
+146
+Dictionnaire Vidal 1975, 51st ed. Paris: Office de Vulgarisation Pharmaceutique; 1975. Hexabolan entry, Laboratoires Phartec.
+147
+Dictionnaire Vidal 1996. Paris: Vidal SA; 1996. Parabolan entry, Negma Laboratoires.
+148
+Parabolan prescribing insert. Negma Laboratoires, Buc, France. A.M.M. 304.932.0.
+149
+Mondenard JP. Dictionnaire du Dopage: Fiche Trenbolone. dopagedemondenard.com. Documents the 1972-1997 French commercial history and the stated cause of the 1997 withdrawal.
+150
+US Food and Drug Administration. New Animal Drug Application NADA 138-612: Finaplix-H and Finaplix-S (Roussel-Uclaf, sponsor). Approved 1987. Each pellet contains 20 mg trenbolone acetate.
+151
+World Anti-Doping Agency. Prohibited List, all editions 2004 to 2026. Trenbolone listed in Section S1 since 1 January 2004.
+152
+Bonenti B, et al. The Trenbolo(g)ne sandwich: an international study comparing health harms among men who use anabolic-androgenic steroids with and without trenbolone. Drug and Alcohol Review. 2026;45:e70162. doi:10.1111/dar.70162 Data source Global Drug Survey 2024, n=1,146 men, mean age 31.5.
+153
+Piatkowski TM, et al. "My mind pretty much went to mush": a qualitative exploration of trenbolone in the performance and image enhancing drug community. Drug and Alcohol Review. 2023. doi:10.1111/dar.13656
+154
+Piatkowski TM, et al. Examining the association between trenbolone, psychological distress, and aggression among males who use anabolic-androgenic steroids. International Journal of Drug Policy. 2024;134. Online survey, n=282.
+155
+World Health Organization; Joint FAO/WHO Expert Committee on Food Additives. Trenbolone acetate: observations in human beings. WHO Food Additives Series 23. 1987.
+156
+Kruskemper HL, Morgner KD, Noell G. Klinische Pharmakologie von Trienolonen, eine Gruppe neuartiger anabol wirksamer Oestran-Derivate. Arzneimittelforschung. 1967;17:449-454. German, print only.
+157
+Dictionnaire Vidal 1972, 48th ed. Paris: Office de Vulgarisation Pharmaceutique; 1972. Hexabolan entry, Laboratoires Phartec, p.744. Tolerance text claims "absence totale d'hepato-toxicite".
+158
+Roussel-Uclaf, assignee. British patent GB1193099. 1970. Hexahydrobenzylcarbonate of trenbolone. Stated adult dose 37 to 370 mg. Image-only scan; indication text read from the scan rather than machine-verified.
+159
+Spranger B, Metzler M. Disposition of 17beta-trenbolone in humans. Journal of Chromatography. 1991;564(2):485-492.
+160
+Tremolieres J, Velluz L. L'etude, en chambre metabolique, d'une nouvelle hormone steroide trienique. Bulletin de l'Academie Nationale de Medecine. 1965;149(1-2):14-17.
+161
+Yarrow JF, McCoy SC, Borst SE. Tissue selectivity and potential clinical applications of trenbolone (17beta-hydroxyestra-4,9,11-trien-3-one): a potent anabolic steroid with reduced androgenic and estrogenic activity. Steroids. 2010;75(6):377-389. Section 5.5: "We are unaware of any controlled studies which have been published regarding the effects of 17beta-TBOH administration in humans."
+162
+Delettre J, Mornon JP, Lepicard G, Ojasoo T, Raynaud JP. Steroid flexibility and receptor specificity. Journal of Steroid Biochemistry. 1980;13(1):45-59. PMID 7382482. Trenbolone (RU 2341) Table 4 relative binding affinities. The paper and its scope, competition of delta-4,9 and delta-4,9,11 steroids at progestin, androgen, mineralocorticoid and glucocorticoid receptors, were confirmed; the individual figures were not read from the full text.
+163
+World Health Organization; Joint FAO/WHO Expert Committee on Food Additives. Trenbolone acetate toxicological monograph. WHO Food Additives Series 25, 34th meeting. 1989. Genotoxicity weight-of-evidence verdict "unlikely". Study references tagged as submitted by Roussel-Uclaf.
+164
+Roussel-Uclaf, assignee. New estrane derivatives, compositions incorporating them and processes for their preparation. GB patent 1,035,683 A. 1966. Claim 5 recites "a therapeutic composition for use in human or veterinary medicine". Posology 5 to 50 mg per day. No human clinical data.
+165
+Nedelec L, Costerousse G, inventors; Roussel-Uclaf, assignee. Brevet Special de Medicament FR 5.979M. Filed 1966; granted 1968. First patent covering trenbolone hexahydrobenzylcarbonate, the Hexabolan and Parabolan ester. Posology 25 to 250 mg.
+166
+Ye F, et al. Preferential effects of trenbolone on androgen-dependent protein and fat metabolism in orchidectomized rats. Journal of Applied Physiology. 2014;116(1):59-67.
+167
+McTernan PG, et al. Glucocorticoid regulation of P450 aromatase activity in human adipose tissue: gender and site differences. Journal of Clinical Endocrinology and Metabolism. 2002;87(3):1327-36.
+168
+Wilson VS, et al. In vitro and in vivo effects of 17beta-trenbolone: a feedlot effluent contaminant. Toxicological Sciences. 2002;70(2):202-11.
+169
+Danhaive PA, Rousseau GG. Evidence for sex-dependent anabolic response to androgenic steroids mediated by muscle glucocorticoid receptors. Journal of Steroid Biochemistry. 1988;29(6):575-81.
+170
+Polari L, et al. Glucocorticoid receptor-dependent regulation of aromatase expression in male adipose tissue. Endocrinology. 2015;156(3):1133-42.
+171
+Zhao Y, Mendelson CR, Simpson ER. Characterization of the sequences of the human CYP19 (aromatase) gene that mediate regulation by glucocorticoids in adipose stromal cells and fetal hepatocytes. Molecular Endocrinology. 1995;9(3):340-9.
+172
+De Amicis F, et al. AIB1 sequestration by androgen receptor inhibits estrogen-dependent cyclin D1 expression in breast cancer cells. BMC Cancer. 2019;19:1038. doi:10.1186/s12885-019-6262-4
+173
+Kamanga-Sollo E, et al. IGF-I mRNA levels in bovine satellite cell cultures. Journal of Cellular Physiology. 2004;201(2):181-9.
+174
+Mittelman-Smith MA, et al. Role for kisspeptin/neurokinin B/dynorphin (KNDy) neurons in cutaneous vasodilatation and the estrogen modulation of body temperature. PNAS. 2012;109(48):19846-19851. doi:10.1073/pnas.1211517109
+175
+Bauer ERS, Daxenberger A, Petri T, Sauerwein H, Meyer HHD. Characterisation of the affinity of different anabolics and synthetic hormones to the human androgen receptor, human sex hormone binding globulin and to the bovine progestin receptor. APMIS. 2000;108(12):838-846. doi:10.1111/j.1600-0463.2000.tb00007.x 17beta-trenbolone showed affinity to the recombinant human androgen receptor similar to dihydrotestosterone, slightly higher affinity to the bovine progestin receptor than progesterone, and affinity to human SHBG much lower than dihydrotestosterone.
+176
+Gregersen I, et al. Elevated interleukin 8 and matrix metalloproteinase 9 levels are associated with myocardial pathology in users of anabolic-androgenic steroids. European Journal of Preventive Cardiology. 2024;31(12):1469-1476. doi:10.1093/eurjpc/zwae126 Anabolic steroid users generally, not trenbolone specifically.
+177
+Aknouche F, et al. Anabolic steroids and extreme violence: a case of murder after chronic intake and under acute influence of metandienone and trenbolone. International Journal of Legal Medicine. 2021;135(4):1449-1453. doi:10.1007/s00414-021-02587-y Two compounds; attribution to either alone is not possible.
+178
+Belelli D, Lambert JJ. Neurosteroids: endogenous regulators of the GABA-A receptor. Nature Reviews Neuroscience. 2005;6(7):565-575.
+179
+Skovlund CW, et al. Association of hormonal contraception with depression. JAMA Psychiatry. 2016;73(11):1154-1162. Contraceptive epidemiology in women, used as directional evidence only.
+180
+Zuo X, et al. 17beta-trenbolone increases circulating myeloid-derived MMP8 in CSDS-induced mice and drives depressive tendencies to social threat. Environmental Research. 2025;285:122733. doi:10.1016/j.envres.2025.122733
+181
+Zuo X, et al. 17beta-trenbolone modulates anxiety-related synaptic plasticity by affecting the interaction between hippocampal TACR3 and systemic testosterone in male mice. Environmental Research. 2025;279:121796. doi:10.1016/j.envres.2025.121796
+182
+Borecki K, et al. Neurological effects of anabolic-androgenic steroid use: a focus on trenbolone. Endokrynologia Polska. 2024;75(3):267-278. doi:10.5603/ep.99130
+183
+Zhang S, et al. Effects of 17beta-trenbolone exposure on sex hormone synthesis and social behaviours in adolescent mice. Chemosphere. 2020;245:125679. doi:10.1016/j.chemosphere.2019.125679
+184
+Pope HG, Kanayama G, Hudson JI, Kaufman MJ. Anabolic-androgenic steroids, violence, and crime: two cases and literature review. American Journal on Addictions. 2021;30(5):423-432. doi:10.1111/ajad.13157
+185
+Lamb H, Dunn M, Havnes IA, Piatkowski T. "I go back to it every f**king time": the normalization of problematic trenbolone use in online anabolic-androgenic steroid communities. Addiction Research and Theory. 2024. doi:10.1080/16066359.2024.2352092
+186
+Rasmussen JJ, et al. Serum insulin-like factor 3 levels are reduced in former androgen users, suggesting impaired Leydig cell capacity. Journal of Clinical Endocrinology and Metabolism. 2021;106(7):e2664-e2672. doi:10.1210/clinem/dgab129 Former androgen users generally, not trenbolone specifically.
+187
+Pinna G, Costa E, Guidotti A. Changes in brain testosterone and allopregnanolone biosynthesis elicit aggressive behavior. PNAS. 2005;102(6):2135-2140. doi:10.1073/pnas.0409643102
+188
+Thomas KM, Rodway RG. Effects of trenbolone acetate on adrenal function and hepatic enzyme activities in female rats. Journal of Endocrinology. 1983;98(1):121-127.
+189
+Ankley GT, et al. Effects of the androgenic growth promoter 17-beta-trenbolone on fecundity and reproductive endocrinology of the fathead minnow. Environmental Toxicology and Chemistry. 2003;22(6):1350-1360.
+190
+Yarrow JF, et al. 17beta-hydroxyestra-4,9,11-trien-3-one (trenbolone) exhibits tissue selective anabolic activity. American Journal of Physiology Endocrinology and Metabolism. 2011;300(4):E650-60.
+191
+McCoy SC, et al. 17beta-hydroxyestra-4,9,11-trien-3-one (trenbolone) preserves bone mineral density in orchiectomized rats without prostate enlargement. Bone. 2012;51(4):667-673.
+192
+Lee HS, et al. Veterinary drug 17beta-trenbolone promotes proliferation of human prostate cancer cell line through Akt/AR signaling. Chemosphere. 2018;198:364-369.
+254
+Piatkowski T, De Andrade D, Neumann D, Tisdale C, Dunn M. Examining the association between trenbolone, psychological distress, and aggression among males who use anabolic-androgenic steroids. International Journal on Drug Policy. 2024;134:104636. doi:10.1016/j.drugpo.2024.104636 An online survey of 282 males using anabolic steroids, of whom 33 percent were currently using trenbolone, 55.3 percent had used it previously and 11.7 percent never had. Participants completed the Kessler Psychological Distress Scale and the Buss and Perry Aggression Questionnaire. After controlling for age and BMI, trenbolone dose was significantly associated with higher verbal aggression, p=0.045. Never-users did not differ from users on age, height, weight or BMI. Self-reported, self-selected dosing, no randomisation and no control over what else was being taken, so it establishes an association rather than causation. It is the first quantitative human measurement of the claim that dominates discussion of this compound.
+255
+Bonenti B, Ahmadinejad B, Puljevic C, Ferris J, Winstock A, Ganson KT, et al. The Trenbolone Sandwich: an international study comparing health harms among men who use anabolic-androgenic steroids with and without trenbolone. Drug and Alcohol Review. 2026;45(4):e70162. doi:10.1111/dar.70162 1146 men reporting past-year anabolic steroid use in the Global Drug Survey 2024, split into 237 who had used injectable trenbolone in the past 12 months and 909 who had used other compounds but not trenbolone. Psychosocial concerns including mood instability, irritability and depressive symptoms were all significantly more common in the trenbolone group, p less than 0.001, with effect sizes of 0.13 to 0.20. Cardiovascular and hepatic concerns were also significantly more prevalent, p less than 0.001, effect sizes 0.18 to 0.20, and harms clustered more densely in that group. Self-reported concerns rather than measured outcomes, and men who choose trenbolone may differ from those who do not in ways the comparison cannot adjust for.
+256
+Zelleroth S, Stam F, Nylander E, Kjellgren E, Gising J, Larhed M, Gronbladh A, Hallberg M. The decanoate esters of nandrolone, testosterone, and trenbolone induce steroid specific memory impairment and somatic effects in the male rat. Hormones and Behavior. 2024;161:105501. doi:10.1016/j.yhbeh.2024.105501 Male Wistar rats given the decanoate ester of nandrolone, testosterone or trenbolone, comparing them head to head rather than as a cocktail, which is what makes it useful: recreational use combines compounds and most animal work follows suit, so compound-specific effects are rarely separable. Memory impairment and somatic effects differed by steroid. A rodent study at supratherapeutic dosing, so it demonstrates that the compounds differ from each other rather than establishing any human effect.
+259
+Lizardo KC, Merchant S, Drone E. Hypercalcemia from trenbolone use: a case report. Cureus. 2026;18(1):e102580. doi:10.7759/cureus.102580 A single reported case of hypercalcemia attributed to trenbolone use. One patient, and the mechanism is not established, so it records that the presentation has occurred rather than how often or why.
+261
+Hershberger LG, Shipley EG, Meyer RK. Myotrophic activity of 19-nortestosterone and other steroids determined by modified levator ani muscle method. Proceedings of the Society for Experimental Biology and Medicine. 1953;83(1):175-180. doi:10.3181/00379727-83-20301 The assay every anabolic-to-androgenic ratio in circulation derives from. It measures the weight of the levator ani muscle as the anabolic endpoint against the ventral prostate or seminal vesicles as the androgenic endpoint, in castrated rats. Cited here for the method rather than for figures: this paper predates structured abstracts and its contents are not retrievable online.
+270
+Yarrow JF, Conover CF, McCoy SC, Lipinska JA, Santillana CA, Hance JM, Cannady DF, VanPelt TD, Sanchez J, Conrad BP, Pingel JE, Wronski TJ, Borst SE. 17beta-Hydroxyestra-4,9,11-trien-3-one (trenbolone) exhibits tissue selective anabolic activity: effects on muscle, bone, adiposity, hemoglobin, and prostate. American Journal of Physiology, Endocrinology and Metabolism. 2011;300(4):E650-E660. doi:10.1152/ajpendo.00440.2010 The measurement that the historical rodent ratios for this compound never provided. Male F344 rats, orchiectomised or left intact, given graded doses of trenbolone enanthate, supraphysiological testosterone enanthate or vehicle for 29 days. Every trenbolone dose and the testosterone comparator raised levator ani and bulbocavernosus muscle mass 35 to 40 percent above shams. The separation is in the dose response, not in a single number: the lowest trenbolone doses held prostate mass and haemoglobin at sham levels in both intact and orchiectomised animals, while the high trenbolone dose raised prostate mass 68 percent and supraphysiological testosterone raised it 84 percent. So the dissociation is real, and it is a property of the dose rather than of the molecule.
+282
+Westreich LM. Anabolic-androgenic steroids. In: Ruiz P, Strain EC, eds. Lowinson and Ruiz's Substance Abuse: A Comprehensive Textbook. Lippincott Williams & Wilkins; 2011:354-362. Half-life table, p.358.
+
+
+Tab Context:
+- Executed on tabId: 1904894996
+- Available tabs:
+  • tabId 1904894996: "Trenbolone - Maximum Pharma Archive" ("https://maxpharma.wiki/database?slug=trenbolone")

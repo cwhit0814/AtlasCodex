@@ -43,7 +43,8 @@ const TONE = { approved: "good", investigational: "weak", "research only": "bad"
   veterinary: "obs", compounded: "obs", supplement: "weak" };
 const cap = (s) => String(s).charAt(0).toUpperCase() + String(s).slice(1);
 const fontUrl = (f) => "file:///" + path.join(root, "fonts", f).replace(/\\/g, "/");
-const plate = (name) => `https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/${encodeURIComponent(name)}/PNG?image_size=500x500`;
+// Either a PubChem name or, where PubChem does not index the compound under its name, "cid:<n>".
+const plate = (ref) => `https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/${/^cid:\d+$/.test(ref) ? `cid/${ref.slice(4)}` : `name/${encodeURIComponent(ref)}`}/PNG?image_size=500x500`;
 const mark = `<svg viewBox="0 0 32 32" width="100%" height="100%"><circle cx="16" cy="16" r="9.5" fill="none" stroke="#f0a02a" stroke-width="1.1"/><path d="M6.5 16h19M16 6.5c-4 3.2-4 15.8 0 19M16 6.5c4 3.2 4 15.8 0 19" fill="none" stroke="#f0a02a" stroke-width=".8"/></svg>`;
 
 // Everything a card shows. The hash of this decides whether a card needs redrawing.

@@ -20,7 +20,7 @@ import json, os, ssl, sys, time, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "mol")
-PUG = "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/%s/%s"
+PUG = "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/%s/%s"
 UA = {"User-Agent": "atlas-codex-structure-build/1.0"}
 FORCE = "--force" in sys.argv
 
@@ -38,16 +38,24 @@ def get(url, tries=3):
     return None
 
 
+def ref(name):
+    """An entry names its PubChem record by name, or by CID where PubChem does not index it
+    under its own name (retatrutide is filed as "Retatrutide (sodium salt)")."""
+    if name.startswith("cid:") and name[4:].isdigit():
+        return "cid/" + name[4:]
+    return "name/" + urllib.parse.quote(name)
+
+
 def pubchem_3d(name):
-    return get(PUG % (urllib.parse.quote(name), "record/SDF?record_type=3d"))
+    return get(PUG % (ref(name), "record/SDF?record_type=3d"))
 
 
 def pubchem_smiles(name):
-    txt = get(PUG % (urllib.parse.quote(name), "property/CanonicalSMILES/TXT"))
-    if txt:
-        return txt.strip().splitlines()[0].strip()
-    txt = get(PUG % (urllib.parse.quote(name), "property/SMILES/TXT"))
-    return txt.strip().splitlines()[0].strip() if txt else None
+    for prop in ("SMILES", "CanonicalSMILES"):
+        txt = get(PUG % (ref(name), "property/%s/TXT" % prop))
+        if txt and not txt.startswith("Status:"):
+            return txt.strip().splitlines()[0].strip()
+    return None
 
 
 def embed(smiles):

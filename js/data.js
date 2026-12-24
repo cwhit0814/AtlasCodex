@@ -410,7 +410,7 @@ window.ATLAS = {
       summary: "An investigational once-weekly peptide that activates three receptors (GIP, GLP-1 and glucagon) and is in Phase 3 trials for obesity.",
       names: "Known by its development code LY3437943. It has no brand name and is not approved anywhere. It is available legitimately only inside clinical trials. Material sold online under this name is unregulated and unverified.",
       structure: "A single peptide built on a GIP-like backbone, with a fatty-acid moiety for once-weekly dosing. It is engineered to activate three receptors. The glucagon activity is the addition over tirzepatide.",
-      pubchem: "retatrutide",
+      pubchem: "cid:171934787",
       profile: {
         note: "Scored relative to other metabolic compounds in the codex. Risk load is scored higher because long-term data do not yet exist.",
         rows: [

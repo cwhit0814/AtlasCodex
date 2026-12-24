@@ -28,7 +28,10 @@
       if (id) location.hash = id; else history.replaceState(null, "", location.pathname + location.search);
     });
   }
-  const plateUrl = (name, size = 300) => `https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/${encodeURIComponent(name)}/PNG?image_size=${size}x${size}`;
+  /* A compound entry names its PubChem record either by name or, where PubChem does not index it
+     under its own name, by CID: pubchem: "cid:171934787". */
+  const pubPath = (ref) => (/^cid:\d+$/.test(ref) ? `cid/${ref.slice(4)}` : `name/${encodeURIComponent(ref)}`);
+  const plateUrl = (ref, size = 300) => `https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/${pubPath(ref)}/PNG?image_size=${size}x${size}`;
   const compounds = () => A.entries.filter((e) => e.type === "compound");
   const hasRct = (e) => (e.trials || []).some((t) => t.evidence === "human rct");
   const words = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty"];

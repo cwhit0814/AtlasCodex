@@ -1,0 +1,249 @@
+[navigate] Navigated to https://maxpharma.wiki/stacks?id=stk-41
+[computer:wait] Waited for 3 seconds
+[get_page_text] Title: Uncoupler Energy Recovery - Maximum Pharma Archive
+URL: https://maxpharma.wiki/stacks?id=stk-41
+Source element: <main>
+---
+←
+back to stacks
+
+CUTTING
+
+Uncoupler Energy Recovery
+
+what to run so BAM15 doesn't send you to the shadow realm energy wise.
+
+11 compounds
+medium stim
+mixed
+8 of 11 at Disguised Alpha
+ON THIS PAGE
+route of administration / timing
+what each thing is actually doing
+why an uncoupler costs you energy
+how the arms fit, and what is deliberately left out
+heat, heart rate, and glycogen
+the free layer
+questions & answers
+00
+the four arms, and the uncoupler they sit under
+01
+ITPP (Myo-inositol trispyrophosphate)
+↗
+
+oxygen unloading, without touching haematocrit
+
+100-200mg
+
+02
+Cardarine (GW501516)
+↗
+
+fatty acid oxidation and exercise capacity at once
+
+10-20mg/day
+
+1 alternative
+
+03
+SLU-PP-332
+↗
+
+exercise mimetic, and the one stimulating item in this arm
+
+100mg+ orally
+
+1 alternative
+
+04
+AICAR
+↗
+
+the stronger half of the AMPK arm
+
+25-50mg/day subQ
+
+05
+MOTS-c
+↗
+
+the milder AMPK-linked option
+
+5-10mg weekly
+
+06
+Creatine Monohydrate
+↗
+
+the most mechanistically direct counter on the page
+
+5g daily
+
+07
+Beta-Alanine
+↗
+
+hydrogen ion buffering, real but mild
+
+3-6g daily
+
+08
+Albuterol
+↗
+
+the biggest single hitter, and the one with the clearest cost
+
+8-16mg/day
+
+1 alternative
+
+09
+NAC (N-Acetylcysteine)
+↗
+
+the redox item with the best evidence behind it
+
+600-1800mg daily
+
+10
+Astaxanthin
+↗
+
+fat-soluble antioxidant with some direct VO2 data
+
+4-12mg daily
+
+11
+Glutathione
+↗
+
+the endogenous antioxidant, replaced directly
+
+600-1200mg IM, 3-5x weekly
+
+01
+route of administration / timing
+ITPP (Myo-inositol trispyrophosphate)
+weekly, or split across the week - the source runs it Monday / Wednesday / Friday
+Cardarine (GW501516)
+orally, once daily - the half life is around 16-24 hours
+SLU-PP-332
+orally, 30 minutes pre fasted cardio
+AICAR
+subcutaneously, daily, in blocks of 4-8 weeks
+MOTS-c
+subcutaneously, 2-3 divided doses across the week
+Creatine Monohydrate
+orally, daily, whenever - loading is optional and only shortens time to saturation
+Beta-Alanine
+orally, split through the day to reduce the tingling. it works by saturation rather than acutely, so timing around a session does nothing
+Albuterol
+orally. the source doses it pre-cardio specifically; the archive's figure is a daily total
+NAC (N-Acetylcysteine)
+orally, split into 2-3 doses, at any time of day
+Astaxanthin
+orally, daily, with a meal containing fat
+Glutathione
+intramuscular, three to five times a week
+02
+what each thing is actually doing
+ITPP (Myo-inositol trispyrophosphate)
+A membrane-permeant allosteric effector of haemoglobin. It enters the red cell via Band 3, right-shifts the oxyhaemoglobin dissociation curve, raises P50 and increases how much oxygen is unloaded into tissue. The archive's own dose is 100-200mg, which it describes as plenty for endurance benefits - the source protocol's 50-200mg per week sits under that and its reference stack uses 200mg. Two things worth being precise about. It is not EPO and does not raise haematocrit, so a blood panel will not show what people expect it to show. And there is no human performance data at all: the evidence is a solid body of mouse work plus a history of athletes caught with it or suspected of it. The mouse dose range converts to 2.8-17g per dose for a 70kg human, which is three orders of magnitude above what anyone actually runs - that gap is the honest state of the dosing.
+Cardarine (GW501516)
+A PPAR-delta agonist, and the only compound in the roster with solid human data behind it. It drives fat loss through increased fatty acid oxidation, produces modest lipid improvements, and makes a noticeable difference to running distance. In this context it is doing two jobs at once: raising fatty acid oxidation during cardio while also raising the exercise capacity the uncoupler just compressed. The archive's dose is 10-20mg daily against the source protocol's 10mg, and once-daily dosing is fine given the half life. The tumour findings in rodents are on its own record and are the reason solid human data is not the end of the discussion.
+SLU-PP-332
+A pan-ERR agonist and a true exercise mimetic: it increases type 2 oxidative fibres and raised treadmill runtime and endurance roughly 45-70% in mice. The dosing is the part to read carefully, because the archive and the source disagree and the archive is more candid. The archive records dosing as all over the place with zero proven oral bioavailability, experimentation anywhere from 250mcg to 400mg, and nothing felt below 100mg orally - dosed 30 minutes before fasted cardio. The source gives an oral HED of 140-280mg and a practical 200-400mg. Treat 100mg as the floor where anything happens and move up from there rather than starting at a number somebody calculated. Unlike cardarine and AICAR it is fairly stimulating, which is most of why this stack is not a no-stim one.
+AICAR
+An AMPK activator, closely related to MOTS-c and functionally a souped-up version of it. The headline animal result is the strongest on this page: four weeks in sedentary mice raised running endurance 44% with no exercise at all. The archive is direct that there is no solid human data and that common protocols run 25-50mg daily subcutaneously for four to eight weeks. The subcutaneous route is doing real work here - oral bioavailability in humans is poor, which is the limitation the source names and the reason the archive's protocol is an injection rather than a capsule.
+MOTS-c
+AMPK-linked and closely related to AICAR, with rodent improvements in metabolic flexibility and running capacity that the source itself calls mild relative to the rest of the list. The dosing is where this archive and the source diverge hardest, and it is worth knowing which number you are reading. The archive runs 5-10mg WEEKLY, split into two or three subcutaneous doses. The source converts a mouse dose of 15mg/kg/day to roughly 1.2mg/kg human equivalent, about 85mg, while its own reference stack then uses 1mg. Three numbers spanning two orders of magnitude. The archive's figure is the one on this page because it is the one attached to a protocol people actually run.
+Creatine Monohydrate
+Expands the phosphocreatine pool, and the phosphagen system is precisely what defends cellular energy charge when oxidative phosphorylation yield drops. That is the exact quantity an uncoupler lowers, which makes this the most directly targeted item in the roster and also the cheapest. The tradeoff is slightly less AMPK activation, and it is not worth worrying about - AMPK is not the primary mechanism by which uncoupling burns calories, so the fat loss is not meaningfully blunted. Secondary benefit worth knowing if the block includes regular sauna use: full creatine reserves support the phosphorylation and dephosphorylation cycling involved there.
+Beta-Alanine
+Raises muscle carnosine, which buffers hydrogen ions. The source rates the magnitude as real but mild and that is the right expectation to carry into it. The archive's note about saturation is the practically important half: this is not a pre-workout. It builds over weeks and dosing it before a session buys nothing except the paraesthesia. Split doses are for tolerability, not timing.
+Albuterol
+Bronchodilation makes breathing easier during cardio, the stimulatory effect makes cardio feel easier, and beta-2 agonism drives additional lipolysis on top of all of it. The source calls it the biggest hitter in this category and that matches. Be precise about what it does not do: it does not drive a large increase in actual endurance capacity or gas tank. The improvement is in PERCEIVED cardiovascular endurance, which is very noticeable and is a different claim from the one the exercise mimetics are making. Running it as though it raised the ceiling is how people overreach on a compressed aerobic band. The archive runs 8-16mg per day where the source's reference stack uses 4mg pre-cardio, so the archive's figure is both higher and a daily total rather than a single pre-session dose. It is thermogenic by nature, and stacking it with an uncoupler is what produces the elevated core temperature and resting heart rate the mitigations below exist for.
+NAC (N-Acetylcysteine)
+There is solid data on VO2 improvement in trained subjects with NAC, which makes it the strongest of the three redox entries on evidence rather than on reasoning. Worth being clear about why this arm is here at all, because the source is honest about it: the available data does not support mitochondrial uncouplers causing oxidative stress. The reason to run it anyway is that most people on an uncoupler are running other things that do, orals included, and lowering systemic oxidative stress improves general feel, cycle response and stimulant response. The archive's range starts at 600mg against the source's flat 1800mg. Timing is a non-issue. Avoiding antioxidants near training to protect the post-exercise stress response is not supported, so dose them whenever fits.
+Astaxanthin
+A powerful fat-soluble antioxidant, and one of the two redox entries the source names as having data behind it rather than only a mechanism - there is some data on astaxanthin for VO2 improvement, mild overall. The archive's dose is 4-12mg daily with fat, against the source's flat 12mg. The 'with fat' half is not optional packaging advice: it is fat-soluble, and taken dry on an empty stomach much of it is wasted.
+Glutathione
+The molecule cells actually use to neutralise oxidative damage at the molecular level, rather than a supplement standing in for one. Where NAC supplies a precursor, this is the thing itself. The archive is both higher and more frequent than the source here: 600-1200mg IM three to five times weekly, against 600mg three times weekly injected. Both are injections - oral glutathione is largely pointless and neither source suggests it.
+03
+why an uncoupler costs you energy
+
+An uncoupler carries protons across the inner mitochondrial membrane without routing them through ATP synthase. The proton gradient the electron transport chain built gets dissipated as heat instead of captured as ATP.
+
+ATP synthase is a rotary motor - protons flow through the cylinder, it spins, ATP comes out. Bypass it and the oxygen is still consumed while the ATP is not produced. The net result is a reduced P/O ratio: less ATP per unit of oxygen.
+
+That single change produces everything people report as feeling flat on an uncoupler:
+
+VO2 at a fixed workload rises and work economy falls, so the body is working harder for the same output. Resting metabolic rate rises, because basal proton leak becomes a large fraction of total respiration. Aerobic headroom is compressed between resting and VO2max - which is why threshold and VO2max work degrades far more than easy aerobic volume does. Cardiac output drops. Substrate burn accelerates on both fat and carbohydrate to sustain the same ATP output, so glycogen depletion arrives earlier at any given pace. Cellular energy charge falls, ATP:ADP and ATP:AMP ratios drop, AMPK rises in response, and AMPK counteracts mTOR to some degree. Force output falls and RPE climbs at submaximal loads.
+
+The fat loss is the intended effect and none of this stack tries to undo it. The problem being solved is narrower: workout quality degrading past the point where muscle mass can be held through an aggressive cut.
+
+04
+how the arms fit, and what is deliberately left out
+
+There is one scope rule and it decides what is on this page. Anything that works by restoring mitochondrial coupling efficiency is excluded, because adding and subtracting the same effect nets to zero - you would be paying for an uncoupler and then paying again to switch it off. Everything in the roster is fat-loss positive or fat-loss neutral. The four arms attack the deficit from different directions instead.
+
+Oxygen delivery. ITPP is a membrane-permeant allosteric effector of haemoglobin: it enters the red cell through Band 3, right-shifts the oxyhaemoglobin dissociation curve, raises P50 and increases tissue oxygen unloading. It is not EPO and does not raise haematocrit on bloodwork, which is a completely different mechanism and worth understanding before anyone reads a panel. There is no human performance data - the evidence is a solid body of mouse work, and a history of athletes caught with it.
+
+Substrate targeting and exercise mimetics. Cardarine raises fatty acid oxidation during cardio while also raising exercise capacity, and it is the one compound here with solid human data behind it. SLU-PP-332 is a pan-ERR agonist that increases type 2 oxidative fibres and raised treadmill runtime 45-70% in mice. AICAR and MOTS-c are the AMPK arm, closely related, with AICAR functionally the stronger of the two - four weeks in sedentary mice raised running endurance 44% with no exercise at all. Meldonium is the inverse of cardarine: it inhibits carnitine biosynthesis and shifts substrate use toward glucose, lowering the oxygen cost per unit of ATP. It is a swap rather than an addition, because the two cannot be run together, and cardarine has the higher return in the vast majority of cases.
+
+Energy buffering. Creatine is the most mechanistically direct counter on this page: the phosphagen system is exactly what defends cellular energy charge when oxidative phosphorylation yield drops, which is the specific thing an uncoupler lowers. The tradeoff is slightly less AMPK activation, and that is not worth worrying about - AMPK is not the primary mechanism by which uncoupling burns calories. Beta-alanine raises muscle carnosine to buffer hydrogen ions; real, but mild.
+
+Redox. The honest position first: the available data does not support mitochondrial uncouplers causing oxidative stress. The reason to run this arm anyway is that most people on an uncoupler are running other things that do, orals included, and lowering systemic oxidative stress improves general feel, cycle response and stimulant response. There is solid data on VO2 improvement with NAC in trained subjects and some on astaxanthin. Timing does not matter: avoiding antioxidants near training to protect the post-exercise stress response is not supported, so dose them whenever.
+
+Beta-2 agonism is the biggest single hitter and the one with the clearest tradeoff. Bronchodilation makes breathing easier during cardio, the stimulatory effect makes cardio feel easier, and beta-2 agonism drives additional lipolysis on top. What it does not do is raise actual endurance capacity - the improvement is in PERCEIVED cardiovascular endurance, which is very noticeable and is not the same claim. It is also thermogenic, which is what the mitigations below exist for.
+
+Three things are deliberately not in the roster because the source assessment rates them low return in this specific context, and they are named here with the archive's own doses rather than dropped. Humanin and HNG: low ROI here (the archive runs humanin at 250mcg-1mg subcutaneously daily). NAD precursors raise NAD+ reliably but performance endpoints are not well measured, and they may help perceived energy most for somebody running none of the above (the archive's injectable NAD+ is 50-500mg per week). CoQ10 is a direct electron transport carrier depleted under oxidative flux, human data is mixed, and it is worth running for other reasons on cycle (100-300mg daily with fat, or 100-200mg as ubiquinol).
+
+Two compounds from the source protocol have no record in this archive and so cannot appear in the roster: sodium bicarbonate, the extracellular buffer that sits alongside beta-alanine, and DCA, which is the one deliberate exception to the scope rule above - it improves glycolytic throughput and the ATP:ADP ratio, clears lactate and makes workouts feel easier, at the cost of hindering fat loss somewhat. The source accepts that tradeoff given what ITPP, cardarine and DCA together do for endurance.
+
+05
+heat, heart rate, and glycogen
+
+The main cost of this stack is not the uncoupler, it is what happens when you put a beta-2 agonist on top of one.
+
+Both are thermogenic. Stacked, they produce elevated core temperature plus elevated resting heart rate, and those are the two numbers that decide whether a block continues. Nebivolol, taurine and potassium are the mitigations, and they are listed below rather than being optional extras - the beta-2 arm is the biggest hitter here and it is also the arm that needs managing.
+
+Glycogen is the other one, and it is a consequence of the mechanism rather than a side effect in the usual sense. Substrate burn accelerates on both fat and carbohydrate to sustain the same ATP output, so depletion arrives earlier at any given pace than it used to. A session that used to be comfortable in a fasted state may not be, and that is the mechanism working rather than something going wrong.
+
+Aerobic headroom is compressed, so expect threshold and VO2max work to degrade far more than easy aerobic volume. Pushing intensity into that compressed band is how an uncoupler block turns into lost muscle - the training change is in the free layer below and it is the single largest lever on this page.
+
+Two things specific to the roster. ITPP does not raise haematocrit and should not be read against an EPO-shaped expectation on bloodwork. Cardarine carries tumour findings in rodents, which is on its own record and is the reason the human data being solid is not the whole story.
+
+SIDE EFFECT MITIGATION
+Nebivolol (5mg)
+↗
+2.5-10mg daily depending on how far resting heart rate has moved. the archive is explicit that it is a weak blood pressure control med - it is here for the RHR that the beta-2 arm plus an uncoupler produces, not as general cardiovascular cover.
+Taurine
+↗
+1-3g daily, and the archive's own note is to take it up to 5g alongside clenbuterol. the dose moves with the beta-2 arm rather than being fixed.
+Potassium
+↗
+99-400mg daily from supplements, and the archive is clear that most intake should come from food. the supplement is the top-up, not the source.
+06
+the free layer
+Easy aerobic volume instead of threshold work
+free, and the largest lever on this page. aerobic headroom is compressed between resting and VO2max, so threshold and VO2max sessions degrade far more than easy volume does. moving the work down into the band that still functions is worth more than anything in the roster.
+Resting heart rate and core temperature, tracked
+the uncoupler and the beta-2 arm are both thermogenic and the stack is defined by stacking them. these two numbers are what say whether the block continues, and they move before anything subjective does.
+Carbohydrate timed around the session
+substrate burn accelerates on both fuels, so glycogen depletion arrives earlier at any given pace. a session that used to run fasted may not any more, and that is the mechanism rather than a problem to push through.
+07
+questions & answers
+
+Why is there nothing here that fixes the uncoupling itself?
+
+Because that is the one thing on this page that would be self-defeating. Anything restoring mitochondrial coupling efficiency is adding and subtracting the same effect, and it nets to zero - you would pay for an uncoupler and then pay again to switch it off, keeping the side effects and losing the fat loss. Every item in the roster is fat-loss positive or fat-loss neutral and attacks the deficit from a different direction: oxygen delivery, substrate targeting, energy buffering, redox, and perceived effort. DCA is the one deliberate exception the source makes, and it is not in the roster because the archive has no record for it.
+
+Will any of this actually raise my endurance, or just make it feel easier?
+
+Both, and it is worth keeping them apart. Cardarine, SLU-PP-332, AICAR and MOTS-c are aimed at capacity, and cardarine is the only one of the four with solid human data. ITPP is aimed at oxygen delivery and has no human performance data at all. The beta-2 arm is the biggest hitter and is explicitly NOT raising your gas tank - it raises perceived cardiovascular endurance, which is very noticeable and is a different thing. Treating the perceived improvement as a real ceiling increase is how people overreach on an aerobic band that has already been compressed.
+[tabs_close_mcp] Closed tab 1904894994. Group is now empty (auto-removed).
+
+
+Tab Context:
+- Available tabs:

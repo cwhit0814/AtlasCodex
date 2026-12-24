@@ -649,6 +649,11 @@
   "name": "resmetirom",
   "source": "pubchem"
  },
+ "retatrutide": {
+  "atoms": 677,
+  "name": "cid:171934787",
+  "source": "computed"
+ },
  "rosuvastatin": {
   "atoms": 61,
   "name": "rosuvastatin",

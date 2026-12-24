@@ -1,0 +1,478 @@
+[navigate] Navigated to https://maxpharma.wiki/stacks?id=stk-01
+[computer:wait] Waited for 3 seconds
+[get_page_text] Title: Low Stim Cutting - Maximum Pharma Archive
+URL: https://maxpharma.wiki/stacks?id=stk-01
+Source element: <main>
+---
+←
+back to stacks
+
+CUTTING
+
+Low Stim Cutting
+
+a full cut with stims off the table
+
+6 compounds
+low stim
+mixed
+★ all 6 at Disguised Alpha
+ON THIS PAGE
+route of administration / timing
+how does this stack function
+the synergy
+potential side effects
+questions & answers
+00
+the heavy hitters
+01
+Tirzepatide
+↗
+
+your best glp IMO.
+
+user dependent
+
+2 alternatives
+
+02
+L-Carnitine
+↗
+
+shuttles fatty acids into the mitochondria
+
+500 mg pre cardio
+
+03
+MOTS-c
+↗
+
+enhances mitochondrial function, AMPK activator + boosts insulin sens
+
+1 mg pre cardio
+
+04
+Mirabegron
+↗
+
+beta-3 agonism; lipolysis without the RHR increase
+
+200 mg daily
+
+05
+Cardarine (GW501516)
+↗
+
+PPAR-delta; shifts fuel preference toward fat
+
+10 mg daily
+
+06
+O-304 (ATX-304)
+↗
+
+AMPK activator + mild uncoupler; raises capacity and perfusion
+
+200-400 mg daily
+
+01
+route of administration / timing
+Tirzepatide
+subQ daily, reta and sema the same - weekly admin leads to stronger appetite suppression
+L-Carnitine
+30 mins IM pre cardio
+MOTS-c
+subQ pre cardio
+Mirabegron
+Split dose half AM/PM
+Cardarine (GW501516)
+orally daily
+O-304 (ATX-304)
+Split dose half AM/PM
+02
+how does this stack function
+
+Everything here works on substrate handling and appetite rather than adrenergic drive. Nothing raises heart rate meaningfully and nothing needs timing around sleep, which is what makes it the version people actually finish.
+
+03
+the synergy
+
+The GLP-1 handles intake so the deficit stops requiring willpower. Carnitine and MOTS-c cover transport and mitochondrial capacity around the one fasted session. Mirabegron adds lipolysis through beta-3 receptors, which sit on fat tissue rather than in the heart, and Cardarine and ATX-304 raise the rate at which the released substrate is actually consumed.
+
+04
+potential side effects
+
+Mostly GI, from the GLP-1 and worst during titration. Injection-site irritation from carnitine and MOTS-c.
+
+05
+questions & answers
+
+why beta-3 rather than clenbuterol?
+
+Beta-3 receptors are concentrated on adipose tissue rather than cardiac and lung tissue, so you get the lipolytic push with far less of the tremor, heart rate and sleep disruption a beta-2 agonist brings.
+
+what makes this "low stim" if it still has a fat burner in it?
+
+Nothing in it is a beta-2 agonist or a central stimulant. The whole roster can be dosed late in the day without touching sleep, which is the practical definition here.
+[navigate] Navigated to https://maxpharma.wiki/stacks?id=stk-02
+[computer:wait] Waited for 3 seconds
+[get_page_text] Title: Med Stim Cutting - Maximum Pharma Archive
+URL: https://maxpharma.wiki/stacks?id=stk-02
+Source element: <main>
+---
+←
+back to stacks
+
+CUTTING
+
+Med Stim Cutting
+
+a solid line-up for my boys new to stims
+
+6 compounds
+medium stim
+mixed
+★ all 6 at Disguised Alpha
+ON THIS PAGE
+route of administration / timing
+how does this stack function
+the synergy
+potential side effects
+questions & answers
+00
+the heavy hitters
+01
+Clenbuterol
+↗
+
+beta-2 agonism; raises metabolic rate + lipolysis
+
+20-80 mcg daily
+
+1 alternative
+
+02
+MOTS-c
+↗
+
+enhances mitochondrial function, AMPK activator + boosts insulin sens
+
+1 mg pre cardio
+
+03
+Tirzepatide
+↗
+
+your best glp IMO.
+
+user dependent
+
+2 alternatives
+
+04
+Cardarine (GW501516)
+↗
+
+PPAR-delta; shifts fuel preference toward fat
+
+10 mg daily
+
+05
+O-304 (ATX-304)
+↗
+
+AMPK activator + mild uncoupler; raises capacity and perfusion
+
+200-400 mg daily
+
+06
+L-Carnitine
+↗
+
+shuttles fatty acids into the mitochondria
+
+500 mg pre cardio
+
+01
+route of administration / timing
+Clenbuterol
+dosed AM
+MOTS-c
+subQ pre cardio
+Tirzepatide
+subQ daily, reta and sema the same - weekly admin leads to stronger appetite suppression
+Cardarine (GW501516)
+orally daily
+O-304 (ATX-304)
+Split dose half AM/PM
+L-Carnitine
+30 mins IM pre cardio
+02
+how does this stack function
+
+This is the low-stim stack with a beta-2 agonist added rather than a different approach. The stimulant does the work the metabolic agents cannot, raising resting BMR directly, and everything else stays the same.
+
+03
+the synergy
+
+Clenbuterol raises the BMR, carnitine and MOTS-c handle transport and mitochondrial capacity, and the GLP-1 keeps intake down so the raised rate produces a deficit rather than more hunger. Cardarine and ATX-304 sit underneath all of it improving substrate use + enhancing the AMPK signal.
+
+04
+potential side effects
+
+Tremor, raised heart rate and sweating from the beta agonist, plus muscle cramps from electrolyte depletion taurine and potassium are worth attention. Clenbuterol downregulates its own receptors within a couple of weeks, which is why it is cycled rather than run continuously.
+
+SIDE EFFECT MITIGATION
+Telmisartan (40mg)
+↗
+Helps control BP elevation from stims.
+Nebivolol (5mg)
+↗
+Helps control RHR elevation from stims, does NOT blunt B2 agonism driven lipolysis.
+05
+questions & answers
+
+clenbuterol or albuterol?
+
+Clenbuterol is longer acting and dosed once in the morning. Albuterol is shorter acting, which lets you split it pre cardio and mid-day and keep it well clear of sleep. Albuterol is the swap if clenbuterol is costing you nights.
+
+do I cycle the stimulant?
+
+Yes. Beta-2 receptors downregulate over roughly two weeks, so either crank the dose higher or use ketotifen to re-sensitize beta-2 receptors. This is also the plus of Albuterol is the shorter half life decreases the B2 receptor downregulation a LOT.
+[navigate] Navigated to https://maxpharma.wiki/stacks?id=stk-03
+[computer:wait] Waited for 3 seconds
+[get_page_text] Title: High Stim Cutting - Maximum Pharma Archive
+URL: https://maxpharma.wiki/stacks?id=stk-03
+Source element: <main>
+---
+←
+back to stacks
+
+CUTTING
+
+High Stim Cutting
+
+get shredded + stay stimmed out heavily
+
+7 compounds
+high stim
+mixed
+★ all 7 at Disguised Alpha
+ON THIS PAGE
+route of administration / timing
+how does this stack function
+the synergy
+potential side effects
+questions & answers
+00
+the heavy hitters
+01
+Clenbuterol
+↗
+
+beta-2 agonism; raises metabolic rate + lipolysis
+
+20-80 mcg daily
+
+1 alternative
+
+02
+MOTS-c
+↗
+
+enhances mitochondrial function, AMPK activator + boosts insulin sens
+
+1 mg pre cardio
+
+03
+Tirzepatide
+↗
+
+your best glp IMO.
+
+user dependent
+
+2 alternatives
+
+04
+Cardarine (GW501516)
+↗
+
+PPAR-delta; shifts fuel preference toward fat
+
+10 mg daily
+
+05
+O-304 (ATX-304)
+↗
+
+AMPK activator + mild uncoupler; raises capacity and perfusion
+
+200-400 mg daily
+
+06
+L-Carnitine
+↗
+
+shuttles fatty acids into the mitochondria
+
+500 mg pre cardio
+
+07
+SLUPP332
+↗
+
+ERR agonism; exercise-mimetic
+
+100-400 mg pre cardio / pre lift
+
+1 alternative
+
+01
+route of administration / timing
+Clenbuterol
+dosed AM
+MOTS-c
+subQ pre cardio
+Tirzepatide
+subQ daily, reta and sema the same - weekly admin leads to stronger appetite suppression
+Cardarine (GW501516)
+orally daily
+O-304 (ATX-304)
+Split dose half AM/PM
+L-Carnitine
+30 mins IM pre cardio
+SLUPP332
+orally pre cardio / pre lift
+02
+how does this stack function
+
+The medium-stim roster with an ERR agonist added around training, so the sessions themselves consume more. It raises the ceiling on what a given amount of work costs you, rather than raising the stimulant dose further.
+
+03
+the synergy
+
+The beta agonist raises resting rate, SLUPP332 raises what training costs, and the GLP-1 holds intake down against both. Carnitine, MOTS-c, Cardarine and ATX-304 are the substrate and capacity layer underneath, which is what stops the extra output turning into fatigue.
+
+04
+potential side effects
+
+Everything the medium-stim stack carries, with less margin. Tremor, palpitations, insomnia and cramps. SLUPP332 has essentially no human pharmacokinetic data, and its oral bioavailability is an open question.
+
+SIDE EFFECT MITIGATION
+Telmisartan (40mg)
+↗
+Helps control BP elevation from stims.
+Nebivolol (5mg)
+↗
+Helps control RHR elevation from stims, does NOT blunt B2 agonism driven lipolysis.
+05
+questions & answers
+
+SLUPP332 or SLU-PP-915?
+
+915 is far more potent per mg, which is why the dose drops from hundreds of milligrams to tens. Pick one; running both is stacking the same mechanism twice.
+[navigate] Navigated to https://maxpharma.wiki/stacks?id=stk-04
+[computer:wait] Waited for 3 seconds
+[get_page_text] Title: Thyroid Focused Cutting - Maximum Pharma Archive
+URL: https://maxpharma.wiki/stacks?id=stk-04
+Source element: <main>
+---
+←
+back to stacks
+
+CUTTING
+
+Thyroid Focused Cutting
+
+rate driven through the thyroid axis instead of the adrenergic one.
+
+4 compounds
+no stim
+mixed
+★ all 4 at All American Aminos
+ON THIS PAGE
+route of administration / timing
+how does this stack function
+the synergy
+potential side effects
+questions & answers
+00
+the heavy hitters
+01
+Tirzepatide
+↗
+
+your best glp IMO.
+
+user dependent
+
+2 alternatives
+
+02
+Cardarine (GW501516)
+↗
+
+PPAR-delta; shifts fuel preference toward fat
+
+10 mg daily
+
+03
+O-304 (ATX-304)
+↗
+
+AMPK activator + mild uncoupler; raises capacity and perfusion
+
+200-400 mg daily
+
+04
+Liothyronine (T3 / Cytomel)
+↗
+
+increases BMR directly
+
+60-80 mcg T4 + 25-35 mcg T3
+
+1 alternative
+
+01
+route of administration / timing
+Tirzepatide
+subQ daily, reta and sema the same - weekly admin leads to stronger appetite suppression
+Cardarine (GW501516)
+orally daily
+O-304 (ATX-304)
+Split dose half AM/PM
+Liothyronine (T3 / Cytomel)
+T3 all AM, or split AM and PM
+02
+how does this stack function
+
+Thyroid hormone sets the resting rate everything else operates against, so raising it moves expenditure with no adrenergic drive at all.
+
+03
+the synergy
+
+Thyroid sets the rate, the GLP-1 holds caloric intake against it, and Cardarine and ATX-304 improve the substrate handling that a raised rate demands. GC-1 is the alternative to the whole T4 and T3 pair rather than an addition to its TRβ-selective, so it acts on liver and metabolic tissue while largely sparing the cardiac receptors T3 hits.
+
+04
+potential side effects
+
+Thyroid suppression is the guaranteed one: coming off needs a taper and a window for endogenous output to recover, not just stopping. Muscle loss in a deficit accelerates sharply with T3 dose, and heat intolerance and fatigue are common.
+
+05
+questions & answers
+
+why T4 alongside T3 rather than T3 alone?
+
+T4 gives a steadier baseline that the body converts as needed, so the T3 dose can stay lower for the same effect. Running T3 alone puts the whole load on one short-acting hormone which will also crush your TSH long term.
+
+when would I use GC-1 instead?
+
+When the cardiac side of T3 is the limiting factor. GC-1 is receptor-selective, so it is the closest thing here to thyroid effect without thyroid heart rate and it replaces the T4 and T3 pair entirely.
+
+
+Tab Context:
+- Executed on tabId: 1904894994
+- Available tabs:
+  • tabId 1904894994: "Thyroid Focused Cutting - Maximum Pharma Archive" ("https://maxpharma.wiki/stacks?id=stk-04")
