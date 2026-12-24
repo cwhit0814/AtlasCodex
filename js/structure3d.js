@@ -23,6 +23,30 @@
   const vq = (sep) => (V ? sep + "v=" + V : "");
   let libPromise = null, index = null, indexPromise = null;
 
+  /* The model sits in the plate, so it takes the plate's own colour rather than a colour of its
+     own. Read it from the card, so the two can never drift apart. */
+  const bgOf = (el) => {
+    const m = (getComputedStyle(el).backgroundColor || "").match(/\d+/g);
+    return m && m.length >= 3
+      ? "#" + m.slice(0, 3).map((n) => Number(n).toString(16).padStart(2, "0")).join("")
+      : "#17191d";
+  };
+
+  /* Every model on the page, so a change of theme repaints them. Without this a model opened in one
+     theme kept that background when the reader switched. */
+  const live = [];
+  const repaint = () => live.forEach(({ viewer, card }) => {
+    try { viewer.setBackgroundColor(bgOf(card)); viewer.render(); } catch (e) { /* gone */ }
+  });
+  let watching = false;
+  const watchTheme = () => {
+    if (watching) return;
+    watching = true;
+    new MutationObserver(repaint).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    const mq = window.matchMedia("(prefers-color-scheme: dark)");   // for a reader following their device
+    if (mq.addEventListener) mq.addEventListener("change", () => setTimeout(repaint, 0));
+  };
+
   const loadLib = () => {
     if (window.$3Dmol) return Promise.resolve(window.$3Dmol);
     if (libPromise) return libPromise;
@@ -87,8 +111,10 @@
         const stage = document.createElement("div");
         stage.className = "mol-stage";
         host.appendChild(stage);
-        const dark = (document.documentElement.dataset.theme || "") !== "light";
-        const viewer = $3Dmol.createViewer(stage, { backgroundColor: dark ? "#17191d" : "#f3f3ef" });
+        const card = host.parentElement;
+        const viewer = $3Dmol.createViewer(stage, { backgroundColor: bgOf(card) });
+        live.push({ viewer, card });
+        watchTheme();
         viewer.addModel(sdf, "sdf");
         style(viewer, "ball");
         viewer.zoomTo();

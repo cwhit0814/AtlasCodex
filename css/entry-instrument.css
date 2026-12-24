@@ -117,10 +117,8 @@ body[data-page="entry"] .entry-intro div + div p { font-size: var(--step-body); 
   body[data-page="entry"] .entry-side > .meta-list { grid-area: 1 / 2; }
   body[data-page="entry"] .entry-side > .buy { grid-area: 2 / 2; }
 }
-body[data-page="entry"] .plate-card { background: var(--paper); padding: 0.375rem; }
-/* The model is lit spheres, not black line art, so the plate drops its paper while 3D is on. */
-body[data-page="entry"] .plate-card.mol-on { background: var(--surface); }
-body[data-page="entry"] .plate-card img { padding: 0; filter: none; }
+body[data-page="entry"] .plate-card { background: var(--plate-bg); padding: 0.375rem; }
+body[data-page="entry"] .plate-card img { padding: 0; }
 body[data-page="entry"] .meta-list { gap: 0.3rem; }
 
 /* ---------- sections, separated by a rule ---------- */

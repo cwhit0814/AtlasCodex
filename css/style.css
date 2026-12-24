@@ -177,8 +177,15 @@
   --accent-ink: #17120a;
   --accent-hover: #f7b14b;
 
-  /* The one light material: the ground a structure drawing is multiplied onto. It stays light in
-     both themes, because the PubChem line art is black on transparent and vanishes on a dark field. */
+  /* The structure plate. The PubChem drawing is dark line art on white, so on a dark field it is
+     inverted and screened: the lines come up light, the white ground drops out, and hue-rotate puts
+     the red oxygens and blue nitrogens back where they were. The plate then sits in the page's own
+     material in both themes, instead of being a lit panel in a dark room. */
+  --plate-bg: var(--surface-2);
+  --plate-filter: invert(1) hue-rotate(180deg) brightness(1.3) contrast(1.08);
+  --plate-blend: screen;
+
+  /* The one light material: the ground a structure drawing is multiplied onto. */
   --paper: #f3f3ef;
   --paper-2: #e7e7e1;
   --paper-ink: #17181d;
@@ -230,6 +237,9 @@
   --table-line: #dcdcd6;
   --hatch: transparent;
   --chain: transparent;
+  --plate-bg: var(--surface-2);
+  --plate-filter: brightness(1.02);
+  --plate-blend: multiply;
   color-scheme: light;
 }
 
@@ -674,13 +684,13 @@ p + p { margin-top: 0.85em; }
 .key:last-child { border-right: 0; }
 .key b { flex: 1; font-weight: 600; font-size: var(--step-lead); line-height: 1.2; font-variant-numeric: tabular-nums lining-nums; }
 .key span { margin-top: .2rem; font-size: var(--step-small); color: var(--muted); line-height: 1.3; }
-.plate-card { width: min(100%, 17rem); aspect-ratio: 1; background: var(--paper); padding: .375rem; overflow: hidden; }
-.plate-card img { width: 100%; height: 100%; object-fit: contain; padding: 6%; mix-blend-mode: multiply; filter: brightness(1.045); }
+.plate-card { width: min(100%, 17rem); aspect-ratio: 1; background: var(--plate-bg); padding: .375rem; overflow: hidden; }
+.plate-card img { width: 100%; height: 100%; object-fit: contain; padding: 6%; mix-blend-mode: var(--plate-blend); filter: var(--plate-filter); }
 
 /* The 2D/3D switch on a compound's structure plate. The flat drawing is what the page ships with;
    the model is opt-in, so nothing here has weight until a reader presses 3D. */
 .plate-card { position: relative; }
-.plate-card.mol-on { background: var(--surface); }
+
 .mol-host { position: absolute; inset: .375rem; }
 .mol-stage { position: relative; width: 100%; height: 100%; }
 .mol-stage canvas { display: block; }
@@ -1397,7 +1407,9 @@ button.cmp-sw:focus-visible { outline-color: var(--ink-a); outline-offset: 2px; 
   /* --accent-hover, --accent-ink and --gilt-ink all go with --accent: print turns the accent black, so
      ink set in the accent's own colour would print near-black on it, and a hover background left at the
      screen amber would print the accent's white ink on amber. Add any new accent token to this line. */
-  :root, :root[data-theme] { --bg: #fff; --surface: #fff; --surface-2: #fff; --ink: #000; --muted: #333; --accent: #000; --accent-hover: #000; --accent-ink: #fff; --gilt: #000; --gilt-ink: #fff; --rule: #999; --table-line: #999; }
+  :root, :root[data-theme] { --bg: #fff; --surface: #fff; --surface-2: #fff; --ink: #000; --muted: #333; --accent: #000; --accent-hover: #000; --accent-ink: #fff; --gilt: #000; --gilt-ink: #fff; --rule: #999; --table-line: #999;
+    /* On paper the drawing is black line art on white again: no inverting, no screen. */
+    --plate-bg: #fff; --plate-filter: none; --plate-blend: multiply; }
   body { background: #fff; color: #000; font-size: 11pt; }
   .mol-panel, .mol-host { display: none !important; }
   .plate-card.mol-on img { display: block !important; }
