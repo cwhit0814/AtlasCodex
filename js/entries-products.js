@@ -112,16 +112,16 @@
 
   A.add({ slug: "wolverine", name: "Wolverine (BPC-157 + TB-500)", aliases: ["Wolverine stack", "BPC-157 + TB-500 blend"], category: "blends", parts: ["bpc-157", "tb-500"], status: "Research only",
     class: "Peptide blend (BPC-157 + TB-500)", developer: "Research-peptide vendors", tags: ["blend", "BPC-157", "TB-500", "recovery", "healing"],
-    summary: "BPC-157 and TB-500 sold together in one vial or nasal spray for injury recovery. Both have mostly animal evidence, and the combination has never been tested.",
+    summary: "BPC-157 and TB-500 sold together in one vial or nasal spray for injury recovery. Both have mostly animal evidence. The one study of the pair, in rats, found no benefit over either alone.",
     names: "A vendor blend sold as the Wolverine stack. Half Nattys lists 10 mg of each peptide per vial, and a nasal spray giving 50 mcg of each per spray.",
     structure: "A mix of two peptides: BPC-157 (15 amino acids) and TB-500 (a thymosin β4 fragment). See each ingredient's entry, and the stack page for the pair.",
     pubchem: false, pnote: blendNote, p: [["Preclinical signal", 3], ["Human evidence", 1], ["Risk load", 2, 1], ["Evidence quality", 1]],
-    r: [comboUntested, fixedRatio, ["Angiogenesis", "unknown", "Both peptides promote blood vessel growth, a theoretical concern with existing tumors", "contested", "", [11]], vendor,
+    r: [["Combination barely tested", "unknown", "The only study of the pair is in 32 rats, where it did no better than either peptide alone; it has never been tested in people", "animal", "", [4849]], fixedRatio, ["Angiogenesis", "unknown", "Both peptides promote blood vessel growth, a theoretical concern with existing tumors", "contested", "", [11]], vendor,
       ["Evidence base", "high", "Neither ingredient has controlled human data in the form sold here", "established", "BPC-157's human record is uncontrolled studies totaling about 30 people. Thymosin β4 trials used the full-length protein in eye drops or gel.", [603, 606]]],
     a: [["BPC-157", "animal", "Tissue repair and angiogenesis in rodent injury models"], ["TB-500", "animal", "Cell migration and wound repair via actin regulation"]],
     t: [], noTrials: "The combination has never been tested in humans. BPC-157's human studies are uncontrolled, and the thymosin β4 trials used the full-length protein rather than the TB-500 fragment. Neither has been studied as a nasal spray.", noTrialsRefs: [603, 606],
     k: [["Route", "Subcutaneous injection or nasal spray (informal)"], ["The blend itself", "No pharmacokinetic study of the mixture has been published. Each part behaves as it does on its own, so a blend has no single half-life"], ["BPC-157", "Under 30 minutes in plasma in rats and dogs"], ["TB-500", "Not established in humans"]], ke: "animal", kr: [73, 4228, 4229, 610], kn: "Every figure here is the part's own, measured on that part alone and carried over with its source.",
-    related: ["bpc-157", "tb-500", "glow"], added, updated: added });
+    related: ["bpc-157", "tb-500", "glow"], added, updated: "2026-12-24" });
 
   A.add({ slug: "semax-selank", name: "Semax + Selank", aliases: ["Semax + Selank blend"], category: "blends", parts: ["semax", "selank"], status: "Research only",
     class: "Nasal peptide blend (semax + selank)", developer: "Research-peptide vendors", tags: ["blend", "nootropic", "semax", "selank", "nasal spray", "anxiety"],

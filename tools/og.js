@@ -61,7 +61,7 @@ function cardsOf() {
     }
   }
   for (const x of (A.stacks && A.stacks.items) || []) {
-    const parts = (x.parts || []).map((p) => (A.entries.find((e) => e.slug === p.slug) || { name: p.slug }).name);
+    const parts = x.plate || (x.parts || []).map((p) => (A.entries.find((e) => e.slug === p.slug) || { name: p.slug }).name);
     cards.push({ key: `stack-${x.id}`, id: x.id, kicker: "Stack", name: x.name, sub: parts.join(" + "), status: "",
       line: clip(text(x.record || x.theory || ""), 150), pubchem: "" });
   }

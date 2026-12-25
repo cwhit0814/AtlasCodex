@@ -488,7 +488,7 @@ ${newsletterBlock("footer")}
         $("#search-results").innerHTML = hits.map((e) => `<li><a href="${entryUrl(e)}"><span class="r-name">${esc(e.name)}</span><span class="r-class">${esc(e.class || e.summary)}</span><span class="r-cat">${esc(cat(e.category).name)}</span></a></li>`).join("") ||
           `<li class="empty">No matches for “${esc(q)}”. Try <button class="text-btn" id="ask-instead" type="button">asking the archive</button> instead.</li>`;
         const stackHits = q ? STK.items.filter((x) => stackMatches(x, q)).slice(0, 3) : [];
-        if (stackHits.length) $("#search-results").insertAdjacentHTML("beforeend", stackHits.map((x) => `<li><a href="${stackUrl(x)}"><span class="r-name">${esc(x.name)}</span><span class="r-class">${x.parts.map((p) => esc(partName(p))).join(" + ")}</span><span class="r-cat">Stack</span></a></li>`).join(""));
+        if (stackHits.length) $("#search-results").insertAdjacentHTML("beforeend", stackHits.map((x) => `<li><a href="${stackUrl(x)}"><span class="r-name">${esc(x.name)}</span><span class="r-class">${plateNames(x).map(esc).join(" + ")}</span><span class="r-cat">Stack</span></a></li>`).join(""));
         const ai = $("#ask-instead");
         if (ai) ai.onclick = () => { closeSearch(); openAsk(q); };
       };
@@ -595,6 +595,9 @@ ${newsletterBlock("footer")}
     established: "Established as a pair", animal: "Tested as a pair only in animals",
     contested: "Trials of the pair disagree", unknown: "Never tested as a pair"
   };
+  // Two parts are a pair; three or more are a combination.
+  const whole = (s) => (s.parts.length > 2 ? "combination" : "pair");
+  const wholeNote = (s) => (pairNote[s.together] || "").replace(/\bpair\b/g, whole(s));
   const partName = (p) => { const e = p.slug && bySlug(p.slug); return p.name || (e && e.name) || p.slug; };
   // Filters that take several values keep them in the URL as a comma list: ?use=fatloss,muscle
   const listParam = (v, ok) => new Set(String(v || "").split(",").filter(ok));
@@ -603,6 +606,7 @@ ${newsletterBlock("footer")}
   // The use cases at the right of a band, one per line; the ones being filtered on stand out.
   // Past two, the column steps down a size so a long list fits the row instead of stretching it.
   const usesCol = (ids, on = new Set()) => `<span class="band-uses${ids.length > 2 ? " many" : ""}">${[...ids].sort((a, b) => on.has(b) - on.has(a)).map((id) => `<span${on.has(id) ? " class=\"on\"" : ""}>${esc(useName(id))}</span>`).join("")}</span>`;
+  const plateNames = (s) => s.plate || s.parts.map(partName);
   const stackHay = (s) => [s.name, s.aka, groupOf(s.group).name, ...s.parts.map(partName), ...(s.uses || []).map(useName)].join(" ").toLowerCase();
   const stackMatches = (s, q) => !q || q.toLowerCase().split(/\s+/).every((w) => stackHay(s).includes(w));
   // A row in a list of stacks: the grade of the pair, its name, its parts, and its use cases at the right.
@@ -611,7 +615,7 @@ ${newsletterBlock("footer")}
     const lead = s.group === "pushback" ? `<span class="band-lead">${badge(s.together)}<span class="against">Cost found</span></span>` : badge(s.together);
     return `<a class="band stack-band" href="${stackUrl(s)}" data-reveal style="--i:${Math.min(i, 6)}">
       ${lead}
-      <span class="band-text"><span class="band-name">${esc(s.name)}</span><span class="band-note">${s.parts.map((p) => esc(partName(p))).join(" + ")}</span></span>
+      <span class="band-text"><span class="band-name">${esc(s.name)}</span><span class="band-note">${plateNames(s).map(esc).join(" + ")}</span></span>
       ${usesCol(s.uses || [], on)}
     </a>`;
   }
@@ -626,13 +630,13 @@ ${newsletterBlock("footer")}
       </tr>`;
     };
     return `<table class="stack-ledger">
-      <caption class="sr-only">The parts of ${esc(s.name)}, with the evidence for each part and for the pair</caption>
+      <caption class="sr-only">The parts of ${esc(s.name)}, with the evidence for each part and for the ${whole(s)}</caption>
       <thead class="sr-only"><tr><th scope="col">Part</th><th scope="col">What it adds</th><th scope="col">Evidence</th></tr></thead>
       <tbody>
         ${s.parts.map(part).join("")}
-        ${(s.basis || []).map((b) => `<tr class="basis"><th scope="row"><span>${esc(b.name)}</span></th><td>The class finding the pair borrows from.</td><td class="grade">${badge(b.ev)}</td></tr>`).join("")}
+        ${(s.basis || []).map((b) => `<tr class="basis"><th scope="row"><span>${esc(b.name)}</span></th><td>The class finding the ${whole(s)} borrows from.</td><td class="grade">${badge(b.ev)}</td></tr>`).join("")}
       </tbody>
-      <tfoot><tr class="sum"><th scope="row">Together</th><td>${sent(pairNote[s.together] || "")}</td><td class="grade">${badge(s.together)}</td></tr></tfoot>
+      <tfoot><tr class="sum"><th scope="row">Together</th><td>${sent(wholeNote(s))}</td><td class="grade">${badge(s.together)}</td></tr></tfoot>
     </table>`;
   }
   // A reference that carries its own URL (a statute, register or regulator page) links there instead of PubMed.
@@ -1533,9 +1537,9 @@ ${newsletterBlock("footer")}
       // head: the formula plate and the facts in the side zone, the name and the theory on the axis
       out.push(`<header class="wrap spread entry-head" style="padding-top:clamp(2rem,5vw,4rem)">
         <div class="side entry-side">
-          <figure class="formula" data-rise style="--i:0" aria-label="${esc(s.parts.map(partName).join(" with "))}, graded ${esc((EV[s.together] || [s.together])[0])} as a pair">
-            ${s.parts.map((p, i) => `<span class="f-part">${i ? `<span class="f-plus" aria-hidden="true">+</span>` : ""}${esc(partName(p))}</span>`).join("")}
-            <figcaption>${badge(s.together)}<span>${esc(pairNote[s.together] || "")}</span></figcaption>
+          <figure class="formula" data-rise style="--i:0" aria-label="${esc(plateNames(s).join(" with "))}, graded ${esc((EV[s.together] || [s.together])[0])} as a ${whole(s)}">
+            ${plateNames(s).map((n, i) => `<span class="f-part">${i ? `<span class="f-plus" aria-hidden="true">+</span>` : ""}${esc(n)}</span>`).join("")}
+            <figcaption>${badge(s.together)}<span>${esc(wholeNote(s))}</span></figcaption>
           </figure>
           <div class="meta-list" data-rise style="--i:1">
             <span>Filed under <a class="link-plain" href="stacks.html?group=${g.id}">${esc(g.name)}</a></span>
@@ -1552,12 +1556,17 @@ ${newsletterBlock("footer")}
         </div>
       </header>`);
 
-      out.push(sec("The parts", "Each part's own record for this purpose, then the grade of the pair itself.", `<div class="sheet">${stackLedger(s)}</div>`));
+      if ((s.levels || []).length) out.push(sec("The levels", "Each step adds one piece, or swaps one for another. The verdict is the editor's.", `<div class="sheet"><ol class="levels">${s.levels.map((l, i) => {
+        const e = l.entry && bySlug(l.entry), x = l.stack && stackById(l.stack);
+        const href = e ? entryUrl(e) : x ? stackUrl(x) : "";
+        return `<li data-n="${esc(l.n || i + 1)}"><h3>${href ? `<a class="link" href="${href}">${esc(l.name)}</a>` : esc(l.name)}</h3><p class="verdict">${esc(l.verdict)}</p><p>${l.text}</p></li>`;
+      }).join("")}</ol></div>`));
+      out.push(sec("The parts", `Each part's own record for this purpose, then the grade of the ${whole(s)} itself.`, `<div class="sheet">${stackLedger(s)}</div>`));
       out.push(sec("The record", `${esc(g.name)}. ${esc(g.note)}`, `
         <div class="sheet"><p>${s.record}</p>${s.note ? `<p class="editor-note"><b>Editor's reading.</b> ${sent(s.note)}</p>` : ""}${refsLine(allRefs)}</div>`));
       out.push(sec("Dosing in trials", "Only doses a published trial gave this combination are recorded.", s.studied
         ? `<div class="sheet"><p>${sent(s.studied)}</p><p class="soft" style="margin-top:1rem;font-size:1rem">These are the amounts studied, recorded for reference. They are not a recommendation, and they are not adjusted for any individual.</p></div>`
-        : `<div class="sheet no-dose"><p><strong>No combination dose.</strong> No published trial has given this combination, so no dose is listed. Doses on each part's own entry come from that part's labels and trials, not from the pair.</p></div>`));
+        : `<div class="sheet no-dose"><p><strong>No combination dose.</strong> No published human trial has given this combination, so no dose is listed. Doses on each part's own entry are for that part alone, not for the ${whole(s)}.</p></div>`));
       // What the people running it say they take. Kept under the trial section so the order is always record first.
       if (s.reported) {
         const CONF = {

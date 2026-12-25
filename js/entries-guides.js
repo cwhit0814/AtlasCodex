@@ -1181,6 +1181,7 @@
     4846: "Behairy A et al. The Modulatory Role of Vitamin C in Boldenone Undecylenate Induced Testicular Oxidative Damage and Androgen Receptor Dysregulation in Adult Male Rats. Antioxidants (Basel) 2020;9(11). PMID 33126548.",
     4847: "Mohammed HH et al. Effects of boldenone undecylenate on growth performance, maintenance behaviour, reproductive hormones and carcass traits of growing rabbits. Pol J Vet Sci 2016;19(2):245-51. PMID 27487497.",
     4848: "Takahashi M et al. Endocrinological and pathological effects of anabolic-androgenic steroid in male rats. Endocr J 2004;51(4):425-34. PMID 15351799.",
+    4849: "Biçer O et al. Effects of BPC-157 and TB-500 on Achilles tendon healing in rats: a histopathological and biomechanical study. Jt Dis Relat Surg 2026;37:822–837. PMID 42542926.",
     4832: "Stevenson S. Muscle Minds 189: Putting It All Together for Peak Week [video]. Think BIG Bodybuilding Media, 2 July 2026 (coach opinion; 0:29:45 to 1:15:03; sells coaching). https://www.youtube.com/watch?v=oR0txv6XqWc",
     4833: "Rambod H. The Truth podcast, episode 65: carb loading Q&A [video]. YouTube, 30 August 2022 (coach opinion; 0:18:08 to 0:20:15; Evogen is his own company). https://www.youtube.com/watch?v=60pI2Bs8F58",
     4834: "Rambod H. The Truth podcast, episode 77: common prep mistakes [video]. YouTube, 13 January 2023 (coach opinion; 0:10:57 to 0:44:32). https://www.youtube.com/watch?v=pkfRZ8CQ0xs",

@@ -8,6 +8,8 @@
  *   added, updated  dates; the list can sort by them
  *   parts     [{ slug, name, role, ev }]  slug links to the entry; name is used when there is no entry.
  *             ev grades that part's own record for this purpose.
+ *   plate     optional names for the formula plate and the list, when the parts are a menu and not a sum
+ *   levels    optional ladder: [{ n, name, entry | stack, verdict, text }]  entry is a slug, stack is a stack id, n a label for alternatives (5a, 5b)
  *   basis     optional extra ledger rows: [{ name, ev }] for a class-level finding the pair borrows from
  *   together  the grade of the combination itself. It is never higher than what the pairing has been shown to do.
  *   theory, record   prose (HTML allowed)
@@ -22,7 +24,7 @@
   A.stacks = {
     groups: [
       { id: "together", name: "Tested together", note: "The combination itself has been through a controlled trial in people." },
-      { id: "parts", name: "Tested only in parts", note: "Each part has some record. The pair has never been studied as a pair." },
+      { id: "parts", name: "Tested only in parts", note: "Each part has some record. The combination has never been tested in people." },
       { id: "pushback", name: "Where the record pushes back", note: "A popular theory, where trials found a cost or a cancellation." }
     ],
     items: [
@@ -207,22 +209,136 @@
         ]
       },
       {
-        id: "bpc-tb500", name: "BPC-157 with TB-500", group: "parts", uses: ["healing"],
+        id: "healing", name: "The healing stack, level by level", aka: "Injury recovery stack, peptide healing stack", group: "parts", uses: ["healing"],
+        plate: ["BPC-157", "TB-500", "GHK-Cu", "KPV", "A growth hormone layer"],
+        parts: [
+          { slug: "bpc-157", role: "Said to promote new blood vessels and tendon repair", ev: "animal" },
+          { slug: "tb-500", role: "A thymosin β4 fragment, said to help cells move into an injury", ev: "animal" },
+          { slug: "ghk-cu", role: "Copper peptide that raises collagen production in skin cells. Its human trials used it on the skin, not injected", ev: "in vitro" },
+          { slug: "kpv", role: "Calms inflammation in mouse colitis. Never tested in people", ev: "animal" },
+          { slug: "growth-hormone", role: "Raises collagen production in tendon and muscle. Trials on real injuries are mixed", ev: "human rct" },
+          { slug: "cjc-1295", role: "Raises the body's own growth hormone. No injury trial", ev: "unknown" },
+          { slug: "ipamorelin", role: "Raises the body's own growth hormone. No injury trial", ev: "unknown" },
+          { slug: "mk-677", role: "Oral growth hormone secretagogue. Two hip fracture trials showed no clear recovery benefit, and one was stopped early", ev: "human rct" }
+        ],
+        together: "unknown",
+        theory: "Healing takes blood supply, cells moving into the injury, new collagen and inflammation that settles down. Each peptide is said to help with a different one of those, and growth hormone is said to raise collagen production across all of it. The levels below add one piece at a time, and level 5 is a choice of one, so you can see what each step brings and what it costs.",
+        levels: [
+          { name: "BPC-157 alone", entry: "bpc-157", verdict: "Start here",
+            text: "The baseline every other level has to beat. It has the most animal research on tendon, ligament and muscle of any peptide here. In people it has three small studies with no control group, about 30 people in all. Running one compound also means you can tell what it did." },
+          { name: "BPC-157 with TB-500", stack: "bpc-tb500", verdict: "Popular, no added benefit shown",
+            text: "The Wolverine stack. In the one study that tested the pair, in rats with a repaired Achilles tendon, the two together did no better than either alone, and TB-500 alone had the best results." },
+          { name: "GLOW: add GHK-Cu", stack: "glow", verdict: "Worth it if skin is part of the goal",
+            text: "GHK-Cu is the collagen and skin piece. Its human trials put it on the skin: it helped diabetic foot ulcers close and did not beat its comparison on skin quality after laser resurfacing. Injected GHK-Cu has no controlled human trial, so the case for a tendon or joint is thin." },
+          { name: "KLOW: add KPV", stack: "klow", verdict: "The weakest step",
+            text: "KPV is the anti-inflammatory piece. Its evidence is mostly mouse colitis, plus a few animal studies on eye and mouth wounds, with no human trial at all. The best argument for it is a gut problem alongside the injury, and even that rests on mice." },
+          { n: "5a", name: "Add growth hormone", stack: "healing-gh", verdict: "The only layer with human tissue data",
+            text: "Growth hormone raised collagen production in healthy people's tendon and muscle. On real injuries the trials are mixed. It also has the longest list of side effects here, and it needs blood work." },
+          { n: "5b", name: "Or ipamorelin with CJC-1295", stack: "ipamorelin-cjc", verdict: "Milder, and unproven for healing",
+            text: "These raise your own growth hormone instead of replacing it. The hormone rise is real in people. Nobody has tested whether it heals an injury, so the healing case is borrowed from growth hormone itself." },
+          { n: "5c", name: "Or MK-677", entry: "mk-677", verdict: "Easiest to take, poorest trade",
+            text: "A daily pill rather than an injection. It has been tested in recovery: two hip fracture trials in older adults found no clear functional benefit, and one was stopped early over heart failure. Expect more appetite, water retention and higher fasting glucose." },
+          { n: "5d", name: "Or tesamorelin with ipamorelin", entry: "ipamorelin-tesamorelin", verdict: "Skip it for healing",
+            text: "Tesamorelin is approved for belly fat in people with HIV, and that is what its trials measured. We found no published trial of it on a tendon, muscle or wound injury. Its label dose is an injection every day, and ipamorelin lasts only about two hours, so the pair means frequent pinning for a benefit nobody has shown." }
+        ],
+        record: "No level above the first has been tested in people. The only combination on this page with a published study of its own is BPC-157 with TB-500, in 32 rats, and it found no added benefit from using both. There is one lab reason to pair BPC-157 with growth hormone: in rat tendon cells, BPC-157 raised the number of growth hormone receptors, and growth hormone then made those cells multiply more. That has not been tested in a living animal or a person. A 2026 review of these peptides in sports medicine concluded that their claimed benefits for recovery are not backed by human trials. BPC-157, TB-500, KPV, growth hormone and the secretagogues are all prohibited in sport.",
+        studied: null,
+        watch: [
+          "Purity, sterility and identity of vendor material, which nobody has checked",
+          "The theoretical concern that anything promoting new blood vessels could feed an existing tumor",
+          "Redness, heat, swelling or pus at an injection site",
+          "With any growth hormone layer: IGF-1, fasting glucose and HbA1c, swelling, joint pain, and tingling or numbness in the hands",
+          "Growth hormone is not for anyone with an active cancer or a critical illness",
+          "Pain relief that outruns healing. An injury that feels better can still tear under load"
+        ],
+        note: "Go up a level only when the one below has had a fair run and you know what the next piece is for. BPC-157 alone is the sensible start. GLOW makes sense when skin or scarring is part of the goal. If a growth hormone layer is worth adding, growth hormone itself has the best record, and ipamorelin with CJC-1295 is the milder route. Tesamorelin with ipamorelin is a waste of time for healing, with an inconvenient amount of pinning. None of this replaces a diagnosis and progressive loading, which is the part of injury recovery with real evidence.",
+        refs: [603, "Biçer O et al. Effects of BPC-157 and TB-500 on Achilles tendon healing in rats: a histopathological and biomechanical study. Jt Dis Relat Surg 2026;37:822–837. PMID 42542926.", 612, 613, 639, 640, "Doessing S et al. Growth hormone stimulates the collagen synthesis in human tendon and skeletal muscle without affecting myofibrillar protein synthesis. J Physiol 2010;588:341–351. PMID 19933753.", "Raschke M et al. Effects of growth hormone in patients with tibial fracture: a randomised, double-blind, placebo-controlled clinical trial. Eur J Endocrinol 2007;156:341–351. PMID 17322494.", "Chang CH et al. Pentadecapeptide BPC 157 enhances the growth hormone receptor expression in tendon fibroblasts. Molecules 2014;19:19066–19077. PMID 25415472.", "Bach MA et al. The effects of MK-0677, an oral growth hormone secretagogue, in patients with hip fracture. J Am Geriatr Soc 2004;52:516–523. PMID 15066065.", 322, 16, 306, 331, 336, 305, 4749, WADA],
+        added: "2026-12-24", updated: "2026-12-24"
+      },
+      {
+        id: "glow", name: "GLOW: BPC-157, TB-500 and GHK-Cu", aka: "GLOW stack", group: "parts", uses: ["healing", "hair"],
+        parts: [
+          { slug: "bpc-157", role: "Said to promote new blood vessels and tendon repair", ev: "animal" },
+          { slug: "tb-500", role: "A thymosin β4 fragment, said to help cells move into an injury", ev: "animal" },
+          { slug: "ghk-cu", role: "Copper peptide that raises collagen production in skin cells. Its human trials used it on the skin, not injected", ev: "in vitro" }
+        ],
+        together: "unknown",
+        theory: "BPC-157 is said to bring blood supply, TB-500 to move cells into the injury, and GHK-Cu to raise collagen production and remodel skin. The three together are sold as a repair stack that also improves how skin looks.",
+        record: "No study has tested the three together, in animals or in people. BPC-157 with TB-500 has one rat study, where the pair did no better than either alone. GHK-Cu has human trials only as a gel or cream: a randomized trial in diabetic foot ulcers found much better closure, and one after laser resurfacing found no difference in skin quality on blinded assessment. That says little about injecting it. GLOW is usually sold as one vial with five times as much GHK-Cu as either other peptide, so the ratio is fixed and changing one changes all three.",
+        studied: null,
+        watch: [
+          "Purity, sterility and identity of vendor material, which nobody has checked",
+          "The theoretical concern that anything promoting new blood vessels could feed an existing tumor",
+          "Redness, heat, swelling or pus at an injection site",
+          "Copper. GHK-Cu is the largest part of the vial, and injected copper has no human safety data"
+        ],
+        note: "Worth considering over BPC-157 alone when skin or scarring is part of the goal. For a tendon or a joint, the third peptide adds a cost and not much of a reason. For skin alone, GHK-Cu put on the skin is the form with human trials.",
+        refs: [603, "Biçer O et al. Effects of BPC-157 and TB-500 on Achilles tendon healing in rats: a histopathological and biomechanical study. Jt Dis Relat Surg 2026;37:822–837. PMID 42542926.", 612, 613, 13, 611, 4749],
+        added: "2026-12-24", updated: "2026-12-24"
+      },
+      {
+        id: "klow", name: "KLOW: GLOW with KPV", aka: "KLOW stack", group: "parts", uses: ["healing", "hair"],
+        parts: [
+          { slug: "bpc-157", role: "Said to promote new blood vessels and tendon repair", ev: "animal" },
+          { slug: "tb-500", role: "A thymosin β4 fragment, said to help cells move into an injury", ev: "animal" },
+          { slug: "ghk-cu", role: "Copper peptide that raises collagen production in skin cells. Its human trials used it on the skin, not injected", ev: "in vitro" },
+          { slug: "kpv", role: "Calms inflammation in mouse colitis. Never tested in people", ev: "animal" }
+        ],
+        together: "unknown",
+        theory: "GLOW covers blood supply, cell movement and collagen. KPV, a three-amino-acid piece of the hormone α-MSH, is added to quiet inflammation, on the idea that an injury that stays inflamed heals slowly.",
+        record: "No study has tested the four together, in animals or in people. KPV reduced gut inflammation in mice with colitis, and as eye drops it sped up healing of scraped corneas in rabbits. It has no human trials. We found no study of KPV on a tendon, ligament or muscle injury. It is also not settled that less inflammation is better: early inflammation is part of how tissue repairs itself. Vials are commonly sold as 80 mg in total, but sellers do not always publish how much of each peptide is inside.",
+        studied: null,
+        watch: [
+          "Purity, sterility and identity of vendor material, which nobody has checked",
+          "The theoretical concern that anything promoting new blood vessels could feed an existing tumor",
+          "Redness, heat, swelling or pus at an injection site",
+          "The label. If the seller does not state the amount of each peptide, there is no way to know what you are taking"
+        ],
+        note: "The fourth peptide is the least supported of the four. The best case for it is gut inflammation alongside the injury, and that case rests on mice. With four compounds in one vial, a good or bad reaction cannot be traced to any of them.",
+        refs: [639, 640, "Bonfiglio V et al. Effects of the COOH-terminal tripeptide alpha-MSH(11-13) on corneal epithelial wound healing: role of nitric oxide. Exp Eye Res 2006;83:1366–1372. PMID 16965771.", 603, "Biçer O et al. Effects of BPC-157 and TB-500 on Achilles tendon healing in rats: a histopathological and biomechanical study. Jt Dis Relat Surg 2026;37:822–837. PMID 42542926.", 612, 4749, WADA],
+        added: "2026-12-24", updated: "2026-12-24"
+      },
+      {
+        id: "healing-gh", name: "GLOW with growth hormone", aka: "Healing stack with HGH", group: "parts", uses: ["healing"],
+        parts: [
+          { slug: "bpc-157", role: "Said to promote new blood vessels and tendon repair", ev: "animal" },
+          { slug: "tb-500", role: "A thymosin β4 fragment, said to help cells move into an injury", ev: "animal" },
+          { slug: "ghk-cu", role: "Copper peptide that raises collagen production in skin cells. Its human trials used it on the skin, not injected", ev: "in vitro" },
+          { slug: "growth-hormone", role: "Raises collagen production in tendon and muscle. Trials on real injuries are mixed", ev: "human rct" }
+        ],
+        together: "unknown",
+        theory: "The peptides are said to work at the injury, while growth hormone raises collagen production throughout the body. BPC-157 is also said to make tendon cells more responsive to growth hormone, so the two are claimed to add up to more than either alone.",
+        record: "<strong>The combination.</strong> It has never been tested. In rat tendon cells in a dish, BPC-157 raised growth hormone receptors, and growth hormone then made the cells multiply more. That is the whole basis for the pairing.</p><p><strong>Growth hormone on tendon.</strong> In healthy young adults, 14 days of growth hormone raised tendon collagen production about 1.3-fold. In 20 young men with a leg immobilized for two weeks, tendon stiffness fell on placebo and did not on growth hormone. Muscle strength was lost and regained equally in both groups.</p><p><strong>Growth hormone on real injuries.</strong> In 406 people with a broken shin bone, it did not speed healing overall. Closed fractures healed faster at the highest dose, in a subgroup, and open fractures did not. In a pilot trial of 19 men having ACL surgery, six weeks of growth hormone left the thigh muscle about 29% stronger than placebo, with no difference in how patients rated their knee.</p><p><strong>The cost.</strong> The tendon studies used 33 to 50 micrograms per kilogram a day, far above the label's usual starting dose of about 0.2 mg a day. In critically ill adults, high doses roughly doubled the risk of death.",
+        studied: null,
+        watch: [
+          "IGF-1, the marker that shows growth hormone exposure",
+          "Fasting glucose and HbA1c, since growth hormone lowers insulin sensitivity",
+          "Swelling, joint pain, and tingling or numbness in the hands",
+          "Growth hormone is not for anyone with an active cancer or a critical illness",
+          "The theoretical concern that anything promoting new blood vessels could feed an existing tumor",
+          "Counterfeit or underdosed growth hormone, and unchecked vendor peptides"
+        ],
+        note: "Growth hormone is the best-studied part of this stack, and even its record on real injuries is mixed. It has the human data here, and most of the side effects too. Milder options are ipamorelin with CJC-1295, which has no healing trial, and MK-677, whose hip fracture trials did not show a clear benefit. The levels page compares them.",
+        refs: ["Chang CH et al. Pentadecapeptide BPC 157 enhances the growth hormone receptor expression in tendon fibroblasts. Molecules 2014;19:19066–19077. PMID 25415472.", "Doessing S et al. Growth hormone stimulates the collagen synthesis in human tendon and skeletal muscle without affecting myofibrillar protein synthesis. J Physiol 2010;588:341–351. PMID 19933753.", "Boesen AP et al. Tendon and skeletal muscle matrix gene expression and functional responses to immobilisation and rehabilitation in young males: effect of growth hormone administration. J Physiol 2013;591:6039–6052. PMID 24081158.", "Raschke M et al. Effects of growth hormone in patients with tibial fracture: a randomised, double-blind, placebo-controlled clinical trial. Eur J Endocrinol 2007;156:341–351. PMID 17322494.", "Mendias CL et al. The use of recombinant human growth hormone to protect against muscle weakness in patients undergoing anterior cruciate ligament reconstruction: a pilot, randomized placebo-controlled trial. Am J Sports Med 2020;48:1916–1928. PMID 32452208.", "Takala J et al. Increased mortality associated with growth hormone treatment in critically ill adults. N Engl J Med 1999;341:785–792. PMID 10477776.", 305, 603, "Biçer O et al. Effects of BPC-157 and TB-500 on Achilles tendon healing in rats: a histopathological and biomechanical study. Jt Dis Relat Surg 2026;37:822–837. PMID 42542926.", 612, WADA],
+        added: "2026-12-24", updated: "2026-12-24"
+      },
+      {
+        id: "bpc-tb500", name: "BPC-157 with TB-500", aka: "Wolverine stack", updated: "2026-12-24", group: "parts", uses: ["healing"],
         parts: [
           { slug: "bpc-157", role: "Said to promote new blood vessels and tendon repair", ev: "animal" },
           { slug: "tb-500", role: "A thymosin β4 fragment, said to help cells move into an injury", ev: "animal" }
         ],
-        together: "unknown",
+        together: "animal",
         theory: "The two are said to act on different steps of healing, blood supply and cell migration, so their effects are claimed to add.",
-        record: "Each rests on rodent and cell studies, many from a small number of labs. No study of the combination has been published, in animals or in people, and neither has an established human dose. Both are prohibited in sport, and the FDA lists BPC-157 among substances that raise significant safety concerns for compounding.",
+        record: "The pair has one published study, in rats. Thirty-two animals with a cut and repaired Achilles tendon were given BPC-157, TB-500, both or neither for four weeks. TB-500 alone gave a significantly stronger tendon than no treatment. The two together did no better than either alone. With eight rats in each group, it is a small, exploratory result. The pair has never been tested in people, and neither peptide has an established human dose. Neither is approved by the FDA, and both are prohibited in sport.",
         studied: null,
         watch: [
           "Purity, sterility and identity of vendor material, which nobody has checked",
           "The theoretical concern that anything promoting new blood vessels could feed an existing tumor",
           "Infection at the injection site"
         ],
-        note: "Two animal-grade compounds do not make a human-grade pair. This is one of the most widely sold stacks and one of the least studied.",
-        refs: [10, 11, WADA]
+        note: "Two animal-grade compounds do not make a human-grade pair. This is one of the most widely sold stacks, and the only study of it found no gain from adding the second peptide.",
+        refs: ["Biçer O et al. Effects of BPC-157 and TB-500 on Achilles tendon healing in rats: a histopathological and biomechanical study. Jt Dis Relat Surg 2026;37:822–837. PMID 42542926.", 10, 11, 603, WADA]
       },
       {
         id: "piracetam-choline", name: "Piracetam with choline", group: "parts", uses: ["cognition"],

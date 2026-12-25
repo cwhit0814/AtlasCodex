@@ -1258,6 +1258,15 @@ button.cmp-sw:focus-visible { outline-color: var(--ink-a); outline-offset: 2px; 
 .formula .t-weak { color: color-mix(in oklch, var(--weak) 45%, var(--paper-ink)); }
 .formula .t-bad { color: color-mix(in oklch, var(--bad) 45%, var(--paper-ink)); }
 .formula .t-plain { color: var(--paper-muted); }
+/* a stack that is a ladder: one step per row, the editor's verdict under its name */
+.levels { list-style: none; margin: 0; padding: 0; }
+.levels li { position: relative; padding: 1.1rem 0 1.1rem 2.6rem; border-bottom: 1px solid var(--table-line); }
+.levels li:first-child { padding-top: 0; }
+.levels li:last-child { border-bottom: 0; padding-bottom: 0; }
+.levels li::before { content: attr(data-n); position: absolute; left: 0; font-family: var(--font-display); font-weight: 600; font-size: var(--step-lead); line-height: 1.2; color: var(--muted); }
+.levels h3 { margin: 0; font-size: var(--step-lead); line-height: 1.2; }
+.levels h3 a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.levels .verdict { margin: .2rem 0 .5rem; font-size: var(--step-small); font-weight: 600; color: var(--muted); }
 .entry-intro .aka { color: var(--muted); font-size: var(--step-small); }
 .entry-intro .aka + div p::first-letter { font: inherit; color: inherit; }
 .more-links { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; margin-top: 1.25rem; font-size: var(--step-small); }

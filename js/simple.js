@@ -2663,7 +2663,7 @@
         ["TB-500 helped cell migration and wound repair in animal models", "animal"]
       ],
       wont: [
-        "The combination has not been shown to work: no study has tested these ingredients together.",
+        "The combination has not been shown to work: its only study, in rats, found no benefit over either peptide alone.",
         "Neither ingredient has controlled human data in the form sold here.",
         "It does not come as a checked product: identity, ratio and sterility are unverified."
       ]
