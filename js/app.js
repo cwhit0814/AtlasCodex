@@ -263,21 +263,25 @@
    * the one action a page has, and a second gold button in the same column would make the coaching
    * read as a third shop prompt. With no destination set yet it prints the standing line instead of a
    * dead button; see site.coaching in js/data.js. */
-  function coachingSheet() {
+  // The action for one offer: its button when open, otherwise the line that says why there is none.
+  const coachOpen = (o) => A.site.coaching.status === "open" && !!o.applyHref;
+  function coachAction(o) {
+    const c = A.site.coaching;
+    if (coachOpen(o)) return `<a class="button" href="${esc(o.applyHref)}">${esc(o.applyLabel)}</a>`;
+    if (c.status === "full") return `<p class="coach-pending">${esc(c.full)}${c.waitlistHref ? ` <a class="link go" href="${esc(c.waitlistHref)}">Join the waitlist &rarr;</a>` : ""}</p>`;
+    return `<p class="coach-pending">${esc(c.pending)}</p>`;
+  }
+  // keys: what this page is, most specific first (see angles in js/data.js).
+  function coachingSheet(keys = []) {
     const c = A.site.coaching;
     if (!c) return "";
-    const action = c.applyHref
-      ? `<a class="button quiet" href="${esc(c.applyHref)}">${esc(c.applyLabel)}</a>`
-      : `<p class="coach-pending">${esc(c.pending)} <a class="link go" href="${esc(c.href)}">Read what it is &rarr;</a></p>`;
+    const angle = c.angles[keys.find((k) => c.angles[k]) || "default"];
+    const open = c.offers.some(coachOpen);
     return `<div class="sheet coach-sheet">
-        <dl class="coach-spec">
-          <dt>One to one</dt><dd>30 to 60 minutes, scheduled against the slots I have open.</dd>
-          <dt>Protocol and bloodwork review</dt><dd>Your numbers, read the way the codex reads a study.</dd>
-          <dt>A private community</dt><dd>Membership opens it.</dd>
-          <dt>Monthly</dt><dd>A membership, not a fee per call.</dd>
-        </dl>
-        <p>The codex is free and stays free. This is for people who want the same reading applied to their own case.</p>
-        ${action}
+        <p class="coach-angle">${esc(angle)}</p>
+        <dl class="coach-spec">${c.offers.map((o) => `<dt>${esc(o.name)}</dt><dd>${esc(o.short)}</dd>`).join("")}</dl>
+        ${open ? `<a class="button quiet" href="${esc(c.href)}#offers">See both options</a>`
+          : `<p class="coach-pending">${esc(c.status === "full" ? c.full : c.pending)} <a class="link go" href="${esc(c.href)}#offers">See both options &rarr;</a></p>`}
         <p class="fine">${esc(c.note)}</p>
       </div>`;
   }
@@ -1174,7 +1178,7 @@ ${newsletterBlock("footer")}
       // "X vs Y" pages (js/versus.js, written by tools/build.js) this compound is one side of.
       const vs = (A.versus || []).filter((p) => p.includes(e.slug)).map(([x, y]) => [bySlug(x), bySlug(y)]).filter(([x, y]) => x && y);
       if (vs.length) out.push(sec("compared", "Compared with", "Side by side, from each record. Neither is ranked.", `<ul class="vs-list">${vs.map(([x, y]) => `<li><a class="link" href="vs/${encodeURIComponent(x.slug + "-vs-" + y.slug)}/">${esc(x.name)} vs ${esc(y.name)}</a></li>`).join("")}</ul>`, false));
-      if (A.site.coaching) out.push(sec("coaching", "Coaching", "", coachingSheet(), false));
+      if (A.site.coaching) out.push(sec("coaching", "Coaching", "", coachingSheet([e.slug, "cat:" + e.category]), false));
       const soldFull = isCompound ? soldAt(e) : "";
       if (soldFull) out.push(sec("sold", "Where it's sold", "", soldFull, false));
       else if (mainSource() && !isBanned(e)) out.push(sec("support", "Support", "", supportBand(true), false));
@@ -1597,11 +1601,23 @@ ${newsletterBlock("footer")}
       if (more.length || u0) out.push(sec(u0 ? `More for ${u0.name.toLowerCase()}` : "More stacks", "", `
         ${more.length ? `<div class="bands">${more.map((x, i) => stackBand(x, i)).join("")}</div>` : ""}
         <p class="more-links">${u0 ? `<a class="link go" href="stacks.html?use=${u0.id}">Every stack for ${esc(u0.name.toLowerCase())}</a><a class="link go" href="codex.html?use=${u0.id}">Every compound for ${esc(u0.name.toLowerCase())}</a>` : `<a class="link go" href="stacks.html">Every stack</a>`}</p>`));
-      if (A.site.coaching) out.push(sec("Coaching", "", coachingSheet()));
+      if (A.site.coaching) out.push(sec("Coaching", "", coachingSheet(["stack:" + s.id, ...(s.uses || []).map((u) => "use:" + u)])));
       if (mainSource()) out.push(sec("Support", "", supportBand(true)));
       out.push(sec("Record", "", `<p class="updated nums">Added ${fmtDate(s.added)}. Last updated ${fmtDate(s.updated)}.</p><p class="disclaimer" style="margin-top:1rem">A stack in the codex describes the record. It is not a recommendation to run it. Where a combination is one people actually run, the amounts they report are recorded under what people report running, graded by how much agreement is behind them and kept apart from anything a trial established.</p><p class="disclaimer" style="margin-top:1rem">${esc(A.site.disclaimer)}</p>`));
       host.innerHTML = out.join("");
       $$(".code-btn", host).forEach(copyCode);
+    },
+
+    coaching() {
+      const c = A.site.coaching;
+      $("#coaching-disclaimer").textContent = A.site.disclaimer;
+      $("#coaching-offers").innerHTML = c.offers.map((o) => `<section class="sheet coach-sheet offer" id="offer-${esc(o.id)}">
+          <h3>${esc(o.name)}</h3>
+          <p class="offer-kind">${esc([o.price, o.kind].filter(Boolean).join(" · "))}</p>
+          <p>${esc(o.text)}</p>
+          <ul>${o.includes.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+          ${coachAction(o)}
+        </section>`).join("");
     },
 
     about() {}

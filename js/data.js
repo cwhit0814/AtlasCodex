@@ -135,18 +135,71 @@ window.ATLAS = {
       text: "An occasional email when an entry is added or the record behind one changes. No spam, unsubscribe any time.",
       button: "Subscribe"
     },
-    /* One-to-one coaching (owner's decision, 2026-12-09). The codex itself never collects anything:
-     * the site promises no tracking of you, and it is static besides, so the application and
-     * the monthly membership live on an outside platform and every surface here only links out.
-     * applyHref is blank until that platform is live. While it is blank, the panels print `pending`
-     * instead of a button, because a dead action is worse than a stated date. Setting the href is the
-     * only change needed to turn it on. */
+    /* Coaching (owner's decisions, 2026-12-09 and 2026-12-24): a one-time review and a monthly membership.
+     * The codex never collects anything, so applying and paying happen on an outside platform and every
+     * surface here only links out. To open:
+     *   1. set each offer's applyHref (prices are US dollars, shown as written)
+     *   2. set status to "open"
+     * status  "soon": not open yet, prints `pending`
+     *         "open": an offer with an applyHref gets its button; one without still prints `pending`
+     *         "full": prints `full`, with a waitlist link when waitlistHref is set
+     * angles  the opening line of the panel on entry and stack pages. The first match wins: the entry's slug or
+     *         "stack:<id>", then "cat:<category>" or "use:<use case>", then default. A line asks about the reader's
+     *         situation. It never recommends a compound, and it never hints at a risk the page does not state. */
     coaching: {
       href: "coaching.html",
-      applyHref: "",
-      applyLabel: "Apply for a slot",
+      status: "soon",
       pending: "Applications are not open yet.",
-      note: "One to one, not medical care. I am not a clinician: talk to one before you change anything."
+      full: "Every place is taken right now.",
+      waitlistHref: "",
+      note: "Not medical care. I am not a clinician: talk to one before you change anything.",
+      offers: [
+        {
+          id: "review", name: "Priority review", kind: "One time", price: "$175", applyHref: "", applyLabel: "Book a review",
+          short: "One focused call, ahead of the regular schedule, and a written summary.",
+          text: "For a question that can't wait for a monthly plan. Not for a medical emergency: get medical help for that.",
+          includes: [
+            "An intake form first, so the call is not spent on background",
+            "One call of 30 to 60 minutes, booked ahead of the regular schedule",
+            "What you are running and your recent bloodwork, read against the record",
+            "A written summary: what stood out, what I would question, and what to ask your doctor"
+          ]
+        },
+        {
+          id: "monthly", name: "Monthly coaching", kind: "Three-month minimum, then month to month", price: "$125 a month", applyHref: "", applyLabel: "Apply for a place",
+          short: "Regular calls, check-ins and the private community.",
+          text: "For lifestyle clients and competitors with a longer goal. The better value if you want more than one call.",
+          includes: [
+            "Everything in the review, to start",
+            "Regular one-to-one calls, booked ahead",
+            "Check-ins between calls",
+            "New bloodwork compared with your own earlier results",
+            "Training, food, sleep and compounds looked at together",
+            "The private community"
+          ]
+        }
+      ],
+      angles: {
+        "combining-anabolics-and-peptides": "This guide can't see what you are already running. A review can.",
+        "blood-work-and-monitoring": "One result says little. Want a second pair of eyes on your trend?",
+        "water-cutting-and-peak-week": "Getting ready for a show? A plan works better when someone is watching how you respond.",
+        "hydration-and-electrolytes": "Training hard and still flat? Let's look at the whole picture.",
+        "why-compounds-get-combined": "Not sure every piece of your stack is earning its place?",
+        "use:healing": "Injury not improving? Let's look at the training and the diagnosis too, not only the peptide.",
+        "use:cognition": "Not sure if it is the compound, your sleep or your workload?",
+        "use:muscle": "Not sure what is working and what is only adding side effects?",
+        "use:hormones": "Not sure what is working and what is only adding side effects?",
+        "use:fatloss": "Weight stalled, or strength going with it? Let's look at the whole plan.",
+        "cat:repair": "Injury not improving? Let's look at the training and the diagnosis too, not only the peptide.",
+        "cat:aas": "Not sure what is working and what is only adding side effects?",
+        "cat:sarms": "Not sure what is working and what is only adding side effects?",
+        "cat:pct": "Coming off and not sure what your bloodwork is telling you?",
+        "cat:gh": "Not sure whether it is doing anything? Your own numbers are the place to look.",
+        "cat:metabolic": "Weight stalled, or strength going with it? Let's look at the whole plan.",
+        "cat:fatloss": "Weight stalled, or strength going with it? Let's look at the whole plan.",
+        "cat:nootropic": "Not sure if it is the compound, your sleep or your workload?",
+        default: "This page answers for everyone. Coaching looks at your case."
+      }
     },
     // Corrections and requests go to the public issue tracker.
     contact: {
@@ -184,7 +237,7 @@ window.ATLAS = {
       { label: "CREDITS", href: "credits.html" }
     ],
     cards: [
-      { icon: "chat", tone: "gold", title: "Work with me", text: "One-to-one calls, protocol and bloodwork review, and a private community alongside the codex.", href: "coaching.html" },
+      { icon: "chat", tone: "gold", title: "Work with me", text: "A one-time review or monthly coaching: your protocol, your bloodwork and your goals.", href: "coaching.html" },
       { icon: "form", tone: "accent", title: "Request an Entry", text: "Tell us which compound to cover next and what you want to know about it.", href: "about.html#contact" },
       { icon: "book", tone: "plain", title: "Read the Guides", text: "How to judge evidence, read trial phases, and spot a weak claim.", href: "codex.html?cat=guides" }
     ]

@@ -152,6 +152,17 @@ for (const s of A.stacks.items) {
   refs((s.refs || []).filter((r) => typeof r === "number"), "stack " + s.id);
   for (const k of ["added", "updated"]) if (!date.test(s[k] || "")) out.push(`stack ${s.id}: ${k} is "${s[k]}", not YYYY-MM-DD`);
 }
+{
+  const c = A.site.coaching, cats = new Set(A.categories.map((x) => x.id)), stackIds = new Set(A.stacks.items.map((x) => x.id));
+  if (!["soon", "open", "full"].includes(c.status)) out.push(`coaching: unknown status ${c.status}`);
+  if (c.status === "open" && !c.offers.some((o) => o.applyHref)) out.push("coaching: status is open but no offer has an applyHref");
+  if (!c.angles.default) out.push("coaching: no default angle");
+  for (const k of Object.keys(c.angles)) {
+    const [kind, id] = k.includes(":") ? k.split(":") : ["slug", k];
+    const ok = k === "default" || (kind === "slug" ? has(id) : kind === "cat" ? cats.has(id) : kind === "use" ? uses.has(id) : kind === "stack" && stackIds.has(id));
+    if (!ok) out.push(`coaching: angle ${k} matches nothing`);
+  }
+}
 A.support.sources.flatMap((s) => s.popular || []).forEach((p) => p.slug && !has(p.slug) && out.push(`support popular: ${p.slug} has no entry`));
 for (const k of ["noDoseBySlug", "approvedWhere"]) for (const s of Object.keys(A.site[k] || {})) has(s) || out.push(`site.${k}: ${s} has no entry`);
 for (const s of Object.keys((A.structures || {}).smiles || {})) has(s) || out.push(`structures: ${s} has no entry`);
