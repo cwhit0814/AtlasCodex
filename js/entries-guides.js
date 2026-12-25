@@ -700,7 +700,7 @@
         {
           "heading": "Add-ons and the 19-nors",
           "points": [
-            "Masteron, primobolan and EQ all add androgen with little estrogen, which is what makes a higher testosterone base tolerable.",
+            "Masteron, primobolan and <a href=\"entry.html?slug=equipoise\">EQ</a> all add androgen with little estrogen, which is what makes a higher testosterone base tolerable.",
             "Which of the three suits you is individual, and no trial separates them. Run one at a time.",
             "EQ is widely reported to pull estradiol down. The mechanism behind that is a lead, not a measured fact.",
             "Running two of them does the same job twice.",
