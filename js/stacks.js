@@ -341,6 +341,164 @@
         refs: ["Biçer O et al. Effects of BPC-157 and TB-500 on Achilles tendon healing in rats: a histopathological and biomechanical study. Jt Dis Relat Surg 2026;37:822–837. PMID 42542926.", 10, 11, 603, WADA]
       },
       {
+        id: "fatloss", name: "The fat loss stack, level by level", aka: "Cutting stack, GLP-1 stack", group: "parts", uses: ["fatloss", "muscle"],
+        plate: ["A GLP-1", "A lean-mass layer", "A thermogenic layer"],
+        parts: [
+          { slug: "tirzepatide", role: "The GLP-1 layer, and where almost all the measured weight loss comes from. Semaglutide or retatrutide stand in the same place", ev: "human rct" },
+          { slug: "cagrilintide", role: "Amylin analog. A second appetite route, and the only addition here tested with a GLP-1 in people", ev: "human rct" },
+          { slug: "growth-hormone", role: "Defends lean mass and visceral fat during a deficit. Raises glucose", ev: "human rct" },
+          { slug: "cjc-1295", role: "Raises the body's own growth hormone. No diet or body-composition trial", ev: "unknown" },
+          { slug: "ipamorelin", role: "The same, by the ghrelin receptor. No diet or body-composition trial", ev: "unknown" },
+          { slug: "sana", role: "Raises heat production through the creatine cycle. One 15-day human trial", ev: "human rct" },
+          { slug: "mirabegron", role: "Beta-3 agonist. Switches on brown fat in people, at four times its approved dose", ev: "human rct" },
+          { slug: "clenbuterol", role: "Beta-2 agonist. No human fat-loss trial, and the heaviest cardiovascular load here", ev: "contested" }
+        ],
+        together: "unknown",
+        theory: "A GLP-1 creates the deficit, and everything else on this page is added for one of two reasons: to keep the weight lost from being muscle, or to raise what the body spends at rest. The levels add one piece at a time, and the alternatives at each level are a choice of one rather than a list to run together.",
+        levels: [
+          { n: "1", name: "Diet, training, protein and sleep", verdict: "Where the result actually comes from",
+            text: "Nothing below replaces this, and every trial quoted on this page was run on top of it. Resistance training and enough protein are the part with the best evidence for keeping muscle while losing fat, and the growth hormone trial that defended lean mass did it on a diet holding 1.2 g of protein per kilogram." },
+          { n: "2", name: "A GLP-1 alone", entry: "tirzepatide", verdict: "Start here, and the only layer with large trials",
+            text: "Tirzepatide took off about 21% of body weight in SURMOUNT-1 and semaglutide about 15% in STEP 1. The gap it leaves is that a meaningful share of what comes off is lean mass, which is the reason for level 4. Retatrutide is further again in phase 3 and not approved." },
+          { n: "3", name: "Add an amylin analog", stack: "cagrisema", verdict: "The only step tested as a combination",
+            text: "Cagrilintide with semaglutide reached about 20% in phase 3, and eloralintide with tirzepatide about 23% in phase 2. Everything below this line is a combination nobody has tested." },
+          { n: "4a", name: "Defend lean mass with growth hormone", stack: "glp-gh", verdict: "Best answer to the gap, heaviest cost",
+            text: "The only drug layer here with human trials showing lean mass defended during a deficit. It also raises glucose, which runs against what the GLP-1 is doing, and nobody has measured the two together." },
+          { n: "4b", name: "Or ipamorelin with CJC-1295", stack: "glp-secretagogue", verdict: "Cheaper, and unproven for this",
+            text: "They raise growth hormone in people, which is where the argument stops: neither has a diet or body-composition trial. The only secretagogue ever tested during caloric restriction is MK-677, a different drug." },
+          { n: "5a", name: "Add SANA", stack: "sana-glp", verdict: "The thermogenic with human data",
+            text: "The only one of the non-adrenergic thermogenics tested in people: about 3% of body weight over 15 days. Also the one with a kidney signal, which is worth weighing against a drug that can leave you dehydrated." },
+          { n: "5b", name: "Or BAM15 and ATX-304 as well", stack: "uncoupler-glp", verdict: "Three routes, two with no human data",
+            text: "BAM15 and ATX-304 add two more ways to spend energy without touching the heart. Neither has been given to a person for fat loss, and BAM15 belongs to the class DNP belongs to." },
+          { n: "6a", name: "Or a beta-3 agonist", stack: "glp-beta3", verdict: "Real brown fat, no weight loss shown",
+            text: "Mirabegron is the best-evidenced way to switch on human brown fat, and in the one chronic trial body weight did not change. It needs four times its approved dose to do it, and that raises blood pressure." },
+          { n: "6b", name: "Or a beta-2 agonist", stack: "glp-beta2", verdict: "The most risk for the least evidence",
+            text: "Clenbuterol has no human fat-loss trial of any kind, and the clearest things on its record are arrhythmia case reports and low potassium. Adding nebivolol to protect the heart is a common idea with a problem: see the stack." }
+        ],
+        record: "No combination on this page has been tested except the amylin step. What the record does support, separately, is the shape of the problem: GLP-1 drugs take off a large amount of weight and a meaningful share of it is lean mass, and a 2026 review of that problem lists growth hormone and GHRH analogs among the drug classes being studied to hold it back. Everything at level 5 and 6 is aimed at the other side, raising what the body spends, and none of it has produced weight loss in a trial on top of a GLP-1 because no such trial exists. Two of the layers pull against the GLP-1 directly: growth hormone and MK-677 raise fasting glucose and lower insulin sensitivity, which is the opposite of what a GLP-1 does, and the ghrelin-receptor drugs raise appetite, which is the GLP-1's whole job. Nobody has measured which one wins.",
+        studied: null,
+        watch: [
+          "Lean mass, not just the scale. A DEXA scan or a tape and strength log tells you what the weight was",
+          "Resting heart rate, with any beta agonist on top of a GLP-1, since both raise it",
+          "Potassium, with a beta-2 agonist, and more so if the GLP-1 is causing vomiting or diarrhea",
+          "Fasting glucose and HbA1c with any growth hormone layer",
+          "Kidney function, with SANA or with any drug added while a GLP-1 is leaving you short of fluid",
+          "Identity, purity and sterility of anything bought on the research market"
+        ],
+        note: "The honest ladder is short. Level 1 does most of the work, level 2 is the only layer with large trials, and level 3 is the only addition anyone has tested alongside it. Level 4 answers a real gap, and growth hormone is the one with human evidence for it, at a real cost in money, glucose and side effects. Levels 5 and 6 raise what you spend, and none of them has been shown to make a person lose more weight on top of a GLP-1. If the goal is keeping muscle, training and protein are free and come first.",
+        refs: [6, 1, 8, "Arora G, Conde KR, Desouza CV. Pharmacologic treatments for the preservation of lean body mass during weight loss. J Clin Med 2026;15:541. PMID 41598480.", "Kim KR et al. Low-dose growth hormone treatment with diet restriction accelerates body fat loss, exerts anabolic effect and improves growth hormone secretory dysfunction in obese adults. Horm Res 1999;51:78-84. PMID 10352397.", "Sun F et al. Effects of low-dose growth hormone treatment on obesity: a meta-analysis of randomized controlled trials. Postgrad Med 2025;137:665-675. PMID 41036661.", "Murphy MG et al. MK-677, an orally active growth hormone secretagogue, reverses diet-induced catabolism. J Clin Endocrinol Metab 1998;83:320-325. PMID 9467534.", 884, 85, 86, "Dumont L et al. The effects of the beta-1 adrenergic receptor antagonist bisoprolol administration on mirabegron-stimulated human brown adipose tissue thermogenesis. Acta Physiol (Oxf) 2024;240:e14127. PMID 38502056.", 450, 453, WADA],
+        added: "2026-12-24", updated: "2026-12-24"
+      },
+      {
+        id: "glp-gh", name: "A GLP-1 with growth hormone", aka: "GLP-1 and HGH, lean-mass stack", group: "parts", uses: ["fatloss", "muscle"],
+        parts: [
+          { slug: "tirzepatide", role: "The GLP-1 layer, and where almost all the measured weight loss comes from. Semaglutide or retatrutide stand in the same place", ev: "human rct" },
+          { slug: "growth-hormone", role: "Added to keep the weight lost from being muscle, and for visceral fat", ev: "human rct" }
+        ],
+        basis: [{ name: "Low-dose growth hormone during a calorie-restricted diet", ev: "human rct" }],
+        together: "unknown",
+        theory: "A GLP-1 takes off a large amount of weight, and a meaningful share of it is lean mass. Growth hormone is added to defend that lean mass and to push the loss toward fat, especially visceral fat.",
+        record: "<strong>The combination has never been tested.</strong> Each half has human trials; the pair has none.</p><p><strong>The gap it is meant to fill is real.</strong> Weight lost on a GLP-1 includes a meaningful share of lean mass, and a 2026 review of the problem lists growth hormone and GHRH analogs among the classes being studied against it.</p><p><strong>Growth hormone on a diet.</strong> In a 12-week randomized trial, 24 adults with obesity ate 25 kcal per kilogram of ideal body weight with 1.2 g of protein per kilogram. The placebo group lost 2.6 kg of lean mass and stayed in negative nitrogen balance; the growth hormone group gained 1.1 kg of lean mass and was in positive balance. More of the weight lost was fat, and visceral fat fell further. A 2025 meta-analysis of 10 randomized trials in 420 adults with obesity and no growth hormone deficiency found less visceral fat and more thigh muscle on low-dose growth hormone, with fasting glucose about 4 mg/dL higher and no serious adverse events reported.</p><p><strong>Where they pull against each other.</strong> Growth hormone lowers insulin sensitivity and raises fasting glucose. A GLP-1 does the opposite. Which way the two settle has never been measured.</p><p><strong>The cost.</strong> Fluid retention, joint pain and carpal tunnel symptoms are the most common effects of growth hormone, it is a daily injection, it is expensive, the gray-market supply is often counterfeit or degraded, and whether long-term use above replacement raises cancer risk is unresolved.",
+        studied: null,
+        watch: [
+          "Lean mass measured, not assumed: DEXA, or a strength log and tape",
+          "Fasting glucose and HbA1c, which growth hormone pushes the wrong way",
+          "IGF-1, the marker that shows growth hormone exposure",
+          "Swelling, joint pain, and tingling or numbness in the hands",
+          "Growth hormone is not for anyone with an active cancer or a critical illness",
+          "Counterfeit or underdosed growth hormone, which is common outside a pharmacy"
+        ],
+        note: "Of everything people add to a GLP-1 for body composition, this is the one with human trials behind the idea, and the trials are of growth hormone during a diet rather than of this pair. Before it, the free version of the same job is resistance training and enough protein, which is what the trial diet above also did.",
+        refs: [6, 1, "Arora G, Conde KR, Desouza CV. Pharmacologic treatments for the preservation of lean body mass during weight loss. J Clin Med 2026;15:541. PMID 41598480.", "Kim KR et al. Low-dose growth hormone treatment with diet restriction accelerates body fat loss, exerts anabolic effect and improves growth hormone secretory dysfunction in obese adults. Horm Res 1999;51:78-84. PMID 10352397.", "Sun F et al. Effects of low-dose growth hormone treatment on obesity: a meta-analysis of randomized controlled trials. Postgrad Med 2025;137:665-675. PMID 41036661.", 47, 301, 49, 305, 303, WADA],
+        added: "2026-12-24", updated: "2026-12-24"
+      },
+      {
+        id: "glp-secretagogue", name: "A GLP-1 with ipamorelin and CJC-1295", aka: "GLP-1 with GH secretagogues", group: "parts", uses: ["fatloss", "muscle"],
+        parts: [
+          { slug: "tirzepatide", role: "The GLP-1 layer, and where almost all the measured weight loss comes from. Semaglutide or retatrutide stand in the same place", ev: "human rct" },
+          { slug: "cjc-1295", role: "GHRH analog. Raises the signal to release growth hormone", ev: "human rct" },
+          { slug: "ipamorelin", role: "Ghrelin receptor agonist. Takes the brake off that signal", ev: "human rct" }
+        ],
+        basis: [{ name: "A GH secretagogue during caloric restriction", ev: "human rct" }],
+        together: "unknown",
+        theory: "Instead of injecting growth hormone, raise the body's own. The claim is that this defends lean mass during a GLP-1 deficit at less cost than growth hormone itself.",
+        record: "<strong>Nothing about this combination has been tested.</strong> The pair of peptides has never been studied together either, and neither has ever been given to people for fat loss or body composition.</p><p><strong>What they do is raise a hormone.</strong> A single dose of CJC-1295 raised growth hormone 2- to 10-fold for six days or more and IGF-1 for 9 to 11 days. Ipamorelin produces one pulse of growth hormone per dose and clears in about two hours. That is the whole human record: hormone levels, in short studies. CJC-1295's development stopped in 2006 and no efficacy trial was ever published.</p><p><strong>The one piece of diet evidence is for a different drug.</strong> In a randomized, double-blind crossover trial, eight healthy volunteers ate 18 kcal per kilogram a day for two 14-day periods. During the drug week, oral MK-677 turned nitrogen balance from -1.48 g a day on placebo to +0.31 g a day. That is eight people, seven days, and a different molecule. It is the reason people believe a secretagogue can protect muscle on a diet, and it is not evidence for these two.</p><p><strong>The tension.</strong> Ipamorelin works at the ghrelin receptor, the hunger receptor. It is described as selective and milder on appetite than MK-677, but appetite suppression is the GLP-1's entire mechanism, and nobody has measured whether one undoes the other. Raising growth hormone also lowers insulin sensitivity, which again runs against the GLP-1.</p><p>Both are prohibited in sport at all times, and both are sold only as research chemicals.",
+        studied: null,
+        watch: [
+          "IGF-1, the only thing these are known to move in people",
+          "Lean mass measured rather than assumed",
+          "Fasting glucose, since raising growth hormone lowers insulin sensitivity",
+          "Appetite returning, which would be the sign the two are working against each other",
+          "Identity, purity and sterility of anything bought on the research market"
+        ],
+        note: "The mechanism is sound and the evidence stops at hormone levels. If the reason for adding anything here is to keep muscle, growth hormone itself is the layer with trials on a diet, and training with enough protein is the layer with the best evidence of all.",
+        refs: [16, 306, "Murphy MG et al. MK-677, an orally active growth hormone secretagogue, reverses diet-induced catabolism. J Clin Endocrinol Metab 1998;83:320-325. PMID 9467534.", "Arora G, Conde KR, Desouza CV. Pharmacologic treatments for the preservation of lean body mass during weight loss. J Clin Med 2026;15:541. PMID 41598480.", 6, WADA],
+        added: "2026-12-24", updated: "2026-12-24"
+      },
+      {
+        id: "sana-glp", name: "SANA with a GLP-1", aka: "MVD1 with a GLP-1", group: "parts", uses: ["fatloss"],
+        parts: [
+          { slug: "sana", role: "Raises heat production through the creatine cycle rather than by uncoupling", ev: "human rct" },
+          { slug: "tirzepatide", role: "The GLP-1 layer, and where almost all the measured weight loss comes from. Semaglutide or retatrutide stand in the same place", ev: "human rct" }
+        ],
+        together: "unknown",
+        theory: "Raise what the body spends at rest while the GLP-1 holds intake down, without touching the adrenergic system, so no raised heart rate, tremor or lost sleep.",
+        record: "<strong>The combination has never been tested.</strong></p><p><strong>SANA's own record is one phase 1 trial, and it cuts both ways.</strong> Over 15 days at 200 mg twice daily, body weight fell about 3% against no significant change on placebo, with lower insulin resistance and fructosamine. In the single-dose part of the same programme, two of three people given 800 mg developed reversible kidney tubular damage judged definitely drug-related, and the safety committee stopped dose escalation. Mild side effects were common at every multiple dose. Nothing is known past 15 days.</p><p><strong>Why the pairing needs care.</strong> A GLP-1's common side effects are vomiting and diarrhea, and they cluster while the dose is being raised. Adding a drug whose dose-limiting finding was kidney injury, at a time when someone may be short of fluid, is the specific risk here. No trial has looked at it.</p><p>SANA is a salicylate derivative and is not approved anywhere.",
+        studied: null,
+        watch: [
+          "Kidney function and hydration, which is the specific concern in this pairing",
+          "Vomiting or diarrhea from the GLP-1 that leaves you short of fluid",
+          "That nothing is known about SANA past 15 days",
+          "Identity, purity and sterility of anything bought on the research market"
+        ],
+        note: "Of the non-adrenergic thermogenics people stack with a GLP-1, SANA is the only one that has been given to people, which makes it both the best supported and the only one with a measured harm. A 3% loss over 15 days is also small beside what the GLP-1 underneath it is doing.",
+        refs: [884, 6, 1, WADA],
+        added: "2026-12-24", updated: "2026-12-24"
+      },
+      {
+        id: "glp-beta3", name: "A GLP-1 with mirabegron", aka: "GLP-1 with a beta-3 agonist, brown fat stack", group: "parts", uses: ["fatloss"],
+        parts: [
+          { slug: "tirzepatide", role: "The GLP-1 layer, and where almost all the measured weight loss comes from. Semaglutide or retatrutide stand in the same place", ev: "human rct" },
+          { slug: "mirabegron", role: "Beta-3 agonist. Switches on brown fat and raises resting energy expenditure", ev: "human rct" }
+        ],
+        together: "unknown",
+        theory: "Beta-3 receptors sit on brown fat rather than on the heart, so the hope is to raise energy expenditure the way a stimulant would without the stimulant's cardiovascular load, with the GLP-1 holding intake down underneath.",
+        record: "<strong>The combination has never been tested.</strong></p><p><strong>Mirabegron does switch on human brown fat.</strong> A single 200 mg dose activated brown fat on PET imaging and raised resting energy expenditure by about 200 kcal a day. With chronic treatment in women, brown fat volume and activity rose, HDL and insulin sensitivity improved, and resting energy expenditure rose.</p><p><strong>Body weight did not change in that chronic trial.</strong> That is the finding to hold on to: more energy spent, measured, without the weight coming off.</p><p><strong>The dose is the problem.</strong> The brown fat studies used 200 mg, four times the maximum approved dose for its actual indication, an overactive bladder. At that dose heart rate and blood pressure rose, so the selectivity that is supposed to spare the heart is not complete in practice.</p><p><strong>Blunting that does not work.</strong> In a crossover trial in eight lean men, adding the beta-1 blocker bisoprolol to mirabegron removed the unwanted cardiovascular effects and abolished the brown fat activation with them.</p><p>Mirabegron also inhibits CYP2D6, which raises blood levels of some other drugs, and GLP-1 drugs raise resting heart rate in their own trials, so the two push the same direction there.",
+        studied: null,
+        watch: [
+          "Blood pressure and resting heart rate, which both drugs raise",
+          "The other drugs you take, since mirabegron inhibits CYP2D6",
+          "Urinary retention, the effect its label warns about",
+          "That the chronic trial showed no weight change"
+        ],
+        note: "The most interesting mechanism on this page and the least to show for it. It is the best-evidenced way to switch on human brown fat, and the trial that ran it for longer found no weight change. The dose needed is four times what the drug is approved for.",
+        refs: [85, 86, 87, "Dumont L et al. The effects of the beta-1 adrenergic receptor antagonist bisoprolol administration on mirabegron-stimulated human brown adipose tissue thermogenesis. Acta Physiol (Oxf) 2024;240:e14127. PMID 38502056.", 6, 8],
+        added: "2026-12-24", updated: "2026-12-24"
+      },
+      {
+        id: "glp-beta2", name: "A GLP-1 with clenbuterol or albuterol", aka: "GLP-1 with a beta-2 agonist, clen and nebivolol", group: "parts", uses: ["fatloss", "muscle"],
+        parts: [
+          { slug: "tirzepatide", role: "The GLP-1 layer, and where almost all the measured weight loss comes from. Semaglutide or retatrutide stand in the same place", ev: "human rct" },
+          { slug: "clenbuterol", role: "Beta-2 agonist. No human trial has tested it for fat loss", ev: "contested" },
+          { slug: "albuterol", role: "The shorter-acting substitute. Raised lean mass in one trial, and thickened heart walls on echo", ev: "human rct" }
+        ],
+        together: "unknown",
+        theory: "Beta-2 agonists shift livestock toward more muscle and less fat, and the hope is the same split in people while a GLP-1 holds intake down. Some people add nebivolol, a beta-1 selective blocker, expecting it to hold the heart rate down without touching the beta-2 effect they are paying for.",
+        record: "<strong>The combination has never been tested, and neither has clenbuterol for fat loss in people at all.</strong> Its controlled human trials measured glucose uptake at 40 micrograms a day over two to four weeks. What is on the record instead is a review of harms in athletes: arrhythmia, heart attack and stroke case reports, along with low blood potassium, tremor and insomnia. Its effects fade with continuous use as the receptors downregulate.</p><p><strong>Albuterol is the better-measured one, and the result is mixed.</strong> Eleven weeks of high-dose oral salbutamol during resistance training added 1.8 kg of lean mass over placebo. In the same trial, echocardiography showed thicker heart walls, and the drug blocked the fitness gain from training and reduced muscle oxidative capacity.</p><p><strong>What stacking it with a GLP-1 adds.</strong> Two specific things, neither studied. GLP-1 drugs raise resting heart rate in their own trials and beta-2 agonists raise it further. And beta-2 agonists drive potassium into cells while a GLP-1 can cause vomiting and diarrhea, so two routes to low potassium run at once.</p><p><strong>On adding nebivolol.</strong> Nebivolol is a prescription blood pressure drug, beta-1 selective, and the reasoning is that it should blunt the heart rate while leaving beta-2 alone. No trial has tested nebivolol with any beta-2 agonist for this purpose. The one time this strategy was tested in people, with a different beta-1 blocker and a beta-3 agonist, blocking the cardiovascular effect abolished the fat-tissue effect as well. Beta-1 selectivity is also relative rather than absolute and falls as the dose rises, a beta blocker is its own risk for anyone with asthma, and a drug that holds the heart rate down removes the sign you would otherwise read as a warning. None of that makes it useless; it means nobody has shown it protects anything here.",
+        studied: null,
+        watch: [
+          "Resting heart rate and blood pressure, which both parts raise",
+          "Potassium, with two routes to losing it at once",
+          "Palpitations, chest pain or fainting, which are reasons to stop and get medical help",
+          "That a beta blocker holding the heart rate down also hides it as a warning sign",
+          "Oral beta-2 agonists are prohibited in sport",
+          "Identity, purity and sterility of anything bought on the research market"
+        ],
+        note: "The heaviest cardiovascular load on this page for the thinnest evidence of fat loss. If the reason for reaching here is that the GLP-1 took muscle with the fat, growth hormone has trials on a diet and training with protein has better ones. Nebivolol belongs to a doctor who knows what else you are taking, not to a stack.",
+        refs: [450, 98, 451, 452, 453, 454, "Bystolic (nebivolol) prescribing information. US Food and Drug Administration.", "Dumont L et al. The effects of the beta-1 adrenergic receptor antagonist bisoprolol administration on mirabegron-stimulated human brown adipose tissue thermogenesis. Acta Physiol (Oxf) 2024;240:e14127. PMID 38502056.", 6, 8, 99],
+        added: "2026-12-24", updated: "2026-12-24"
+      },
+      {
         id: "piracetam-choline", name: "Piracetam with choline", group: "parts", uses: ["cognition"],
         parts: [
           { slug: "piracetam", role: "Racetam. Thought to increase acetylcholine use in the brain", ev: "contested" },
