@@ -309,6 +309,11 @@
   "name": "flmodafinil",
   "source": "pubchem"
  },
+ "gabapentin": {
+  "atoms": 29,
+  "name": "gabapentin",
+  "source": "pubchem"
+ },
  "gb-115": {
   "atoms": 62,
   "name": "GB-115",
@@ -612,6 +617,11 @@
  "pramiracetam": {
   "atoms": 46,
   "name": "pramiracetam",
+  "source": "pubchem"
+ },
+ "pregabalin": {
+  "atoms": 28,
+  "name": "pregabalin",
   "source": "pubchem"
  },
  "primobolan": {

@@ -378,6 +378,115 @@
         ]
       }
     ],
+    "gabapentin": [
+        {
+              "with": "Opioids and other CNS depressants",
+              "level": "high",
+              "text": "Serious, life-threatening or fatal respiratory depression",
+              "evidence": "established",
+              "detail": "The US label carries this as a warning. In a case-control study of opioid-related deaths, co-prescribed gabapentin went with 49% higher odds of dying, rising at 1,800 mg a day or more. Morphine also raises gabapentin exposure: 60 mg of controlled-release morphine two hours before a 600 mg dose increased gabapentin AUC by 44% in 12 people.",
+              "refs": [
+                    5045,
+                    5060,
+                    5065
+              ]
+        },
+        {
+              "with": "Alcohol",
+              "level": "high",
+              "text": "Adds to sleepiness, unsteadiness and impaired breathing",
+              "evidence": "established",
+              "detail": "Both labels warn against combining with central nervous system depressants. Alcohol is the one most people reach for alongside it.",
+              "refs": [
+                    5045,
+                    5046
+              ]
+        },
+        {
+              "with": "Medicines that reduce kidney function",
+              "level": "high",
+              "text": "Gabapentin accumulates, because the kidneys do all the clearing",
+              "evidence": "established",
+              "detail": "Nothing is metabolised. Half-life runs 5 to 7 hours normally and up to 52 hours below 30 mL/min of creatinine clearance, so anything that worsens kidney function raises exposure.",
+              "refs": [
+                    5045
+              ]
+        },
+        {
+              "with": "Antacids containing aluminium or magnesium",
+              "level": "moderate",
+              "text": "Cuts how much gabapentin is absorbed by about 20%",
+              "evidence": "established",
+              "detail": "The US label says bioavailability was reduced by about 20%, and advises taking gabapentin at least 2 hours after the antacid.",
+              "refs": [
+                    5045
+              ]
+        },
+        {
+              "with": "Hydrocodone",
+              "level": "low",
+              "text": "Each slightly lowers the other's levels, with little practical effect on its own",
+              "evidence": "established",
+              "detail": "Hydrocodone peak and total exposure were 3 to 4% lower with 125 mg of gabapentin and 21 to 22% lower with 500 mg; hydrocodone raised gabapentin AUC by 14%. The breathing risk from combining an opioid with gabapentin matters far more than these numbers.",
+              "refs": [
+                    5045
+              ]
+        }
+  ],
+    "pregabalin": [
+        {
+              "with": "Opioids and other CNS depressants",
+              "level": "high",
+              "text": "Serious, life-threatening or fatal respiratory depression",
+              "evidence": "established",
+              "detail": "The US label carries this as a warning, and the EU product information quotes 68% higher adjusted odds of opioid-related death with concomitant pregabalin, rising to 151% above 300 mg a day. The December 2019 FDA communication covers both gabapentinoids.",
+              "refs": [
+                    5074,
+                    5076,
+                    5065
+              ]
+        },
+        {
+              "with": "Alcohol, oxycodone and lorazepam",
+              "level": "high",
+              "text": "Additive effects on thinking and movement, shown directly",
+              "evidence": "human rct",
+              "detail": "The US label reports additive effects on cognitive and gross motor functioning when pregabalin was given with oxycodone, lorazepam or ethanol. It adds that no clinically important effects on respiration were seen in those particular studies, which is not the same as the warning above being withdrawn.",
+              "refs": [
+                    5074
+              ]
+        },
+        {
+              "with": "ACE inhibitors",
+              "level": "moderate",
+              "text": "A higher risk of angioedema",
+              "evidence": "established",
+              "detail": "The US label names people taking ACE inhibitors as at increased risk of the life-threatening angioedema it records.",
+              "refs": [
+                    5074
+              ]
+        },
+        {
+              "with": "Thiazolidinediones for diabetes",
+              "level": "moderate",
+              "text": "Much more swelling than either alone",
+              "evidence": "human rct",
+              "detail": "Swelling ran 3% on a thiazolidinedione alone, 8% on pregabalin alone and 19% on both.",
+              "refs": [
+                    5074
+              ]
+        },
+        {
+              "with": "Medicines that reduce kidney function",
+              "level": "high",
+              "text": "Pregabalin accumulates, because about 90% leaves unchanged in urine",
+              "evidence": "established",
+              "detail": "Metabolism is negligible, so clearance tracks kidney function and the label doses it in bands.",
+              "refs": [
+                    5074
+              ]
+        }
+  ],
     "berberine": [
       {
         "with": "Midazolam and other CYP3A4-processed drugs",

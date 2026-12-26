@@ -1261,7 +1261,7 @@
         "status": "Prescription only (Schedule 4)",
         "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
         "refs": [
-          3600
+          5044
         ]
       },
       {
@@ -1302,6 +1302,176 @@
         ]
       }
     ],
+    "gabapentin": [
+        {
+              "where": "US",
+              "kind": "rx",
+              "status": "Prescription only; not federally controlled",
+              "text": "FDA-approved as Neurontin and generics. The label states plainly that gabapentin is not a controlled substance federally.",
+              "refs": [
+                    5045
+              ]
+        },
+        {
+              "where": "US",
+              "kind": "controlled",
+              "status": "Schedule V in at least eight states",
+              "text": "At least eight states have scheduled it themselves, including Tennessee (2018), Michigan (2019), Virginia, Kentucky, West Virginia, North Dakota, Alabama (2019) and Utah (2024). Other states require reporting to a prescription monitoring programme without scheduling it. This is not an audited complete list.",
+              "refs": [
+                    5072
+              ]
+        },
+        {
+              "where": "UK",
+              "kind": "controlled",
+              "status": "Class C, Schedule 3",
+              "text": "Controlled under the Misuse of Drugs Act 1971 as a Class C substance and placed in Schedule 3 of the Misuse of Drugs Regulations 2001 from 1 April 2019, exempt from safe custody requirements. It is illegal to possess it without a prescription.",
+              "refs": [
+                    5066
+              ]
+        },
+        {
+              "where": "EU",
+              "kind": "rx",
+              "status": "Prescription only in Germany",
+              "text": "Germany lists gabapentin in Anlage 1 of the prescription-only medicines regulation. Other member states were not checked one by one, and no EU-wide act was looked up.",
+              "refs": [
+                    5067
+              ]
+        },
+        {
+              "where": "CA",
+              "kind": "rx",
+              "status": "Prescription only",
+              "text": "Health Canada's Drug Product Database returns gabapentin as PRESCRIPTION. It does not appear anywhere in the Controlled Drugs and Substances Act.",
+              "refs": [
+                    5068
+              ]
+        },
+        {
+              "where": "AU",
+              "kind": "rx",
+              "status": "Schedule 4, with a sedation warning",
+              "text": "Schedule 4 (prescription only medicine) with Appendix K, clause 1, meaning it must be labelled with a sedation warning, under the Poisons Standard of December 2026.",
+              "refs": [
+                    5044
+              ]
+        },
+        {
+              "where": "NZ",
+              "kind": "rx",
+              "status": "Prescription medicine",
+              "text": "A Medsafe committee paper states that in New Zealand both gabapentin and pregabalin are prescription medicines. The current Misuse of Drugs Act schedules were not checked.",
+              "refs": [
+                    5069
+              ]
+        },
+        {
+              "where": "JP",
+              "kind": "rx",
+              "status": "Prescription only",
+              "text": "The Japanese package insert marks gabapentin as a prescription drug (shohosen iyakuhin), approved only as an add-on for partial seizures, with a maximum of 2,400 mg a day. Psychotropic schedules were not checked.",
+              "refs": [
+                    5070
+              ]
+        },
+        {
+              "where": "RU",
+              "kind": "rx",
+              "status": "Prescription, with quantitative accounting",
+              "text": "Health Ministry Order 653n lists gabapentin medicines among those pharmacies must account for by quantity.",
+              "refs": [
+                    5042
+              ]
+        },
+        {
+              "where": "WADA",
+              "kind": "sport-allowed",
+              "status": "Not listed",
+              "text": "Gabapentin does not appear on the 2026 or the 2027 Prohibited List. Not being listed is read from its absence, not from a positive statement.",
+              "refs": [
+                    1800,
+                    5043
+              ]
+        }
+  ],
+    "pregabalin": [
+        {
+              "where": "US",
+              "kind": "controlled",
+              "status": "Schedule V",
+              "text": "Placed in Schedule V by the DEA effective 28 July 2005, codified at 21 CFR 1308.15. The label states it is a Schedule V controlled substance.",
+              "refs": [
+                    5092,
+                    5074
+              ]
+        },
+        {
+              "where": "UK",
+              "kind": "controlled",
+              "status": "Class C, Schedule 3",
+              "text": "Controlled under the Misuse of Drugs Act 1971 as a Class C substance and placed in Schedule 3 of the Misuse of Drugs Regulations 2001 from 1 April 2019, exempt from safe custody requirements. It is illegal to possess it without a prescription.",
+              "refs": [
+                    5066
+              ]
+        },
+        {
+              "where": "EU",
+              "kind": "rx",
+              "status": "Prescription only, centrally authorised",
+              "text": "Lyrica has had a central EU marketing authorisation since 6 July 2004, and the EU product information includes generalised anxiety disorder. National controlled-substance status was not checked member state by member state.",
+              "refs": [
+                    5076
+              ]
+        },
+        {
+              "where": "CA",
+              "kind": "rx",
+              "status": "Prescription only",
+              "text": "Health Canada's Drug Product Database returns pregabalin as PRESCRIPTION. The Canadian monograph covers neuropathic pain and fibromyalgia, with no anxiety indication.",
+              "refs": [
+                    5068
+              ]
+        },
+        {
+              "where": "AU",
+              "kind": "rx",
+              "status": "Schedule 4, with a sedation warning",
+              "text": "Schedule 4 (prescription only medicine) with Appendix K, clause 1, meaning it must be labelled with a sedation warning, under the Poisons Standard of December 2026.",
+              "refs": [
+                    5044
+              ]
+        },
+        {
+              "where": "NZ",
+              "kind": "rx",
+              "status": "Prescription medicine",
+              "text": "The New Zealand data sheet for Lyrica classifies it as a Prescription Medicine, for neuropathic pain and focal seizures. There is no anxiety indication.",
+              "refs": [
+                    5093
+              ]
+        },
+        {
+              "where": "RU",
+              "kind": "rx",
+              "status": "Prescription, accounted for and listed as a potent substance",
+              "text": "Pregabalin is on the list of medicines pharmacies must account for by quantity, and it was added to the Decree 964 list of potent substances for Criminal Code article 234 from 1 December 2019.",
+              "refs": [
+                    5042,
+                    5098
+              ]
+        },
+        {
+              "where": "WADA",
+              "kind": "sport-allowed",
+              "status": "Not listed",
+              "text": "Pregabalin does not appear on the 2026 or the 2027 Prohibited List, nor on the 2027 Monitoring Program. Not being listed is read from its absence, not from a positive statement.",
+              "refs": [
+                    1800,
+                    5043
+              ]
+        }
+  ],
     "bam15": [
       {
         "where": "US",

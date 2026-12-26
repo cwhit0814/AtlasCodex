@@ -936,6 +936,37 @@
         "It does not come as a checked product: supplies sold as research chemicals have unverified identity and dose."
       ]
     },
+    "gabapentin": {
+      use: "Prescribed for nerve pain after shingles and in diabetes, and as an add-on for seizures. Often taken off-label for anxiety, sleep and restless legs.",
+      gives: [
+        ["Pain at least halved in about 32% with shingles pain and 38% with diabetic nerve pain, against 17% and 21% on placebo", "human rct"],
+        ["More deep sleep, and less time awake after falling asleep", "human rct"],
+        ["Fewer heavy drinking days in alcohol dependence, mainly in people who came in with withdrawal symptoms", "human rct"]
+      ],
+      wont: [
+        "It is not a GABA drug, despite the name: it does not touch GABA receptors, so it is not a stand-in for phenibut or baclofen.",
+        "It is not safe to stop suddenly: seizures, insomnia, nausea and anxiety have followed, even after a slow taper.",
+        "It is not safe with opioids or other sedatives: the combination has caused fatal breathing failure.",
+        "It does not keep working proportionally as the dose rises: absorption saturates, so much of a large dose is never absorbed.",
+        "It has no evidence for muscle or performance: no human study in healthy people was found."
+      ]
+    },
+    "pregabalin": {
+      use: "Prescribed for nerve pain, fibromyalgia and seizures, and in the UK and EU for generalised anxiety disorder. The US label has no anxiety indication.",
+      gives: [
+        ["A modest but consistent reduction in anxiety across 8 trials in 2,299 people, behind lorazepam in a head-to-head", "human rct"],
+        ["Pain at least halved in about 32% with shingles pain against 13% on placebo", "human rct"],
+        ["Substantial relief in 22 to 24% with fibromyalgia against 14% on placebo", "human rct"],
+        ["More deep sleep in healthy volunteers, with impaired ratings the next morning", "human rct"]
+      ],
+      wont: [
+        "It is not a mild medicine: it is a controlled substance in the US and the UK, and recreational users rated 450 mg about as likeable as 30 mg of diazepam.",
+        "It is not safe to stop suddenly, and dependence can follow ordinary doses and short-term use.",
+        "It is not safe with opioids or other sedatives: the combination has caused fatal breathing failure.",
+        "It did not work for sciatica or HIV nerve pain: both trials were null, and the sciatica trial favoured placebo.",
+        "It does not come without weight gain: about one in six gain 7% or more of their body weight."
+      ]
+    },
     "baclofen": {
       use: "Prescribed for muscle spasms and stiffness in multiple sclerosis and spinal cord disease. Also taken to cut down drinking, and to come off phenibut or GHB.",
       gives: [

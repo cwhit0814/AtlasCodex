@@ -207,7 +207,8 @@ window.ATLAS = {
       href: "https://github.com/cwhit0814/AtlasCodex/issues/new"
     },
     disclaimer:
-      "Atlas Codex is an educational reference. Nothing here is medical advice, and nothing in the record is an endorsement of using any compound. An editor's note, where one appears, is the editor's own opinion and is marked as such. Talk to a licensed clinician before making health decisions.",
+      "Atlas Codex is an educational reference. Nothing here is medical advice, and nothing in the record is an endorsement of using any compound. An editor's note, where one appears, is the editor's own opinion and is marked as such. Talk to a licensed clinician before making health decisions. " +
+      "The codex is in active development: entries are added and rewritten often, some are fuller than others, and parts of it will change. Read other sources alongside it and do your own research, especially where an entry is thin or the evidence here is graded low.",
     /* Editor's notes (owner's decision, 2026-12-21): the owner's own opinion, in the first person, printed in a
      * marked box apart from the graded record and never inside it. Each names any tie a reader should weigh.
      * slugs are the entries the note appears on; it is kept off research compounds and devices. */

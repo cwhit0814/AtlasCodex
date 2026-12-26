@@ -72,6 +72,9 @@
     ["varenicline", "cytisine"],
     ["bupropion", "varenicline"],
     // GABA-B agonists
-    ["phenibut", "baclofen"]
+    ["phenibut", "baclofen"],
+    // Gabapentinoids
+    ["gabapentin", "pregabalin"],
+    ["pregabalin", "phenibut"]
   ];
 })(window.ATLAS);

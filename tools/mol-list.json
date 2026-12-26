@@ -642,6 +642,18 @@
   "smiles": "C1=CC(=CC=C1C(CC(=O)O)CN)Cl"
  },
  {
+  "slug": "gabapentin",
+  "name": "Gabapentin",
+  "pubchem": "gabapentin",
+  "smiles": "C1CCC(CC1)(CC(=O)O)CN"
+ },
+ {
+  "slug": "pregabalin",
+  "name": "Pregabalin",
+  "pubchem": "pregabalin",
+  "smiles": "CC(C)C[C@H](CN)CC(=O)O"
+ },
+ {
   "slug": "picamilon",
   "name": "Picamilon",
   "pubchem": "picamilon",
