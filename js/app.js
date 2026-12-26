@@ -391,6 +391,7 @@
         <nav class="top-nav" id="top-nav" aria-label="Main">
           <a class="link" href="codex.html"${here("codex")}>Codex</a>
           <a class="link" href="archive.html"${here("archive")}>Archive</a>
+          <a class="link" href="updates.html"${here("updates")}>Updates</a>
           <a class="link" href="stacks.html"${page === "stack" ? here("stack") : here("stacks")}>Stacks</a>
           <a class="link" href="codex.html?cat=guides">Guides</a>
           <a class="link" href="coaching.html"${here("coaching")}>Coaching</a>
@@ -422,7 +423,7 @@
           ${(S.socials || []).length ? `<div class="foot-social"><p>Follow <b>@theatlascodex</b></p><div>${social("foot-soc", true)}</div></div>` : ""}
         </div>
         <div class="foot-cols">
-          <div><h2>Browse</h2><ul class="plain"><li><a class="link" href="codex.html">Every entry</a></li><li><a class="link" href="archive.html">Archive</a></li><li><a class="link" href="stacks.html">Stacks</a></li><li><a class="link" href="vs/">Comparisons</a></li><li><a class="link" href="codex.html?cat=guides">Guides</a></li><li><a class="link" href="compare.html">Compare structures</a></li></ul></div>
+          <div><h2>Browse</h2><ul class="plain"><li><a class="link" href="codex.html">Every entry</a></li><li><a class="link" href="archive.html">Archive</a></li><li><a class="link" href="updates.html">What changed</a></li><li><a class="link" href="stacks.html">Stacks</a></li><li><a class="link" href="vs/">Comparisons</a></li><li><a class="link" href="codex.html?cat=guides">Guides</a></li><li><a class="link" href="compare.html">Compare structures</a></li></ul></div>
           <div><h2>The codex</h2><ul class="plain"><li><a class="link" href="about.html">About</a></li><li><a class="link" href="about.html#method">How entries are made</a></li><li><a class="link" href="about.html#grades">Evidence grades</a></li><li><a class="link" href="about.html#glossary">Glossary</a></li><li><a class="link" href="credits.html">Credits</a></li></ul></div>
           <div><h2>Elsewhere</h2><ul class="plain"><li><a class="link" href="coaching.html">Work with me</a></li><li><a class="link" href="support.html">Support me</a></li><li><a class="link" href="about.html#contact">Request an entry</a></li><li><a class="link" href="about.html#contact">Report an error</a></li></ul></div>
         </div>
@@ -839,6 +840,67 @@ ${newsletterBlock("footer")}
       $("#use-chips").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { toggle(state.uses, b.dataset.use); render(); } });
       $("#status-filter").addEventListener("change", (e) => { state.status = e.target.value; render(); });
       $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+      render();
+    },
+
+    updates() {
+      /* A dated log of the record itself. Every row is built from an entry's or stack's own added and updated
+       * dates, so nothing here is hand-kept and it cannot fall out of step with the data. */
+      const state = { kind: "all", type: "all" };
+      $("#updates-filters").innerHTML = `
+        ${selectBox("updates-kind", "Show", `<option value="all">Added and revised</option><option value="new">Newly added</option><option value="updated">Revised</option>`)}
+        ${selectBox("updates-type", "Type", `<option value="all">Everything</option><option value="compound">Compounds</option><option value="article">Guides</option><option value="stack">Stacks</option>`)}
+        <p class="count nums" id="updates-count" aria-live="polite"></p>
+        <p class="filter-note">Records that predate the codex keeping an added date show only their latest revision.</p>
+        ${supportCard()}`;
+      $("#updates-kind").value = state.kind;
+      $("#updates-type").value = state.type;
+      // One row per thing that happened: a record arriving, and any later day it was revised.
+      const events = [];
+      for (const e of A.entries) {
+        if (e.added) events.push({ date: e.added, kind: "new", type: e.type, name: e.name, e });
+        if (e.updated && e.updated !== e.added) events.push({ date: e.updated, kind: "updated", type: e.type, name: e.name, e });
+      }
+      for (const s of STK.items) {
+        if (s.added) events.push({ date: s.added, kind: "new", type: "stack", name: s.name, s });
+        if (s.updated && s.updated !== s.added) events.push({ date: s.updated, kind: "updated", type: "stack", name: s.name, s });
+      }
+      const monthOf = (d) => new Date(d + "T00:00:00").toLocaleDateString("en-US", { year: "numeric", month: "long" });
+      const kindName = (k) => (k === "new" ? "Added" : "Revised");
+      function render() {
+        const list = events
+          .filter((v) => (state.kind === "all" || v.kind === state.kind) && (state.type === "all" || v.type === state.type))
+          .sort((a, b) => b.date.localeCompare(a.date) || (a.kind === b.kind ? 0 : a.kind === "new" ? -1 : 1) || a.name.localeCompare(b.name));
+        $("#updates-count").textContent = `${list.length} ${list.length === 1 ? "change" : "changes"}`;
+        // Grouped by month, then dated inside it, so a long log stays readable.
+        const months = [];
+        for (const v of list) {
+          const key = v.date.slice(0, 7);
+          if (!months.length || months[months.length - 1].key !== key) months.push({ key, label: monthOf(v.date), rows: [] });
+          months[months.length - 1].rows.push(v);
+        }
+        $("#updates-list").innerHTML = list.length ? months.map((m) => {
+          // Within a month, one heading per day and kind, so each row needs no tag of its own.
+          const days = [];
+          for (const v of m.rows) {
+            const last = days[days.length - 1];
+            if (!last || last.date !== v.date || last.kind !== v.kind) days.push({ date: v.date, kind: v.kind, rows: [] });
+            days[days.length - 1].rows.push(v);
+          }
+          return `
+          <section class="letter-block" aria-label="${esc(m.label)}">
+            <h2 class="letter-h" data-reveal>${esc(m.label)} <span class="nums">${m.rows.length}</span></h2>
+            ${days.map((d) => `
+            <h3 class="updates-day nums" data-reveal>${esc(fmtDate(d.date))} <span class="updates-kind">${kindName(d.kind)}</span></h3>
+            <div class="bands">${d.rows.map((v, i) => v.s
+              ? stackBand(v.s, i % 8)
+              : band(v.e, i % 8, { note: `${v.type === "article" ? "Guide" : v.e.class || "Compound"} \u00b7 ${cat(v.e.category).name}` })).join("")}</div>`).join("")}
+          </section>`;
+        }).join("") : `<p class="empty-state">Nothing matches that filter.</p>`;
+        reveal($("#updates-list"));
+      }
+      $("#updates-kind").addEventListener("change", (e) => { state.kind = e.target.value; render(); });
+      $("#updates-type").addEventListener("change", (e) => { state.type = e.target.value; render(); });
       render();
     },
 

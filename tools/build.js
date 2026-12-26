@@ -330,8 +330,11 @@ const listed = (file, re, items) => {
 const entryLinks = [...A.entries].sort(byName).map((e) => [rel(e), e.name]);
 listed("codex.html", /(<div class="bands" id="codex-list">)[\s\S]*?<\/div>/, entryLinks);
 listed("archive.html", /(<div class="main" id="archive-list">)[\s\S]*?<\/div>/, entryLinks);
+/* The log page lists the same records newest first; the plain list keeps that order for crawlers. */
+const recentLinks = [...A.entries].sort((a, b) => (b.updated || "").localeCompare(a.updated || "") || byName(a, b)).map((e) => [rel(e), e.name]);
+listed("updates.html", /(<div class="main" id="updates-list">)[\s\S]*?<\/div>/, recentLinks);
 listed("stacks.html", /(<div id="stack-list">)[\s\S]*?<\/div>/, [...STK].sort(byName).map((x) => [stackRel(x), x.name]));
-const top = ["index.html", "codex.html", "archive.html", "stacks.html", "compare.html", "about.html", "coaching.html", "credits.html", "support.html"];
+const top = ["index.html", "codex.html", "archive.html", "updates.html", "stacks.html", "compare.html", "about.html", "coaching.html", "credits.html", "support.html"];
 /* The site pages are written by hand; the build keeps one canonical address in each, right after its description,
  * once site.url is set. A page the build already rewrote above (the list pages) is patched in that copy. */
 if (hasUrl) for (const p of top) {
@@ -358,7 +361,7 @@ if (hasUrl) {
   const latest = A.entries.map((e) => e.updated).sort().pop();
   const url = (loc, mod) => `  <url><loc>${esc(loc)}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ""}</url>`;
   files.set("sitemap.xml", [`<?xml version="1.0" encoding="UTF-8"?>`, `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`,
-    ...top.map((p) => url(p === "index.html" ? SITE : SITE + p, p === "index.html" || p === "codex.html" || p === "archive.html" ? latest : "")),
+    ...top.map((p) => url(p === "index.html" ? SITE : SITE + p, p === "index.html" || p === "codex.html" || p === "archive.html" || p === "updates.html" ? latest : "")),
     ...A.entries.map((e) => url(SITE + rel(e), e.updated)), ...STK.map((x) => url(SITE + stackRel(x), x.updated || "")), ...(VS.length ? [url(SITE + "vs/", "")] : []), ...VS.map(([a, b]) => url(SITE + vsRel(a, b), [a.updated, b.updated].sort().pop())), `</urlset>`, ``].join("\n"));
 }
 
