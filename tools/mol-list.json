@@ -636,6 +636,12 @@
   "smiles": "C1=CC=C(C=C1)C(CC(=O)O)CN"
  },
  {
+  "slug": "baclofen",
+  "name": "Baclofen",
+  "pubchem": "baclofen",
+  "smiles": "C1=CC(=CC=C1C(CC(=O)O)CN)Cl"
+ },
+ {
   "slug": "picamilon",
   "name": "Picamilon",
   "pubchem": "picamilon",

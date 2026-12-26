@@ -305,6 +305,79 @@
         ]
       }
     ],
+    "baclofen": [
+      {
+        "with": "Alcohol, opioids and other sedatives",
+        "level": "high",
+        "text": "Add to sedation and raise the risk of slowed breathing",
+        "evidence": "established",
+        "detail": "The UK label names alcohol, synthetic opiates and other muscle relaxants such as tizanidine, and says the risk of respiratory depression rises. US labels warn that the effects add to those of alcohol and other CNS depressants.",
+        "refs": [
+          5002,
+          5000
+        ]
+      },
+      {
+        "with": "Medicines that reduce kidney function",
+        "level": "high",
+        "text": "Can raise baclofen to toxic levels",
+        "evidence": "established",
+        "detail": "The UK label says medicines that significantly affect kidney function may reduce its excretion.",
+        "refs": [
+          5002
+        ]
+      },
+      {
+        "with": "Ibuprofen",
+        "level": "moderate",
+        "text": "One case of baclofen toxicity after ibuprofen was added",
+        "evidence": "human obs",
+        "detail": "A person taking 20 mg of baclofen three times a day became confused, with a slow heart rate and low body temperature, after ibuprofen reduced their kidney function. The labels checked do not name ibuprofen.",
+        "refs": [
+          5026
+        ]
+      },
+      {
+        "with": "Blood pressure medicines",
+        "level": "moderate",
+        "text": "Blood pressure may fall further",
+        "evidence": "established",
+        "detail": "The UK label says the combination is likely to increase the fall in blood pressure.",
+        "refs": [
+          5002
+        ]
+      },
+      {
+        "with": "Tricyclic antidepressants",
+        "level": "moderate",
+        "text": "Can cause marked muscle weakness",
+        "evidence": "established",
+        "detail": "The UK label says tricyclics may strengthen the effect of baclofen, causing pronounced loss of muscle tone.",
+        "refs": [
+          5002
+        ]
+      },
+      {
+        "with": "Levodopa with carbidopa",
+        "level": "moderate",
+        "text": "Confusion, hallucinations, nausea and agitation reported",
+        "evidence": "established",
+        "detail": "The UK label also reports worsening of Parkinson's symptoms.",
+        "refs": [
+          5002
+        ]
+      },
+      {
+        "with": "Lithium",
+        "level": "moderate",
+        "text": "Worsened involuntary movements reported",
+        "evidence": "established",
+        "detail": "The UK label advises caution when the two are taken together.",
+        "refs": [
+          5002
+        ]
+      }
+    ],
     "berberine": [
       {
         "with": "Midazolam and other CYP3A4-processed drugs",

@@ -446,6 +446,14 @@ window.ATLAS.dosing = {
     ["Insomnia", "Off-label at far lower doses; evidence for insomnia is from small trials"],
     ["Insomnia, as tested", "In a 2-week trial in Alzheimer's disease, 50 mg was given at bedtime"],
     ["Urgent side effect", "Priapism requires immediate medical attention"]] },
+  baclofen: { source: "FDA label (tablets), UK and French labels", evidence: "established", refs: [5000, 5002, 5040], rows: [
+    ["Spasticity (US label)", "5 mg three times a day for 3 days, then 10 mg, 15 mg and 20 mg three times a day, each for 3 days"],
+    ["Usual range", "40 to 80 mg a day"],
+    ["Label maximum", "80 mg a day in the US; the UK label advises against more than 100 mg a day outside hospital"],
+    ["Impaired kidneys", "About 5 mg a day in the UK label; the US label says a lower dose may be needed but gives no figure"],
+    ["Alcohol dependence (France, Baclocur)", "Up to 80 mg a day, after other medicines have failed"],
+    ["Stopping", "Reduced gradually; the UK label describes about 1 to 2 weeks"]],
+    note: "Alcohol trials used 30 to 300 mg a day. Doses above 80 mg a day are beyond both the US and the French label. None of these figures apply to the spinal pump." },
   doxepin: { source: "FDA label (Silenor)", evidence: "established", refs: [795], rows: [
     ["Insomnia (Silenor)", "3 or 6 mg once nightly within 30 minutes of bedtime"],
     ["Adults", "6 mg once daily; 3 mg may be enough for some"],

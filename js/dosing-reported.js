@@ -585,6 +585,13 @@
   /* Three compounds the Archive covers where the FAQ has a section but not a figure: its SNAP-8 and TA-1
    * entries read "Coming soon", and its SR-9009 entry gives a volume without the vial strength that would
    * turn it into an amount. The Archive fills what is missing, which is the order the codex works in. */
+  /* The editor's own figures, marked as the editor's so nobody mistakes them for a source outside the codex. */
+  const EDITOR = {
+  "baclofen": [{ source: { name: "Atlas Codex editor, own opinion", year: "2026" }, confidence: "thin",
+    rows: [["For calming effects, with mild muscle relaxation", "10–30 mg"]],
+    note: "This is the editor's figure, not a label or trial dose for anxiety. No label checked here approves baclofen for anxiety, and across 15 alcohol trials it did no better than placebo on anxiety. Regular use can lead to withdrawal, with hallucinations and seizures if it is stopped suddenly. The figure does not apply to anyone with weak kidneys, or alongside alcohol, opioids or other sedatives." }]
+  };
+
   const ARCHIVE4 = {
   "sr-9009": [{ source: TAT, confidence: "thin",
     rows: [["Reported protocol", "Reconstitute the vial with 2 mL, then inject 0.2–0.5 mL on waking, repeated as needed to move a sleep schedule"],
@@ -603,7 +610,7 @@
 
   // Attach to the dosing record, creating an entry for compounds that have no label or trial dose at all.
   A.dosing = A.dosing || {};
-  for (const set of [REPORTED, ARCHIVE, ARCHIVE2, ARCHIVE3, ARCHIVE4, AAS, MULTI, PROSE]) for (const [slug, blocks] of Object.entries(set)) {
+  for (const set of [REPORTED, ARCHIVE, ARCHIVE2, ARCHIVE3, ARCHIVE4, EDITOR, AAS, MULTI, PROSE]) for (const [slug, blocks] of Object.entries(set)) {
     const d = A.dosing[slug] || (A.dosing[slug] = { source: "No label or trial dose", evidence: "anecdotal" });
     d.reported = (d.reported || []).concat(blocks);
   }

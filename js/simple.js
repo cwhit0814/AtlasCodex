@@ -936,6 +936,20 @@
         "It does not come as a checked product: supplies sold as research chemicals have unverified identity and dose."
       ]
     },
+    "baclofen": {
+      use: "Prescribed for muscle spasms and stiffness in multiple sclerosis and spinal cord disease. Also taken to cut down drinking, and to come off phenibut or GHB.",
+      gives: [
+        ["Fewer spasms and less stiffness in spinal cord disease, without more strength or better walking", "human rct"],
+        ["A lower risk of relapse to drinking, by about 13% across 12 trials, though some trials, including one with 320 people, found no benefit", "human rct"],
+        ["Relief from persistent hiccups after a stroke, in one trial of 30 people", "human rct"]
+      ],
+      wont: [
+        "It is not safe to stop suddenly: hallucinations and seizures have followed.",
+        "It does not suit weak kidneys: it builds up and can cause confusion or coma at ordinary doses.",
+        "It is not a proven way off phenibut: there are only case reports, and one person had a seizure on it.",
+        "It has not been shown to build muscle: the brief growth hormone rise after a dose is a lab finding."
+      ]
+    },
     "phenibut": {
       use: "Taken for anxiety and sleep. It began as a Soviet-era drug.",
       gives: [

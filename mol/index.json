@@ -99,6 +99,11 @@
   "name": "O304",
   "source": "pubchem"
  },
+ "baclofen": {
+  "atoms": 26,
+  "name": "baclofen",
+  "source": "pubchem"
+ },
  "bam15": {
   "atoms": 35,
   "name": "BAM15",

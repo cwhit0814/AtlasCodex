@@ -125,7 +125,7 @@
       id: "quitting", name: "Quitting and dependence",
       note: "Cessation and withdrawal aids for nicotine, alcohol, opioids and GABA-acting drugs such as phenibut, and nicotine itself.",
       slugs: ["naltrexone", "nicotine", "varenicline", "cytisine", "bupropion", "tropisetron", "quitting-nicotine-tropisetron",
-        "ondansetron", "semaglutide", "fasoracetam", "emoxypine"]
+        "ondansetron", "semaglutide", "fasoracetam", "emoxypine", "baclofen"]
     }
   ];
 })(window.ATLAS);

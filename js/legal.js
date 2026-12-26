@@ -1217,6 +1217,91 @@
         ]
       }
     ],
+    "baclofen": [
+      {
+        "where": "US",
+        "kind": "rx",
+        "status": "Prescription only",
+        "text": "FDA-approved and sold by prescription (generic tablets, Lyvispah, Ozobax DS and Fleqsuvy).",
+        "refs": [
+          1000
+        ]
+      },
+      {
+        "where": "UK",
+        "kind": "rx",
+        "status": "Prescription only medicine (POM)",
+        "text": "Licensed in the UK as Lioresal and generics; the electronic Medicines Compendium lists it as a prescription only medicine.",
+        "refs": [
+          5002
+        ]
+      },
+      {
+        "where": "EU",
+        "kind": "rx",
+        "status": "Prescription only in France",
+        "text": "France authorises Baclocur by prescription only, for reducing alcohol use after other medicines have failed. Other member states were not checked one by one.",
+        "refs": [
+          5040
+        ]
+      },
+      {
+        "where": "CA",
+        "kind": "rx",
+        "status": "Prescription only",
+        "text": "Baclofen and its salts are on Health Canada’s Prescription Drug List, so it can be sold only with a prescription. Baclofen products are marketed in Canada.",
+        "refs": [
+          1302,
+          1303
+        ]
+      },
+      {
+        "where": "AU",
+        "kind": "rx",
+        "status": "Prescription only (Schedule 4)",
+        "text": "Listed in Schedule 4 of the Poisons Standard, so it is a prescription-only medicine.",
+        "refs": [
+          3600
+        ]
+      },
+      {
+        "where": "NZ",
+        "kind": "rx",
+        "status": "Prescription medicine",
+        "text": "Classified as a prescription medicine in the Medsafe classification database, which follows Schedule 1 of the Medicines Regulations 1984.",
+        "refs": [
+          1402
+        ]
+      },
+      {
+        "where": "JP",
+        "kind": "rx",
+        "status": "Prescription only, powerful drug",
+        "text": "The package insert for Gabalon tablets marks baclofen as a prescription drug (shohosen iyakuhin) and a powerful drug (gekiyaku).",
+        "refs": [
+          5041
+        ]
+      },
+      {
+        "where": "RU",
+        "kind": "rx",
+        "status": "Tracked medicine since March 2026",
+        "text": "Health Ministry Order 653n added baclofen, except the form given into the spinal fluid, to the medicines pharmacies must account for by quantity, from 1 March 2026.",
+        "refs": [
+          5042
+        ]
+      },
+      {
+        "where": "WADA",
+        "kind": "sport-allowed",
+        "status": "Not on the 2026 or 2027 List",
+        "text": "Not named on the 2026 or 2027 Prohibited List, and no prohibited class covers it.",
+        "refs": [
+          1800,
+          5043
+        ]
+      }
+    ],
     "bam15": [
       {
         "where": "US",

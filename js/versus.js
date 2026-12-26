@@ -70,6 +70,8 @@
     ["nmn", "nicotinamide-riboside"],
     ["aicar", "slu-pp-332"],
     ["varenicline", "cytisine"],
-    ["bupropion", "varenicline"]
+    ["bupropion", "varenicline"],
+    // GABA-B agonists
+    ["phenibut", "baclofen"]
   ];
 })(window.ATLAS);
