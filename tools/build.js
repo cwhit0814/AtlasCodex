@@ -189,7 +189,7 @@ function stackPage(x) {
   if (g.name) b.push(`<p>${esc(g.name)}. ${esc(text(g.note))}</p>`);
   b.push(`<h2>The parts</h2><ul>${(x.parts || []).map((p) => { const e = bySlug(p.slug); return `<li>${e ? `<a href="${rel(e)}">${esc(e.name)}</a>` : esc(p.slug)}: ${esc(text(p.role))}${p.ev ? ` (evidence: ${esc(p.ev)})` : ""}</li>`; }).join("")}</ul>`);
   if (x.theory) b.push(`<h2>The theory</h2><p>${esc(text(x.theory))}</p>`);
-  if ((x.levels || []).length) b.push(`<h2>The levels</h2><ol>${x.levels.map((l) => { const e = l.entry && bySlug(l.entry), t = l.stack && STK.find((s) => s.id === l.stack); return `<li>${l.n ? `Level ${esc(l.n)}. ` : ""}<a href="${e ? rel(e) : stackRel(t)}">${esc(l.name)}</a>. ${esc(l.verdict)}. ${esc(text(l.text))}</li>`; }).join("")}</ol>`);
+  if ((x.levels || []).length) b.push(`<h2>The levels</h2><ol>${x.levels.map((l) => { const e = l.entry && bySlug(l.entry), t = l.stack && STK.find((s) => s.id === l.stack), nm = esc(l.name); return `<li>${l.n ? `Level ${esc(l.n)}. ` : ""}${e || t ? `<a href="${e ? rel(e) : stackRel(t)}">${nm}</a>` : nm}. ${esc(l.verdict)}. ${esc(text(l.text))}</li>`; }).join("")}</ol>`);
   if (x.record) b.push(`<h2>The record</h2><p>${esc(text(x.record))}</p>`);
   if (x.studied) b.push(`<h2>Dosing in trials</h2><p>${esc(text(x.studied))}</p>`);
   if ((x.watch || []).length) b.push(`<h2>What to watch</h2><ul>${x.watch.map((w) => `<li>${esc(text(w))}</li>`).join("")}</ul>`);

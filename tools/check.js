@@ -146,7 +146,7 @@ for (const s of A.stacks.items) {
   (s.uses || []).forEach((u) => uses.has(u) || out.push(`stack ${s.id}: unknown use ${u}`));
   s.parts.forEach((p) => p.slug && !has(p.slug) && out.push(`stack ${s.id}: part ${p.slug} has no entry`));
   (s.levels || []).forEach((l) => {
-    if (!(l.entry ? has(l.entry) : A.stacks.items.some((x) => x.id === l.stack))) out.push(`stack ${s.id}: level "${l.name}" links to nothing`);
+    if (l.entry ? !has(l.entry) : l.stack && !A.stacks.items.some((x) => x.id === l.stack)) out.push(`stack ${s.id}: level "${l.name}" links to nothing`);
     if (!l.verdict || !l.text) out.push(`stack ${s.id}: level "${l.name}" needs a verdict and a text`);
   });
   refs((s.refs || []).filter((r) => typeof r === "number"), "stack " + s.id);
