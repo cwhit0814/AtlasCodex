@@ -67,28 +67,6 @@
         ]
       },
       {
-        id: "naltrexone-bupropion", name: "Naltrexone with bupropion", aka: "Contrave, Mysimba", group: "together", uses: ["fatloss"],
-        parts: [
-          { slug: "bupropion", role: "Dopamine and noradrenaline reuptake inhibitor. Switches on appetite-reducing POMC neurons", ev: "human rct" },
-          { slug: "naltrexone", role: "Opioid antagonist. Removes the brake those neurons put on themselves", ev: "human rct" }
-        ],
-        together: "human rct",
-        theory: "Bupropion stimulates the POMC neurons in the hypothalamus that reduce appetite, but the same neurons release β-endorphin, which switches them back off. Naltrexone blocks that feedback, so the signal lasts. Neither drug does much for weight alone.",
-        record: "COR-I randomized 1,742 adults with obesity for 56 weeks. Weight fell 6.1% on the full-dose combination and 1.3% on placebo. The combination is approved for weight management in the US and the EU.",
-        studied: "Naltrexone 32 mg with bupropion 360 mg daily as extended-release tablets, built up over four weeks, for 56 weeks.",
-        watch: [
-          "Blood pressure and heart rate, which can rise",
-          "Seizures: bupropion lowers the seizure threshold and is not used with seizure or eating disorders",
-          "A boxed warning for suicidal thoughts, carried over from antidepressants",
-          "Naltrexone blocks opioid pain medicine and brings on withdrawal in anyone dependent on opioids"
-        ],
-        note: "A pairing that only makes sense as a pair: each part is weak alone, and the effect comes from one removing the other's brake. The weight loss is smaller than with current incretin drugs.",
-        refs: [
-          "Greenway FL et al. Effect of naltrexone plus bupropion on weight loss in overweight and obese adults (COR-I): a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial. Lancet 2010;376:595–605.",
-          "Contrave (naltrexone HCl and bupropion HCl) extended-release tablets, prescribing information."
-        ]
-      },
-      {
         id: "varenicline-nrt", name: "Varenicline with a nicotine patch", group: "together", uses: ["quitting"],
         parts: [
           { slug: "varenicline", role: "α4β2 partial agonist. Dulls craving and the reward of a cigarette", ev: "human rct" },
@@ -339,6 +317,41 @@
         ],
         note: "Two animal-grade compounds do not make a human-grade pair. This is one of the most widely sold stacks, and the only study of it found no gain from adding the second peptide.",
         refs: ["Biçer O et al. Effects of BPC-157 and TB-500 on Achilles tendon healing in rats: a histopathological and biomechanical study. Jt Dis Relat Surg 2026;37:822–837. PMID 42542926.", 10, 11, 603, WADA]
+      },
+      {
+        id: "extreme-fatloss", name: "The everything-at-once fat loss stack", aka: "Extreme cutting stack, kitchen-sink stack", group: "parts", uses: ["fatloss", "muscle"],
+        plate: ["A GLP-1", "Two beta agonists", "An uncoupler", "A GH layer", "Substrate and mitochondrial drugs", "Ancillaries"],
+        parts: [
+          { slug: "tirzepatide", role: "The GLP-1 layer, and the only part of this page with measured weight loss in people. Retatrutide or semaglutide stand in the same place", ev: "human rct" },
+          { slug: "clenbuterol", role: "Beta-2 agonist. No human fat-loss trial, and the heaviest cardiovascular load here. Albuterol stands in the same place", ev: "contested" },
+          { slug: "mirabegron", role: "Beta-3 agonist. Switches on brown fat in people, at four times its approved dose, without weight loss in the one chronic trial", ev: "human rct" },
+          { slug: "bam15", role: "Mitochondrial uncoupler. Raises heat production without touching the heart. Never given to a human in a published study", ev: "animal" },
+          { slug: "growth-hormone", role: "Defends lean mass and visceral fat in a deficit, and raises glucose against what the GLP-1 is doing. Tesamorelin or a secretagogue stand in the same place, with weaker evidence", ev: "human rct" },
+          { slug: "gw501516", role: "PPAR-delta agonist, added to shift fuel use toward fat. Abandoned after two-year rodent studies found cancers in several organs", ev: "animal" },
+          { slug: "slu-pp-332", role: "ERR agonist, an exercise mimetic. Reduced obesity in mice and has never been given to a person", ev: "animal" },
+          { slug: "mots-c", role: "Mitochondrial peptide, added on the same exercise-mimetic logic. No human fat-loss trial", ev: "animal" },
+          { slug: "l-carnitine", role: "Carries fatty acids into mitochondria. The weakest-rationale part here: oral dosing barely raises muscle carnitine", ev: "human rct" },
+          { slug: "nebivolol", role: "Ancillary. Beta-1 selective blocker, to shield the heart from the beta-2 agonist", ev: "animal" },
+          { slug: "telmisartan", role: "Ancillary. For the blood pressure rise mirabegron brings at the dose that activates brown fat", ev: "human rct" },
+          { slug: "metformin", role: "Ancillary. For the glucose the growth hormone layer raises", ev: "human rct" }
+        ],
+        together: "unknown",
+        theory: "Every separate route to a deficit, switched on at the same time. Appetite goes down with the GLP-1; expenditure goes up three ways at once, adrenergically through beta-2 and beta-3 receptors and non-adrenergically by uncoupling; fuel use is pushed toward fat with a PPAR-delta agonist and carnitine; the mitochondria are pushed with exercise mimetics; growth hormone is there to make the loss come off fat rather than muscle; and the ancillaries exist to blunt the cardiac, blood-pressure and glucose costs the rest of it creates. The argument for it is that the routes are mechanistically separate, so in principle they should add up.",
+        record: "Nothing on this page has been tested in combination, and several parts have never been given to a person at all. The GLP-1 layer is the only one with large trials: tirzepatide took off about 21% of body weight in SURMOUNT-1. Growth hormone has human trials showing lean mass defended during a deficit. Mirabegron is the best-evidenced way to switch on human brown fat, and in the one chronic trial body weight did not change. Clenbuterol has no human fat-loss trial of any kind. BAM15 and SLU-PP-332 have never been given to a human. MOTS-c has no human fat-loss trial. L-carnitine has human trials, and a meta-analysis of them found a small effect that oral dosing struggles to explain, because it barely raises muscle carnitine. Cardarine was abandoned in 2007 after two-year rodent studies found cancers in multiple organs at exposures relevant to human dosing, and WADA took the unusual step of issuing a public health warning about it.",
+        studied: null,
+        watch: [
+          "Core temperature, and any unexplained fever, heavy sweating or feeling overheated. An uncoupler and a beta-2 agonist are two separate heat sources, and in the uncoupler class overheating is the mechanism and the way it kills",
+          "Heart rate and rhythm. Two adrenergic drugs run together, on top of a GLP-1 that raises heart rate on its own",
+          "Potassium and magnesium. Beta-2 agonists drive potassium into cells, and a GLP-1 causing vomiting or diarrhea takes more out",
+          "Blood pressure, which mirabegron raises at the dose that activates brown fat",
+          "Fasting glucose and HbA1c, which the growth hormone layer raises",
+          "Kidney function, and hydration, with a heat load on top of a drug that can leave you short of fluid",
+          "Lean mass by DEXA or a tape and strength log, since the scale cannot tell you what the weight was",
+          "Identity, purity and sterility of anything bought on the research market, which is most of this list"
+        ],
+        note: "This is the most dangerous page in the codex, and it is here because people run versions of it, not because the record supports it. Three things are worth saying plainly. First, the layers fight each other: a beta-1 blocker added to protect the heart blunted mirabegron's brown fat activation in the one human study that tested that question, so the ancillary that makes the beta-2 agonist safer takes away what the beta-3 agonist was added for, and growth hormone raises the glucose a GLP-1 is lowering. Second, the risks do not simply add: an uncoupler and a beta-2 agonist are two independent heat sources, and the GLP-1 underneath them can be stripping fluid and potassium at the same time, which is the combination that turns a tolerable drug into an emergency. Third, the two parts with the strongest safety signals against them, cardarine and BAM15, are also the two with no human efficacy data at all, so they are pure cost on this page. If someone is going to run something like this anyway, the harm-mitigation version is shorter than the list above: pick one heat source rather than two, keep the ancillaries and the bloods, and accept that the GLP-1 and the training are doing nearly all of the measured work. My own view is that the honest ladder is better value, and the extra layers here buy very little for what they cost.",
+        refs: [6, 1, 8, 67, 69, 71, 443, 469, 884, 85, 86, 450, 453, WADA, "Dumont L et al. The effects of the beta-1 adrenergic receptor antagonist bisoprolol administration on mirabegron-stimulated human brown adipose tissue thermogenesis. Acta Physiol (Oxf) 2024;240:e14127. PMID 38502056.", "Arora G, Conde KR, Desouza CV. Pharmacologic treatments for the preservation of lean body mass during weight loss. J Clin Med 2026;15:541. PMID 41598480."],
+        added: "2026-12-26", updated: "2026-12-26"
       },
       {
         id: "fatloss", name: "The fat loss stack, level by level", aka: "Cutting stack, GLP-1 stack", group: "parts", uses: ["fatloss", "muscle"],
